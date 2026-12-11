@@ -1,0 +1,1382 @@
+﻿ANO;TIPO_REDE;CNES;UNIDADE;MUNICIPIO;REGIAO_SAUDE;GRUPO_PROC;QTD;VALOR
+202601;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;182;178850,32
+202601;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;443;1114984,87
+202601;Complementar;9671013;ASHOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;85;44550,03
+202601;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;42;176073,36
+202601;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;8;56098,47
+202601;Complementar;2432307;CENTRO HOSPITALAR SANTA MARIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;58;75811,2
+202601;Complementar;0000485;FUNDACAO ALTINO VENTURA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;232;700467,45
+202601;Complementar;9460144;FUNDACAO ALTINO VENTURA;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;7;32496
+202601;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;03 Procedimentos clínicos;137;481518,6
+202601;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;04 Procedimentos cirúrgicos;694;3120940,52
+202601;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;7;3616,64
+202601;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1235;872983,48
+202601;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;691;1398195,74
+202601;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;23;222041,39
+202601;Complementar;2517019;HOSPITAL DAS CLINICAS DO CARPINA;Carpina;II Região de Saúde - PE;03 Procedimentos clínicos;34;17389
+202601;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5;3460
+202601;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;583;1006182,87
+202601;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;583;2415078,8
+202601;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;2;1270
+202601;Complementar;2354888;HOSPITAL DE OLHOS SANTA LUZIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;7;29109,68
+202601;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;29;341277,72
+202601;Complementar;7551584;HOSPITAL DO VALE;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;48;425034,78
+202601;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;63;98111,58
+202601;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;162;892497,39
+202601;Complementar;2703041;HOSPITAL E MATERNIDADE ALCIDES CURSINO;Buíque;VI Região de Saúde - PE;03 Procedimentos clínicos;1;535,19
+202601;Complementar;2703041;HOSPITAL E MATERNIDADE ALCIDES CURSINO;Buíque;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;34;52411,37
+202601;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;03 Procedimentos clínicos;153;835168,72
+202601;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;200;181009,34
+202601;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;36;54106,97
+202601;Complementar;2344254;HOSPITAL JESUS PEQUENINO;Bezerros;IV Região de Saúde - PE;03 Procedimentos clínicos;47;211762,97
+202601;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;414;395537,9
+202601;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;108;220085,46
+202601;Complementar;3369293;HOSPITAL MEMORIAL ARCOVERDE LTDA;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;2;2402
+202601;Complementar;3369293;HOSPITAL MEMORIAL ARCOVERDE LTDA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;33;88794,48
+202601;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;180;145560,83
+202601;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;76;174268,78
+202601;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;51;153557,89
+202601;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;138;200953,77
+202601;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5;30682,58
+202601;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;121;519406,57
+202601;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;151;2340730,7
+202601;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;250;3246600,43
+202601;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;40;8331,83
+202601;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;374;1325286,53
+202601;Complementar;4017455;HOSPITAL SAO JOSE;Pesqueira;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;46;61993,6
+202601;Complementar;2354551;HOSPITAL SAO LUIZ;Surubim;II Região de Saúde - PE;04 Procedimentos cirúrgicos;47;72487,24
+202601;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;43;355338,57
+202601;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;146;199762,44
+202601;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;17;15776,83
+202601;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;2643;4124799,49
+202601;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1270;5311111,96
+202601;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;255;2297958,72
+202601;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;18;69456,2
+202601;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;25;280266,36
+202601;Complementar;4239423;INTENSIVA DAY HOSPITAL;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;69;190015,52
+202601;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;9;27488,08
+202601;Complementar;5333504;MAX DAY HOSPITAL;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;123;646248,5
+202601;Complementar;3812553;MEMORIAL HOSPITAL DE GOIANA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;2;1529,68
+202601;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;50;99483,98
+202601;Complementar;2713497;PRONTO SOCORRO SAO FRANCISCO LTDA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;34;213556,11
+202601;Complementar;2713497;PRONTO SOCORRO SAO FRANCISCO LTDA;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;3;12799,07
+202601;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;15;70527,6
+202601;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;9;18630
+202601;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;99;646100,36
+202601;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;77;128971,92
+202601;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;168;71393,01
+202601;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;61;27012,71
+202601;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1;180,34
+202601;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;338;219163,82
+202601;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;04 Procedimentos cirúrgicos;359;1069719,53
+202601;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;834;655275,24
+202601;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;513;527589,92
+202601;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;9;7225
+202601;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;469;583765,56
+202601;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;369;407072
+202601;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;03 Procedimentos clínicos;239;94837,17
+202601;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;04 Procedimentos cirúrgicos;80;43548,64
+202601;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;355;463186,84
+202601;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;158;190302,87
+202601;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;873;1162389,06
+202601;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;637;2908506,86
+202601;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;570;256175,53
+202601;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;362;444756,69
+202601;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;9;5930
+202601;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;262;324450,17
+202601;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;417;455648,45
+202601;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;21;16720,41
+202601;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;591;582731,69
+202601;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;170;1282845,33
+202601;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;5;4875
+202601;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;750;563938,16
+202601;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;377;291329,55
+202601;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;03 Procedimentos clínicos;300;209788,18
+202601;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;04 Procedimentos cirúrgicos;352;194856,71
+202601;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;03 Procedimentos clínicos;321;243236,66
+202601;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;375;322411,28
+202601;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;713;258475,1
+202601;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;433;349451,98
+202601;OSS;2428989;HOSPITAL SAO SEBASTIAO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;172;134194,01
+202601;OSS;2344858;MATERNIDADE BRITES DE ALBUQUERQUE;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;72;43425,61
+202601;OSS;7296762;UPAE ANTONIO SIMAO DOS SANTOS FIGUEIRA GARANHUNS;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;11;10562,88
+202601;OSS;7297394;UPAE DR EMANUEL ALIRIO BRANDAO PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;474;118869,45
+202601;OSS;7381344;UPAE MINISTRO FERNANDO LYRA CARUARU;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;37;29214,15
+202601;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;362;554066,31
+202601;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;158;119765,44
+202601;Rede própria;0000809;FUNDACAO HEMOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;275;392251,71
+202601;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;842;2115157,72
+202601;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;741;2037327,6
+202601;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;769;589547,61
+202601;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;473;917168,3
+202601;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;225;66800,94
+202601;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;04 Procedimentos cirúrgicos;62;36391,36
+202601;Rede própria;0000981;HOSPITAL CORREIA PICANCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;157;186201,73
+202601;Rede própria;2433044;HOSPITAL DA MIRUEIRA SANATORIO PADRE ANTONIO MANOEL;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;125;102383,14
+202601;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1;3429,24
+202601;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1554;2296686,36
+202601;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;956;3808558,21
+202601;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;15;39719,45
+202601;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;233;98665,2
+202601;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;155;82626,76
+202601;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;575;1736181,6
+202601;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;910;2451399,22
+202601;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;135;39420,05
+202601;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;04 Procedimentos cirúrgicos;39;13131,71
+202601;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;17;8165,76
+202601;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;445;693290,22
+202601;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;444;1274166,88
+202601;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;11;418490,63
+202601;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;23;8253,25
+202601;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;683;1477334,86
+202601;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;742;1466051,11
+202601;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;302;121280,77
+202601;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;111;62709,73
+202601;Rede própria;0001546;HOSPITAL PSIQUIATRICO ULYSSES PERNAMBUCANO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;369;178480,13
+202601;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;210;68024,49
+202601;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;53;31913,81
+202601;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;162;563229,9
+202601;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;575;859862,54
+202601;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;471;375182,66
+202601;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;159;97353,26
+202601;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;328;152047,49
+202601;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;270;190968,23
+202601;Rede própria;2429586;HOSPITAL SAO LUCAS;Fernando de Noronha;I Região de Saúde - PE;03 Procedimentos clínicos;1;44,22
+202601;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;52;13599,98
+202601;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;300;863244,29
+202601;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;300;3619988,91
+202602;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;138;137398,93
+202602;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;394;1054982,36
+202602;Complementar;9671013;ASHOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;85;45276,04
+202602;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;52;339021,46
+202602;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;11;40824,07
+202602;Complementar;2432307;CENTRO HOSPITALAR SANTA MARIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;72;99305,42
+202602;Complementar;0000485;FUNDACAO ALTINO VENTURA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;218;686054,4
+202602;Complementar;9460144;FUNDACAO ALTINO VENTURA;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;5;21854,09
+202602;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;03 Procedimentos clínicos;129;274709,88
+202602;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;04 Procedimentos cirúrgicos;743;3417075,29
+202602;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2;3023,57
+202602;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1166;727736,83
+202602;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;680;1290245,63
+202602;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;20;128174,02
+202602;Complementar;2517019;HOSPITAL DAS CLINICAS DO CARPINA;Carpina;II Região de Saúde - PE;03 Procedimentos clínicos;30;12652
+202602;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;8;2553,12
+202602;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;627;1022889,55
+202602;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;865;3474284,33
+202602;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;2;1270
+202602;Complementar;2354888;HOSPITAL DE OLHOS SANTA LUZIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;4;12865,86
+202602;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;34;348967,74
+202602;Complementar;7551584;HOSPITAL DO VALE;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;47;370924,01
+202602;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;60;80223,23
+202602;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;130;800630,02
+202602;Complementar;2703041;HOSPITAL E MATERNIDADE ALCIDES CURSINO;Buíque;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;11;19824,16
+202602;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;03 Procedimentos clínicos;115;726330,19
+202602;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;165;189178,39
+202602;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;36;53496,51
+202602;Complementar;2344254;HOSPITAL JESUS PEQUENINO;Bezerros;IV Região de Saúde - PE;03 Procedimentos clínicos;45;187544,96
+202602;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;351;379806,2
+202602;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;112;213050,53
+202602;Complementar;3369293;HOSPITAL MEMORIAL ARCOVERDE LTDA;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;2;2394
+202602;Complementar;3369293;HOSPITAL MEMORIAL ARCOVERDE LTDA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;33;91618,68
+202602;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;182;137147,76
+202602;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;95;197299,29
+202602;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;54;128677,04
+202602;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;124;247873,61
+202602;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1;1288,4
+202602;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;107;361988,02
+202602;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;164;2446243,66
+202602;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;241;2321562,64
+202602;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;30;6542,58
+202602;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;316;1172601,25
+202602;Complementar;4017455;HOSPITAL SAO JOSE;Pesqueira;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;59;98664,09
+202602;Complementar;2354551;HOSPITAL SAO LUIZ;Surubim;II Região de Saúde - PE;04 Procedimentos cirúrgicos;75;114307,42
+202602;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;54;328848
+202602;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;120;236348,06
+202602;Complementar;6228852;ICIA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;12;49190,57
+202602;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;15;12927,93
+202602;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;2398;3582098,29
+202602;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1236;5220040,42
+202602;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;265;2413387,72
+202602;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;10;37480,54
+202602;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;23;286312,04
+202602;Complementar;4239423;INTENSIVA DAY HOSPITAL;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;64;152949,58
+202602;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;13;35789,84
+202602;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;3;6210
+202602;Complementar;5333504;MAX DAY HOSPITAL;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;104;402879,85
+202602;Complementar;3812553;MEMORIAL HOSPITAL DE GOIANA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;3;1161,77
+202602;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;65;245893
+202602;Complementar;2713497;PRONTO SOCORRO SAO FRANCISCO LTDA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;35;207153,78
+202602;Complementar;2713497;PRONTO SOCORRO SAO FRANCISCO LTDA;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;2;6416,59
+202602;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;10;37898,16
+202602;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;3;6210
+202602;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;94;641523,05
+202602;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;37;61973,52
+202602;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;490;206828,2
+202602;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;148;81319,14
+202602;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;318;298226,22
+202602;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;04 Procedimentos cirúrgicos;279;805130,16
+202602;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1;635
+202602;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;638;313728,13
+202602;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;373;346438,93
+202602;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;463;495344,62
+202602;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;328;350234,93
+202602;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;03 Procedimentos clínicos;225;90955,53
+202602;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;04 Procedimentos cirúrgicos;64;35418,98
+202602;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;309;341396,13
+202602;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;132;171337,08
+202602;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;567;711539,34
+202602;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;601;2797534,26
+202602;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;19;15885,7
+202602;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;566;239910,05
+202602;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;326;553283,34
+202602;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;12;7415
+202602;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;276;373518,16
+202602;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;362;408822,62
+202602;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;17;13054,52
+202602;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;490;511434,49
+202602;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;172;1142542,65
+202602;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;698;332846,86
+202602;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;352;248771,04
+202602;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;03 Procedimentos clínicos;328;230777,99
+202602;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;04 Procedimentos cirúrgicos;333;206859,58
+202602;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;03 Procedimentos clínicos;308;237987,53
+202602;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;394;344231,05
+202602;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;838;405514,19
+202602;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;403;359846,81
+202602;OSS;2428989;HOSPITAL SAO SEBASTIAO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;147;93525,26
+202602;OSS;2344858;MATERNIDADE BRITES DE ALBUQUERQUE;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;74;45187,46
+202602;OSS;7296762;UPAE ANTONIO SIMAO DOS SANTOS FIGUEIRA GARANHUNS;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;11;10661,49
+202602;OSS;7297394;UPAE DR EMANUEL ALIRIO BRANDAO PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;476;116489,13
+202602;OSS;7381344;UPAE MINISTRO FERNANDO LYRA CARUARU;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;80;55838,86
+202602;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;343;441684,45
+202602;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;187;142885,61
+202602;Rede própria;0000809;FUNDACAO HEMOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;260;262698,32
+202602;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;882;2177065,13
+202602;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;700;2119204,08
+202602;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;13;6473,63
+202602;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;989;934502,27
+202602;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;422;746487,19
+202602;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;215;67733,96
+202602;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;04 Procedimentos cirúrgicos;74;38872,36
+202602;Rede própria;0000981;HOSPITAL CORREIA PICANCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;147;224969,21
+202602;Rede própria;2433044;HOSPITAL DA MIRUEIRA SANATORIO PADRE ANTONIO MANOEL;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;115;87996,21
+202602;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1;2081,78
+202602;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1294;1952692,09
+202602;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;873;3166266,95
+202602;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;224;76046,31
+202602;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;73;39703,74
+202602;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;721;1338696,98
+202602;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;806;1953922,11
+202602;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;6;2520
+202602;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;137;51794,55
+202602;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;04 Procedimentos cirúrgicos;43;17544,65
+202602;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;24;9529,96
+202602;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;424;699033,36
+202602;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;423;1293148,81
+202602;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;11;157929,29
+202602;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;45;26317,88
+202602;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1007;1326625,76
+202602;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;794;1446398,32
+202602;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;235;99219,68
+202602;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;89;49086,47
+202602;Rede própria;0001546;HOSPITAL PSIQUIATRICO ULYSSES PERNAMBUCANO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;346;162721,51
+202602;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;196;61687,07
+202602;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;90;53307,4
+202602;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;153;634777,92
+202602;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;535;855256,32
+202602;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;422;328510,11
+202602;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;187;114078,18
+202602;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;328;165984,07
+202602;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;289;201378,03
+202602;Rede própria;2429586;HOSPITAL SAO LUCAS;Fernando de Noronha;I Região de Saúde - PE;03 Procedimentos clínicos;13;2213,18
+202602;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;45;38911,2
+202602;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;245;710598,13
+202602;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;278;3371633,82
+202602;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;5;87481,27
+202603;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;93;67365,13
+202603;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;277;788658,97
+202603;Complementar;9671013;ASHOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;85;43951,75
+202603;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;38;172454,11
+202603;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;7;41024,56
+202603;Complementar;2432307;CENTRO HOSPITALAR SANTA MARIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;13;7072,94
+202603;Complementar;2432307;CENTRO HOSPITALAR SANTA MARIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;109;174399,2
+202603;Complementar;0000485;FUNDACAO ALTINO VENTURA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;222;706870,85
+202603;Complementar;9460144;FUNDACAO ALTINO VENTURA;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;4;6209,06
+202603;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;03 Procedimentos clínicos;130;343317,45
+202603;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;04 Procedimentos cirúrgicos;690;3548064,95
+202603;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2;851,39
+202603;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1134;764640,64
+202603;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;660;1436657,74
+202603;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;27;277713,76
+202603;Complementar;2517019;HOSPITAL DAS CLINICAS DO CARPINA;Carpina;II Região de Saúde - PE;03 Procedimentos clínicos;41;18902
+202603;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;11;3074,81
+202603;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;757;1078056,84
+202603;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1004;4002584,27
+202603;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;4;2540
+202603;Complementar;2354888;HOSPITAL DE OLHOS SANTA LUZIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;10;35765,7
+202603;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;45;408399,5
+202603;Complementar;7551584;HOSPITAL DO VALE;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;54;430189,27
+202603;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;23;28329,4
+202603;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;180;1068603,82
+202603;Complementar;2703041;HOSPITAL E MATERNIDADE ALCIDES CURSINO;Buíque;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;18;30239,99
+202603;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;03 Procedimentos clínicos;136;682683,48
+202603;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;215;349530,32
+202603;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;34;64180,83
+202603;Complementar;2344254;HOSPITAL JESUS PEQUENINO;Bezerros;IV Região de Saúde - PE;03 Procedimentos clínicos;58;230926,25
+202603;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;406;375647,65
+202603;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;117;258132,45
+202603;Complementar;3369293;HOSPITAL MEMORIAL ARCOVERDE LTDA;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;1;1201
+202603;Complementar;3369293;HOSPITAL MEMORIAL ARCOVERDE LTDA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;29;91905,47
+202603;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;195;150750,12
+202603;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;180;380034,26
+202603;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;49;167991,95
+202603;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;143;277008,07
+202603;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;6;64482,42
+202603;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;138;434506,76
+202603;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;180;2558636,16
+202603;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;175;2924480,17
+202603;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;35;8085,46
+202603;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;352;1463386,55
+202603;Complementar;4017455;HOSPITAL SAO JOSE;Pesqueira;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;29;58466,69
+202603;Complementar;2354551;HOSPITAL SAO LUIZ;Surubim;II Região de Saúde - PE;04 Procedimentos cirúrgicos;70;120710,98
+202603;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;50;373298,39
+202603;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;165;283180,93
+202603;Complementar;7152566;IBVASF;Petrolândia;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;9;14040,94
+202603;Complementar;6228852;ICIA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;32;168793,56
+202603;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;28;24391,67
+202603;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;2944;4492684,53
+202603;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1767;8045260,06
+202603;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;394;2629228,85
+202603;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;23;90230,39
+202603;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;24;315076,53
+202603;Complementar;4239423;INTENSIVA DAY HOSPITAL;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;114;404805,46
+202603;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;15;46335,09
+202603;Complementar;5333504;MAX DAY HOSPITAL;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;127;440136,52
+202603;Complementar;3812553;MEMORIAL HOSPITAL DE GOIANA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;6;1443,84
+202603;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;59;187685,06
+202603;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;16;33120
+202603;Complementar;2713497;PRONTO SOCORRO SAO FRANCISCO LTDA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;31;196104,17
+202603;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;22;88240,08
+202603;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;8;16560
+202603;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;154;1223119,19
+202603;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;66;110547,36
+202603;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;438;171431,41
+202603;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;117;66943,46
+202603;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;325;289239,19
+202603;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;04 Procedimentos cirúrgicos;346;1079530,74
+202603;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1;635
+202603;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;932;608547,14
+202603;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;503;529419,91
+202603;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;17;13075
+202603;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;549;568200,49
+202603;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;331;470326,37
+202603;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;03 Procedimentos clínicos;318;128334,09
+202603;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;04 Procedimentos cirúrgicos;54;31403,34
+202603;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;342;379927,98
+202603;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;179;222291,73
+202603;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;842;1495688,39
+202603;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;647;2887458,73
+202603;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;17;16261,41
+202603;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;506;283609,26
+202603;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;391;563875,34
+202603;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;245;287974,66
+202603;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;428;468453,49
+202603;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;585;503492,01
+202603;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;223;1471002,56
+202603;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;12;11993,63
+202603;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;732;555841,39
+202603;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;364;222237,22
+202603;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;03 Procedimentos clínicos;390;220459,34
+202603;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;04 Procedimentos cirúrgicos;414;273725,04
+202603;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;03 Procedimentos clínicos;285;216884,14
+202603;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;336;319688,87
+202603;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;1025;574380,66
+202603;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;603;595971,65
+202603;OSS;2428989;HOSPITAL SAO SEBASTIAO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;206;160962,84
+202603;OSS;2344858;MATERNIDADE BRITES DE ALBUQUERQUE;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;111;65424,23
+202603;OSS;7296762;UPAE ANTONIO SIMAO DOS SANTOS FIGUEIRA GARANHUNS;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;6;5062,67
+202603;OSS;7297394;UPAE DR EMANUEL ALIRIO BRANDAO PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;441;112666,22
+202603;OSS;7381344;UPAE MINISTRO FERNANDO LYRA CARUARU;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;91;65874,91
+202603;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;370;341521,23
+202603;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;221;174567,76
+202603;Rede própria;0000809;FUNDACAO HEMOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;264;295534,17
+202603;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;885;2358042,62
+202603;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;701;2472987,07
+202603;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;6;2130
+202603;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1163;972232,12
+202603;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;516;898270,4
+202603;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;272;109935,11
+202603;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;04 Procedimentos cirúrgicos;77;40738,21
+202603;Rede própria;0000981;HOSPITAL CORREIA PICANCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;158;162668,47
+202603;Rede própria;2433044;HOSPITAL DA MIRUEIRA SANATORIO PADRE ANTONIO MANOEL;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;108;92476,62
+202603;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1354;2104068,86
+202603;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;852;3240603,27
+202603;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;12;30823,56
+202603;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;235;96356,45
+202603;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;199;109728,9
+202603;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;503;1391317,46
+202603;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1082;2916587,04
+202603;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;7;2940
+202603;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;226;82300,72
+202603;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;04 Procedimentos cirúrgicos;62;25486,71
+202603;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;17;8033,4
+202603;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;536;765439,8
+202603;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;621;1822802,24
+202603;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;12;238051,33
+202603;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;63;46139,43
+202603;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1041;2081549,13
+202603;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;910;1749333,21
+202603;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;249;84285,91
+202603;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;98;51678
+202603;Rede própria;0001546;HOSPITAL PSIQUIATRICO ULYSSES PERNAMBUCANO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;391;165007,14
+202603;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;256;85845,81
+202603;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;85;53226,86
+202603;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;151;742650,68
+202603;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;617;780262,4
+202603;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;566;371113,43
+202603;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;216;132349,29
+202603;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;379;171302,67
+202603;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;330;272878,97
+202603;Rede própria;2429586;HOSPITAL SAO LUCAS;Fernando de Noronha;I Região de Saúde - PE;03 Procedimentos clínicos;1;44,22
+202603;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;51;13034,66
+202603;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;269;764186,55
+202603;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;301;3779743,5
+202603;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1;5103,59
+202604;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;180;168835,52
+202604;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;312;896006,78
+202604;Complementar;9671013;ASHOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;91;45917,57
+202604;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;35;232249,68
+202604;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;22;120031,97
+202604;Complementar;2432307;CENTRO HOSPITALAR SANTA MARIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;68;37902,54
+202604;Complementar;2432307;CENTRO HOSPITALAR SANTA MARIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;120;146437,54
+202604;Complementar;0000485;FUNDACAO ALTINO VENTURA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;282;871918,46
+202604;Complementar;9460144;FUNDACAO ALTINO VENTURA;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;13;14853,03
+202604;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;03 Procedimentos clínicos;151;436674,91
+202604;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;04 Procedimentos cirúrgicos;746;3174540,73
+202604;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5;2399,11
+202604;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1185;755325,04
+202604;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;662;1324726,75
+202604;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;23;62122,12
+202604;Complementar;2517019;HOSPITAL DAS CLINICAS DO CARPINA;Carpina;II Região de Saúde - PE;03 Procedimentos clínicos;31;15388
+202604;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;6;2310,44
+202604;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;933;1089381,95
+202604;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;894;3539759,57
+202604;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;7;4445
+202604;Complementar;2354888;HOSPITAL DE OLHOS SANTA LUZIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;7;23067,13
+202604;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;46;478470,54
+202604;Complementar;7551584;HOSPITAL DO VALE;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;51;396787,96
+202604;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;70;112451,26
+202604;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;139;796836,72
+202604;Complementar;2703041;HOSPITAL E MATERNIDADE ALCIDES CURSINO;Buíque;VI Região de Saúde - PE;03 Procedimentos clínicos;4;2175,35
+202604;Complementar;2703041;HOSPITAL E MATERNIDADE ALCIDES CURSINO;Buíque;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;7;14131,12
+202604;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;03 Procedimentos clínicos;185;899281,73
+202604;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;187;292589,71
+202604;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;36;62078,01
+202604;Complementar;2344254;HOSPITAL JESUS PEQUENINO;Bezerros;IV Região de Saúde - PE;03 Procedimentos clínicos;43;210076,32
+202604;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;423;427375,62
+202604;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;122;203254,87
+202604;Complementar;3369293;HOSPITAL MEMORIAL ARCOVERDE LTDA;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;2;5912,85
+202604;Complementar;3369293;HOSPITAL MEMORIAL ARCOVERDE LTDA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;38;126797,32
+202604;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;172;138110,28
+202604;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;145;290684,12
+202604;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;50;165482,27
+202604;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;112;236029,39
+202604;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2;28278,17
+202604;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;66;325122
+202604;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;137;2957339,09
+202604;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;213;2554372,74
+202604;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;53;9886,46
+202604;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;357;1447213,21
+202604;Complementar;4017455;HOSPITAL SAO JOSE;Pesqueira;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;79;124582,14
+202604;Complementar;2354551;HOSPITAL SAO LUIZ;Surubim;II Região de Saúde - PE;04 Procedimentos cirúrgicos;50;77892,12
+202604;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;46;367831,9
+202604;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;137;189836,89
+202604;Complementar;7152566;IBVASF;Petrolândia;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;30;53471,73
+202604;Complementar;6228852;ICIA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;34;163976,31
+202604;Complementar;6228852;ICIA;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;1;2610,78
+202604;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;18;14960,18
+202604;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;2752;4026121,15
+202604;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1523;6309525,65
+202604;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;335;2433373,71
+202604;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;18;64673,23
+202604;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;44;444778,52
+202604;Complementar;4239423;INTENSIVA DAY HOSPITAL;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;150;402606,36
+202604;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;18;57230,14
+202604;Complementar;5333504;MAX DAY HOSPITAL;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;88;402391,81
+202604;Complementar;3812553;MEMORIAL HOSPITAL DE GOIANA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;3;497,97
+202604;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;73;279957,9
+202604;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;12;24840
+202604;Complementar;2713497;PRONTO SOCORRO SAO FRANCISCO LTDA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;36;246845,3
+202604;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;14;50625,36
+202604;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;3;6210
+202604;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;123;925285,82
+202604;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;95;250281,14
+202604;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;402;168987,04
+202604;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;136;81458,61
+202604;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1;494,8
+202604;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;346;356018,08
+202604;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;04 Procedimentos cirúrgicos;340;963831,33
+202604;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;2;1538,57
+202604;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;829;378727,1
+202604;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;465;444900,32
+202604;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;611;643857,24
+202604;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;280;404025,84
+202604;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;03 Procedimentos clínicos;318;122833,57
+202604;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;04 Procedimentos cirúrgicos;81;47017,05
+202604;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;465;499855,22
+202604;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;182;222779,24
+202604;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3;18062,36
+202604;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;672;689838,33
+202604;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;595;2576539,17
+202604;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;11;10927,13
+202604;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1;325,79
+202604;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;483;243688,38
+202604;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;332;417870,97
+202604;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;5;3175
+202604;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;273;394721,19
+202604;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;386;444695,76
+202604;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;23;16533,15
+202604;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1;4285,41
+202604;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;560;547210,86
+202604;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;163;1124773,4
+202604;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;12;9030,89
+202604;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;831;524445,19
+202604;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;376;259471,8
+202604;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;03 Procedimentos clínicos;413;285556,69
+202604;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;04 Procedimentos cirúrgicos;367;250218,9
+202604;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;03 Procedimentos clínicos;389;266981,11
+202604;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;408;341340,49
+202604;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;726;344123,68
+202604;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;496;471871,38
+202604;OSS;2428989;HOSPITAL SAO SEBASTIAO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;177;135986,26
+202604;OSS;2344858;MATERNIDADE BRITES DE ALBUQUERQUE;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;60;39536,05
+202604;OSS;7296762;UPAE ANTONIO SIMAO DOS SANTOS FIGUEIRA GARANHUNS;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;1;219,12
+202604;OSS;7297394;UPAE DR EMANUEL ALIRIO BRANDAO PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;440;109288,01
+202604;OSS;7381344;UPAE MINISTRO FERNANDO LYRA CARUARU;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;97;63634,69
+202604;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;364;417541,11
+202604;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;186;135297,85
+202604;Rede própria;0000809;FUNDACAO HEMOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;303;292628,08
+202604;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4;489,44
+202604;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;809;2399768,73
+202604;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;781;2057283,49
+202604;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;8;5295
+202604;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1175;1769519,75
+202604;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;488;786492,63
+202604;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;273;102368,72
+202604;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;04 Procedimentos cirúrgicos;47;25465,17
+202604;Rede própria;0000981;HOSPITAL CORREIA PICANCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;138;207674,45
+202604;Rede própria;2433044;HOSPITAL DA MIRUEIRA SANATORIO PADRE ANTONIO MANOEL;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;97;79994,68
+202604;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3;2291,74
+202604;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1372;1982929,56
+202604;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;903;3175296,83
+202604;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;17;40096,71
+202604;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;200;90771,29
+202604;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;54;35344,34
+202604;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;692;1520785,82
+202604;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;934;2315556,48
+202604;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;274;113439,2
+202604;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;04 Procedimentos cirúrgicos;55;26535,67
+202604;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;24;12881,67
+202604;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;533;795162,22
+202604;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;537;1641789,63
+202604;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;31;474723,96
+202604;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;39;52154,44
+202604;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;725;1556530,22
+202604;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;655;1269775,89
+202604;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;286;104508,82
+202604;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;106;53386,48
+202604;Rede própria;0001546;HOSPITAL PSIQUIATRICO ULYSSES PERNAMBUCANO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;207;115234,23
+202604;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;272;88929,44
+202604;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;22;11325,27
+202604;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;220;652856,58
+202604;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;626;847933,76
+202604;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;6;6711,42
+202604;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;531;457407,26
+202604;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;252;190359,63
+202604;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;382;175057,02
+202604;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;250;154273,83
+202604;Rede própria;2429586;HOSPITAL SAO LUCAS;Fernando de Noronha;I Região de Saúde - PE;03 Procedimentos clínicos;1;68,42
+202604;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;52;24624,33
+202604;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;301;872708,14
+202604;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;262;3976339,99
+202604;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;3;3716,75
+202605;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;196;173518,1
+202605;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;285;867047,35
+202605;Complementar;9671013;ASHOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;74;37692,74
+202605;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;60;242442,99
+202605;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;24;112368,22
+202605;Complementar;2432307;CENTRO HOSPITALAR SANTA MARIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;54;31450,68
+202605;Complementar;2432307;CENTRO HOSPITALAR SANTA MARIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;73;137664,18
+202605;Complementar;0000485;FUNDACAO ALTINO VENTURA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;346;1114739,71
+202605;Complementar;9460144;FUNDACAO ALTINO VENTURA;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;26;45177,9
+202605;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;03 Procedimentos clínicos;119;363484,44
+202605;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;04 Procedimentos cirúrgicos;841;4599639,76
+202605;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;9;6046,8
+202605;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1161;974157,69
+202605;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;659;1388889,81
+202605;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;30;113534,92
+202605;Complementar;2517019;HOSPITAL DAS CLINICAS DO CARPINA;Carpina;II Região de Saúde - PE;03 Procedimentos clínicos;37;14604
+202605;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4;1588,54
+202605;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;648;879655,46
+202605;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;480;1842420,47
+202605;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;2;1270
+202605;Complementar;2354888;HOSPITAL DE OLHOS SANTA LUZIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;16;55043,7
+202605;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;41;492772,94
+202605;Complementar;7551584;HOSPITAL DO VALE;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;44;403191,17
+202605;Complementar;7551584;HOSPITAL DO VALE;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;1;2465,03
+202605;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;68;106676,19
+202605;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;169;891066,75
+202605;Complementar;2703041;HOSPITAL E MATERNIDADE ALCIDES CURSINO;Buíque;VI Região de Saúde - PE;03 Procedimentos clínicos;13;7332,79
+202605;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;03 Procedimentos clínicos;206;796383,25
+202605;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;185;425777,63
+202605;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;36;57367,08
+202605;Complementar;2344254;HOSPITAL JESUS PEQUENINO;Bezerros;IV Região de Saúde - PE;03 Procedimentos clínicos;56;191563,83
+202605;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2;25393,07
+202605;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;367;334507,9
+202605;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;172;360108,39
+202605;Complementar;3369293;HOSPITAL MEMORIAL ARCOVERDE LTDA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;31;111573,47
+202605;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;176;133838,89
+202605;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;157;449435,93
+202605;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;42;175948,43
+202605;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;112;201506,77
+202605;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3;38945,64
+202605;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;178;472284,69
+202605;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;175;1917413,32
+202605;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;289;2927049,93
+202605;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;34;7717,57
+202605;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;358;1525402
+202605;Complementar;4017455;HOSPITAL SAO JOSE;Pesqueira;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;56;140666,17
+202605;Complementar;2354551;HOSPITAL SAO LUIZ;Surubim;II Região de Saúde - PE;04 Procedimentos cirúrgicos;102;266929,98
+202605;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;51;376806,64
+202605;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;139;316101,25
+202605;Complementar;7152566;IBVASF;Petrolândia;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;13;40066,8
+202605;Complementar;6228852;ICIA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;44;188554,65
+202605;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;20;19166,29
+202605;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;2796;4128492,81
+202605;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1622;8475562,29
+202605;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;414;3607965
+202605;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;16;54366,39
+202605;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;26;275307,35
+202605;Complementar;4239423;INTENSIVA DAY HOSPITAL;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;131;491953,14
+202605;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;21;71216,71
+202605;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;9;18630
+202605;Complementar;5333504;MAX DAY HOSPITAL;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;178;638388,02
+202605;Complementar;3812553;MEMORIAL HOSPITAL DE GOIANA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;3;748,6
+202605;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;80;269628,57
+202605;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;6;12420
+202605;Complementar;2713497;PRONTO SOCORRO SAO FRANCISCO LTDA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;36;211497,72
+202605;Complementar;2713497;PRONTO SOCORRO SAO FRANCISCO LTDA;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;1;4824,43
+202605;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;6;16050,72
+202605;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;93;721123,57
+202605;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;88;224312,18
+202605;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;361;146074,14
+202605;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;140;82496,96
+202605;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1;299,8
+202605;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;356;292431,69
+202605;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;04 Procedimentos cirúrgicos;348;1139992,65
+202605;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;2;1270
+202605;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;948;592421,93
+202605;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;474;448493
+202605;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;7;7280
+202605;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;523;439665,8
+202605;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;372;462874,06
+202605;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;03 Procedimentos clínicos;322;125373,35
+202605;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;04 Procedimentos cirúrgicos;69;38344,69
+202605;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;511;568385,35
+202605;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;185;225929,99
+202605;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1;373,99
+202605;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;810;1177775,4
+202605;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;601;2673633,78
+202605;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;17;18478,55
+202605;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;550;336864,7
+202605;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;361;492361,86
+202605;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;12;9503,63
+202605;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;249;302333,25
+202605;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;429;487234,63
+202605;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;10;6350
+202605;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;534;498611,09
+202605;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;169;1191935,54
+202605;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;11;5120
+202605;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;708;475612,62
+202605;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;414;291811,09
+202605;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;03 Procedimentos clínicos;485;242183,19
+202605;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;04 Procedimentos cirúrgicos;374;238348,57
+202605;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;03 Procedimentos clínicos;361;228046,5
+202605;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;455;428090,14
+202605;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;900;364961,97
+202605;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;504;417318,08
+202605;OSS;2428989;HOSPITAL SAO SEBASTIAO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;196;113656,65
+202605;OSS;2344858;MATERNIDADE BRITES DE ALBUQUERQUE;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;67;50504,07
+202605;OSS;7296762;UPAE ANTONIO SIMAO DOS SANTOS FIGUEIRA GARANHUNS;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;11;7062,2
+202605;OSS;7297394;UPAE DR EMANUEL ALIRIO BRANDAO PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;397;119977,76
+202605;OSS;7381344;UPAE MINISTRO FERNANDO LYRA CARUARU;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;63;48153,54
+202605;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;488;497498,24
+202605;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;241;197533,56
+202605;Rede própria;0000809;FUNDACAO HEMOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;217;193378,43
+202605;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;7;5365,08
+202605;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;833;2216985,43
+202605;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;653;2226603,52
+202605;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;11;4045
+202605;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1053;871952,25
+202605;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;571;994736,5
+202605;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;368;141309,94
+202605;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;04 Procedimentos cirúrgicos;62;32889,32
+202605;Rede própria;0000981;HOSPITAL CORREIA PICANCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;96;243307,59
+202605;Rede própria;2433044;HOSPITAL DA MIRUEIRA SANATORIO PADRE ANTONIO MANOEL;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;127;93454,77
+202605;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3;9930,88
+202605;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1692;2606026,52
+202605;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1067;4235306,16
+202605;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;358;169541,37
+202605;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;43;27324,88
+202605;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;624;1140254,51
+202605;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1063;2291019,07
+202605;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;5;2100
+202605;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;301;124611,02
+202605;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;04 Procedimentos cirúrgicos;86;36688,79
+202605;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;15;26095,26
+202605;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;540;827690,83
+202605;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;623;1613797,65
+202605;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;29;964050,16
+202605;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;61;79412,84
+202605;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1050;2497910,1
+202605;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;978;2157786,98
+202605;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;383;159523,37
+202605;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;126;70874,48
+202605;Rede própria;0001546;HOSPITAL PSIQUIATRICO ULYSSES PERNAMBUCANO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;471;222236,34
+202605;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;287;92293,9
+202605;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;39;19296,98
+202605;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;154;534654,96
+202605;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;710;940158,44
+202605;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;563;390590
+202605;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;256;176815,43
+202605;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;415;184934,63
+202605;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;350;232350,77
+202605;Rede própria;2429586;HOSPITAL SAO LUCAS;Fernando de Noronha;I Região de Saúde - PE;03 Procedimentos clínicos;1;324,9
+202605;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;41;14888,14
+202605;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;272;1072685,68
+202605;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;311;4022320,57
+202605;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;3;37311,2
+202606;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;186;166754,23
+202606;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;294;909916,36
+202606;Complementar;9671013;ASHOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;98;50312,36
+202606;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;46;216465,85
+202606;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;23;129516,25
+202606;Complementar;2432307;CENTRO HOSPITALAR SANTA MARIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;65;37857,3
+202606;Complementar;2432307;CENTRO HOSPITALAR SANTA MARIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;76;156988,47
+202606;Complementar;0000485;FUNDACAO ALTINO VENTURA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;294;896521,55
+202606;Complementar;9460144;FUNDACAO ALTINO VENTURA;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;12;7246,89
+202606;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;03 Procedimentos clínicos;149;516693,34
+202606;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;04 Procedimentos cirúrgicos;671;3752715,36
+202606;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;10;6668,77
+202606;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1123;923688,32
+202606;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;701;1414707,17
+202606;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;29;185109,31
+202606;Complementar;2517019;HOSPITAL DAS CLINICAS DO CARPINA;Carpina;II Região de Saúde - PE;03 Procedimentos clínicos;31;14478
+202606;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;17;4946,07
+202606;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;819;1175051,32
+202606;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;745;3193763,65
+202606;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;6;3810
+202606;Complementar;2354888;HOSPITAL DE OLHOS SANTA LUZIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;5;21088,88
+202606;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;36;419248,2
+202606;Complementar;7551584;HOSPITAL DO VALE;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;56;378268,98
+202606;Complementar;7551584;HOSPITAL DO VALE;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;1;1897,43
+202606;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;37;56484,7
+202606;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;137;858349,39
+202606;Complementar;2703041;HOSPITAL E MATERNIDADE ALCIDES CURSINO;Buíque;VI Região de Saúde - PE;03 Procedimentos clínicos;8;4105,93
+202606;Complementar;2703041;HOSPITAL E MATERNIDADE ALCIDES CURSINO;Buíque;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;14;44033,52
+202606;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;03 Procedimentos clínicos;180;795832,56
+202606;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;193;547229,53
+202606;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;34;62265,03
+202606;Complementar;2344254;HOSPITAL JESUS PEQUENINO;Bezerros;IV Região de Saúde - PE;03 Procedimentos clínicos;50;234473,09
+202606;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2;8327,98
+202606;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;409;368211,87
+202606;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;115;245870,21
+202606;Complementar;3369293;HOSPITAL MEMORIAL ARCOVERDE LTDA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;64;184961,49
+202606;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;173;139305,78
+202606;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;95;361672,99
+202606;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;40;142961,59
+202606;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;125;258875,55
+202606;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5;51649,17
+202606;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;157;267997,69
+202606;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;158;2479037,68
+202606;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;199;3381534,08
+202606;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;42;13534,05
+202606;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;353;1478462,37
+202606;Complementar;4017455;HOSPITAL SAO JOSE;Pesqueira;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;76;124120,76
+202606;Complementar;2354551;HOSPITAL SAO LUIZ;Surubim;II Região de Saúde - PE;04 Procedimentos cirúrgicos;69;216446,48
+202606;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;56;363102,8
+202606;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;145;293224,14
+202606;Complementar;7152566;IBVASF;Petrolândia;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;52;125949,63
+202606;Complementar;6228852;ICIA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;39;180513,14
+202606;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;15;14172,6
+202606;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;2576;3752956,67
+202606;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1445;6713805,77
+202606;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;365;2692207,58
+202606;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;20;54921,86
+202606;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;38;400692,34
+202606;Complementar;4239423;INTENSIVA DAY HOSPITAL;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;100;465684,62
+202606;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;16;40022,02
+202606;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;6;12420
+202606;Complementar;5333504;MAX DAY HOSPITAL;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;128;427465,1
+202606;Complementar;3812553;MEMORIAL HOSPITAL DE GOIANA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;4;871,96
+202606;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;98;338799,52
+202606;Complementar;2713497;PRONTO SOCORRO SAO FRANCISCO LTDA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;33;217692,3
+202606;Complementar;2713497;PRONTO SOCORRO SAO FRANCISCO LTDA;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;2;5858,18
+202606;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;13;39843,36
+202606;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;5;10350
+202606;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;88;636402,28
+202606;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;84;199252,54
+202606;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;305;133956,33
+202606;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;154;90066,24
+202606;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;344;354642,09
+202606;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;04 Procedimentos cirúrgicos;371;1149330,29
+202606;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;725;351047,71
+202606;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;382;427829,96
+202606;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;8;7060
+202606;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;536;451505,5
+202606;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;260;313369,67
+202606;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;03 Procedimentos clínicos;300;116442,71
+202606;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;04 Procedimentos cirúrgicos;79;43046,11
+202606;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;463;552075
+202606;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;163;194583,34
+202606;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1;404,67
+202606;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;658;786313,21
+202606;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;555;2732211,92
+202606;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;8;7302,85
+202606;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;482;247128,84
+202606;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;365;544218,18
+202606;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;301;421789,08
+202606;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;391;449966,99
+202606;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;19;15683,15
+202606;OSS;9309594;HOSPITAL NOSSA SENHORA DE APARECIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;39;15749,72
+202606;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1;200
+202606;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;608;572222,45
+202606;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;202;1414343
+202606;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;815;581315,26
+202606;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;367;309339,32
+202606;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;03 Procedimentos clínicos;424;266101,77
+202606;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;04 Procedimentos cirúrgicos;299;274656,36
+202606;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;03 Procedimentos clínicos;365;249295,13
+202606;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;408;320144,04
+202606;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;1020;616149,77
+202606;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;560;476655,51
+202606;OSS;2428989;HOSPITAL SAO SEBASTIAO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;186;139454,72
+202606;OSS;2344858;MATERNIDADE BRITES DE ALBUQUERQUE;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;56;34069,34
+202606;OSS;7296762;UPAE ANTONIO SIMAO DOS SANTOS FIGUEIRA GARANHUNS;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;16;17027,78
+202606;OSS;7297394;UPAE DR EMANUEL ALIRIO BRANDAO PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;429;120363,61
+202606;OSS;7381344;UPAE MINISTRO FERNANDO LYRA CARUARU;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;69;50270,05
+202606;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;469;568129,37
+202606;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;229;190376,62
+202606;Rede própria;0000809;FUNDACAO HEMOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;226;252907,04
+202606;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3;1975,46
+202606;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;894;1929274,95
+202606;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;637;1929788,52
+202606;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;7;1505
+202606;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;972;1047761,24
+202606;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;466;836492,04
+202606;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;289;93619,5
+202606;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;04 Procedimentos cirúrgicos;78;40296,25
+202606;Rede própria;0000981;HOSPITAL CORREIA PICANCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;82;168511,46
+202606;Rede própria;2433044;HOSPITAL DA MIRUEIRA SANATORIO PADRE ANTONIO MANOEL;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;112;91897,85
+202606;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2;2879,94
+202606;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1657;2396041,08
+202606;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;918;3520586,87
+202606;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;18;34740
+202606;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;311;119641,79
+202606;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;96;57024,27
+202606;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;449;1267295,26
+202606;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;911;2045636,6
+202606;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;261;100196,98
+202606;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;04 Procedimentos cirúrgicos;81;36735,66
+202606;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;31;26659,35
+202606;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;471;825862,93
+202606;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;556;1511727,15
+202606;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;25;497868,35
+202606;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;83;58255,27
+202606;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1036;2061607,16
+202606;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;747;1284523,26
+202606;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1;1550
+202606;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;379;155211,65
+202606;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;83;46919,2
+202606;Rede própria;0001546;HOSPITAL PSIQUIATRICO ULYSSES PERNAMBUCANO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;348;175882,48
+202606;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;255;87484,02
+202606;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;37;14377,04
+202606;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;178;636275,91
+202606;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;622;907406,53
+202606;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;4;4474,28
+202606;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;483;316794,69
+202606;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;185;110018,07
+202606;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;438;220405,25
+202606;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;253;189835,32
+202606;Rede própria;2429586;HOSPITAL SAO LUCAS;Fernando de Noronha;I Região de Saúde - PE;03 Procedimentos clínicos;4;206,98
+202606;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;60;32077
+202606;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;304;831203,64
+202606;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;300;3723716,05
+202606;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;2;39997,56
+202607;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;170;180369,54
+202607;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;320;1065705,07
+202607;Complementar;9671013;ASHOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;78;39048,05
+202607;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;45;195758,39
+202607;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;21;49955,46
+202607;Complementar;2432307;CENTRO HOSPITALAR SANTA MARIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;35;20384,7
+202607;Complementar;2432307;CENTRO HOSPITALAR SANTA MARIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;94;178758,25
+202607;Complementar;0000485;FUNDACAO ALTINO VENTURA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;367;1204207,06
+202607;Complementar;9460144;FUNDACAO ALTINO VENTURA;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;25;50356,72
+202607;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;03 Procedimentos clínicos;124;296480,49
+202607;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;04 Procedimentos cirúrgicos;762;3297657,98
+202607;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;6;8051,88
+202607;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1127;923168,54
+202607;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;705;1365885,25
+202607;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;29;220723,19
+202607;Complementar;2517019;HOSPITAL DAS CLINICAS DO CARPINA;Carpina;II Região de Saúde - PE;03 Procedimentos clínicos;35;14009
+202607;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;18;6938,93
+202607;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;631;1036204,21
+202607;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;823;3098866,7
+202607;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;5;3175
+202607;Complementar;2354888;HOSPITAL DE OLHOS SANTA LUZIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;17;42670,81
+202607;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;32;434452,36
+202607;Complementar;7551584;HOSPITAL DO VALE;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;48;423310,64
+202607;Complementar;7551584;HOSPITAL DO VALE;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;1;1781,18
+202607;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;25;44121,07
+202607;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;165;901887,6
+202607;Complementar;2703041;HOSPITAL E MATERNIDADE ALCIDES CURSINO;Buíque;VI Região de Saúde - PE;03 Procedimentos clínicos;1;622,42
+202607;Complementar;2703041;HOSPITAL E MATERNIDADE ALCIDES CURSINO;Buíque;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;14;55213,82
+202607;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;03 Procedimentos clínicos;162;753060,51
+202607;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;163;380300
+202607;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;30;59201,53
+202607;Complementar;2344254;HOSPITAL JESUS PEQUENINO;Bezerros;IV Região de Saúde - PE;03 Procedimentos clínicos;51;214734,84
+202607;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;425;341501,63
+202607;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;113;280761,9
+202607;Complementar;3369293;HOSPITAL MEMORIAL ARCOVERDE LTDA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;42;145693,35
+202607;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;185;143832,26
+202607;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;164;479841,43
+202607;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;41;179218,67
+202607;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;138;274260,18
+202607;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3;23926,01
+202607;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;123;414235,39
+202607;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;227;3087169,99
+202607;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;287;2395710,82
+202607;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;47;9990,34
+202607;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;446;2235517,44
+202607;Complementar;4017455;HOSPITAL SAO JOSE;Pesqueira;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;98;286079,91
+202607;Complementar;2354551;HOSPITAL SAO LUIZ;Surubim;II Região de Saúde - PE;04 Procedimentos cirúrgicos;88;256688,64
+202607;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;59;386212
+202607;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;156;360329,81
+202607;Complementar;7152566;IBVASF;Petrolândia;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;15;43837,98
+202607;Complementar;6228852;ICIA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;32;143610,93
+202607;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;24;24288,86
+202607;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;2734;3768835,74
+202607;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1551;7284511,39
+202607;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;303;2088330,57
+202607;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;11;42873,84
+202607;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;31;385642,36
+202607;Complementar;4239423;INTENSIVA DAY HOSPITAL;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;112;451201,14
+202607;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;23;72765,5
+202607;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1;2070
+202607;Complementar;5333504;MAX DAY HOSPITAL;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;206;1079052,73
+202607;Complementar;3812553;MEMORIAL HOSPITAL DE GOIANA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;4;898,7
+202607;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;92;338608,09
+202607;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;17;35190
+202607;Complementar;2713497;PRONTO SOCORRO SAO FRANCISCO LTDA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;35;223260,47
+202607;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;11;39559,92
+202607;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;8;16560
+202607;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;103;643824,6
+202607;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;99;210377,75
+202607;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;331;129735,71
+202607;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;170;127139,4
+202607;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;341;272164,2
+202607;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;04 Procedimentos cirúrgicos;399;1161802,45
+202607;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1;635
+202607;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;891;516641,44
+202607;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;523;491165
+202607;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;11;9340
+202607;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;573;623693,74
+202607;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;325;350867,5
+202607;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;03 Procedimentos clínicos;280;115252,52
+202607;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;04 Procedimentos cirúrgicos;88;44559,36
+202607;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;449;504485,79
+202607;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;197;206620,49
+202607;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2;789,28
+202607;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;966;800816,6
+202607;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;558;2190036,2
+202607;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1;850
+202607;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;442;276899,59
+202607;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;338;417726,77
+202607;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;8;5080
+202607;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;208;493558,27
+202607;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;401;542449,09
+202607;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1;1358,63
+202607;OSS;9309594;HOSPITAL NOSSA SENHORA DE APARECIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;96;49611,66
+202607;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1;3977,72
+202607;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;544;573586,59
+202607;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;162;1076118,08
+202607;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;13;6615
+202607;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;751;542194,3
+202607;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;383;280031,89
+202607;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;03 Procedimentos clínicos;380;194227
+202607;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;04 Procedimentos cirúrgicos;299;221735,55
+202607;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;03 Procedimentos clínicos;380;276206,57
+202607;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;446;384119,79
+202607;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;854;364397,35
+202607;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;470;407963,47
+202607;OSS;2428989;HOSPITAL SAO SEBASTIAO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;191;109589,97
+202607;OSS;2344858;MATERNIDADE BRITES DE ALBUQUERQUE;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;69;39384,18
+202607;OSS;7296762;UPAE ANTONIO SIMAO DOS SANTOS FIGUEIRA GARANHUNS;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;29;27266,6
+202607;OSS;7297394;UPAE DR EMANUEL ALIRIO BRANDAO PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;434;96934
+202607;OSS;7381344;UPAE MINISTRO FERNANDO LYRA CARUARU;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;56;39001,26
+202607;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;499;470049,23
+202607;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;236;190149,36
+202607;Rede própria;0000809;FUNDACAO HEMOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;198;249877,18
+202607;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;788;2332748,87
+202607;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;692;2331217,69
+202607;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;16;7220
+202607;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1467;3083568,51
+202607;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;574;904725,92
+202607;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;281;90110,69
+202607;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;04 Procedimentos cirúrgicos;107;60085,29
+202607;Rede própria;0000981;HOSPITAL CORREIA PICANCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;102;192845,82
+202607;Rede própria;2433044;HOSPITAL DA MIRUEIRA SANATORIO PADRE ANTONIO MANOEL;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;135;144540,09
+202607;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1;3118,88
+202607;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1987;3000857,63
+202607;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1180;4610375,99
+202607;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;15;31219,45
+202607;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;337;157094,63
+202607;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;254;153397,81
+202607;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;623;1651684,41
+202607;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1115;2705794,8
+202607;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;3;1260
+202607;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;165;51839,48
+202607;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;04 Procedimentos cirúrgicos;95;43332,95
+202607;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;32;11735,32
+202607;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;532;693054,65
+202607;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;557;1561022,35
+202607;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;14;369758,4
+202607;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;23;30655,42
+202607;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;961;2466622,21
+202607;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;865;1681376,92
+202607;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;325;112346,66
+202607;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;107;53435,08
+202607;Rede própria;0001546;HOSPITAL PSIQUIATRICO ULYSSES PERNAMBUCANO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;368;176405,23
+202607;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;221;67391,36
+202607;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;98;52190,98
+202607;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;142;361929,1
+202607;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;711;1069951,9
+202607;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;3;3355,71
+202607;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;466;293375,92
+202607;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;248;154265
+202607;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;445;207157,76
+202607;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;303;224030,18
+202607;Rede própria;2429586;HOSPITAL SAO LUCAS;Fernando de Noronha;I Região de Saúde - PE;03 Procedimentos clínicos;18;3054,59
+202607;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;79;14086
+202607;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;311;954316,91
+202607;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;305;4049642,8
+202607;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1;3552,38
+202608;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;178;176315,82
+202608;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;298;1026036,85
+202608;Complementar;9671013;ASHOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;84;45541,43
+202608;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;45;230321,32
+202608;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;38;76343,74
+202608;Complementar;2432307;CENTRO HOSPITALAR SANTA MARIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;9;5241,78
+202608;Complementar;2432307;CENTRO HOSPITALAR SANTA MARIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;94;234197,38
+202608;Complementar;0000485;FUNDACAO ALTINO VENTURA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;240;733559,17
+202608;Complementar;9460144;FUNDACAO ALTINO VENTURA;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;14;28169,27
+202608;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;03 Procedimentos clínicos;131;464341,39
+202608;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;04 Procedimentos cirúrgicos;725;3444659,62
+202608;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;9;4737,77
+202608;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1152;844366,41
+202608;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;676;1298589,27
+202608;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;34;182903,12
+202608;Complementar;2517019;HOSPITAL DAS CLINICAS DO CARPINA;Carpina;II Região de Saúde - PE;03 Procedimentos clínicos;37;12261
+202608;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;19;5471,9
+202608;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;668;1154446,81
+202608;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;901;3732396,72
+202608;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;4;2540
+202608;Complementar;2354888;HOSPITAL DE OLHOS SANTA LUZIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;9;28835,4
+202608;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;46;427082,29
+202608;Complementar;7551584;HOSPITAL DO VALE;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;47;400934,52
+202608;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;62;89072,95
+202608;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;174;1097860,9
+202608;Complementar;2703041;HOSPITAL E MATERNIDADE ALCIDES CURSINO;Buíque;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;6;22267,48
+202608;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;03 Procedimentos clínicos;158;720488,75
+202608;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;232;600538,94
+202608;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;32;55486,48
+202608;Complementar;2344254;HOSPITAL JESUS PEQUENINO;Bezerros;IV Região de Saúde - PE;03 Procedimentos clínicos;49;228631,09
+202608;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1;431,75
+202608;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;449;489217,37
+202608;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;152;310717,44
+202608;Complementar;3369293;HOSPITAL MEMORIAL ARCOVERDE LTDA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;42;135121,05
+202608;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;199;144843,49
+202608;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;95;381662,51
+202608;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;36;166714,75
+202608;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;145;237494,11
+202608;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1;8352,59
+202608;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;169;447103,43
+202608;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;172;2652328,77
+202608;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;281;3261509,94
+202608;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;35;7372,89
+202608;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;444;2317811,17
+202608;Complementar;4017455;HOSPITAL SAO JOSE;Pesqueira;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;60;122727,52
+202608;Complementar;2354551;HOSPITAL SAO LUIZ;Surubim;II Região de Saúde - PE;04 Procedimentos cirúrgicos;130;387106,08
+202608;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;71;369582,73
+202608;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;172;351637,18
+202608;Complementar;7152566;IBVASF;Petrolândia;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;33;90423,01
+202608;Complementar;6228852;ICIA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;23;153098,87
+202608;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;24;20727,32
+202608;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;2588;3709883,16
+202608;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1545;7588040,25
+202608;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;363;2470469,02
+202608;Complementar;8025991;INSTITUTO ESPERANCA DE BENEFICENCIA EM SAUDE;Escada;III Região de Saúde - PE;03 Procedimentos clínicos;77;52329,17
+202608;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;14;30131,27
+202608;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;34;286137,19
+202608;Complementar;4239423;INTENSIVA DAY HOSPITAL;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;153;640496,3
+202608;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;19;60298,31
+202608;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;3;6210
+202608;Complementar;5333504;MAX DAY HOSPITAL;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;187;1066024,03
+202608;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;83;294464,77
+202608;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;8;16560
+202608;Complementar;2713497;PRONTO SOCORRO SAO FRANCISCO LTDA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;34;211616,44
+202608;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;21;77458,08
+202608;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;3;6210
+202608;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;129;692731,87
+202608;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;65;235790,28
+202608;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;289;111548,71
+202608;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;180;131159,16
+202608;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;355;345245,53
+202608;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;04 Procedimentos cirúrgicos;361;1006568,47
+202608;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1;635
+202608;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;826;503565,76
+202608;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;488;479032,43
+202608;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;15;11505
+202608;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;575;600138,13
+202608;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;319;416306,87
+202608;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;03 Procedimentos clínicos;288;113839,55
+202608;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;04 Procedimentos cirúrgicos;87;45813,12
+202608;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;430;444626,6
+202608;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;209;240977,26
+202608;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;1070;1189764,93
+202608;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;661;3099781,15
+202608;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;474;303115,13
+202608;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;403;488704,61
+202608;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;184;524031,77
+202608;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;391;425917,88
+202608;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;28;18298,63
+202608;OSS;9309594;HOSPITAL NOSSA SENHORA DE APARECIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;175;93727,99
+202608;OSS;9309594;HOSPITAL NOSSA SENHORA DE APARECIDA;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1;984,04
+202608;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2;6726,44
+202608;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;560;581722,31
+202608;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;171;1254504,29
+202608;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1;3053,63
+202608;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;729;421456,68
+202608;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;372;290535,69
+202608;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;03 Procedimentos clínicos;385;230178,62
+202608;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;04 Procedimentos cirúrgicos;374;296342,75
+202608;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;03 Procedimentos clínicos;336;263716,47
+202608;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;534;417845,98
+202608;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;777;399496,14
+202608;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;388;274726,37
+202608;OSS;2428989;HOSPITAL SAO SEBASTIAO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;195;111857,14
+202608;OSS;2344858;MATERNIDADE BRITES DE ALBUQUERQUE;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;67;44114,51
+202608;OSS;7296762;UPAE ANTONIO SIMAO DOS SANTOS FIGUEIRA GARANHUNS;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;26;20430,94
+202608;OSS;7297394;UPAE DR EMANUEL ALIRIO BRANDAO PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;436;99255,3
+202608;OSS;7381344;UPAE MINISTRO FERNANDO LYRA CARUARU;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;73;59696,84
+202608;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;518;407359,85
+202608;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;273;218579,37
+202608;Rede própria;0000809;FUNDACAO HEMOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;160;182976,95
+202608;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;776;2213836,32
+202608;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;716;2381403,83
+202608;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;5;2755
+202608;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1172;1284615,39
+202608;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;635;909427,8
+202608;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;263;83452,42
+202608;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;04 Procedimentos cirúrgicos;76;45350,37
+202608;Rede própria;0000981;HOSPITAL CORREIA PICANCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;101;195940,85
+202608;Rede própria;2433044;HOSPITAL DA MIRUEIRA SANATORIO PADRE ANTONIO MANOEL;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;121;125649,61
+202608;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1957;2653699,56
+202608;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1135;4582437,12
+202608;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;2;1477,26
+202608;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;210;82646,93
+202608;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;96;53230,84
+202608;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;346;516338,49
+202608;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1071;2669589,71
+202608;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1;420
+202608;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;186;64848,98
+202608;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;04 Procedimentos cirúrgicos;68;26310,73
+202608;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;26;11136,76
+202608;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;497;806583,75
+202608;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;642;1632770,58
+202608;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;26;331413,2
+202608;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;46;20940,69
+202608;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1066;2289930,18
+202608;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;942;1919919,11
+202608;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;350;114403,29
+202608;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;95;51028,2
+202608;Rede própria;0001546;HOSPITAL PSIQUIATRICO ULYSSES PERNAMBUCANO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;381;197008,17
+202608;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;216;76455,77
+202608;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;103;62208,77
+202608;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;108;347562,38
+202608;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;628;946568,56
+202608;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;528;400115,36
+202608;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;298;211215,12
+202608;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;370;181342,95
+202608;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;345;222732,04
+202608;Rede própria;2429586;HOSPITAL SAO LUCAS;Fernando de Noronha;I Região de Saúde - PE;03 Procedimentos clínicos;2;99,49
+202608;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;29;7056,88
+202608;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;288;866268,12
+202608;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;329;4120183,5
+202609;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;164;175208,56
+202609;Complementar;2429004;APAMI DE VITORIA DE SANTO ANTAO;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;296;1012191,59
+202609;Complementar;9671013;ASHOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;83;42176,88
+202609;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;37;247028,14
+202609;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;26;41121,68
+202609;Complementar;2432307;CENTRO HOSPITALAR SANTA MARIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;24;13978,08
+202609;Complementar;2432307;CENTRO HOSPITALAR SANTA MARIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;118;276388,44
+202609;Complementar;0000485;FUNDACAO ALTINO VENTURA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;384;1273044,33
+202609;Complementar;9460144;FUNDACAO ALTINO VENTURA;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;7;22656,13
+202609;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;03 Procedimentos clínicos;98;279259,74
+202609;Complementar;2343738;HOSPITAL ARMINDO MOURA;Moreno;I Região de Saúde - PE;04 Procedimentos cirúrgicos;674;3232007,34
+202609;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;10;10945,47
+202609;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1155;1046174,33
+202609;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;673;1313208,2
+202609;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;25;121126,54
+202609;Complementar;2517019;HOSPITAL DAS CLINICAS DO CARPINA;Carpina;II Região de Saúde - PE;03 Procedimentos clínicos;38;13850
+202609;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;22;7185,57
+202609;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;672;918594,63
+202609;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1158;4931884,83
+202609;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1;635
+202609;Complementar;2354888;HOSPITAL DE OLHOS SANTA LUZIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;11;26590,19
+202609;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;49;416661,05
+202609;Complementar;7551584;HOSPITAL DO VALE;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;45;388998,63
+202609;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;36;77884,75
+202609;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;169;955347,77
+202609;Complementar;2703041;HOSPITAL E MATERNIDADE ALCIDES CURSINO;Buíque;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;11;43564,18
+202609;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;03 Procedimentos clínicos;137;709940,49
+202609;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;221;571989,99
+202609;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;15;20202,39
+202609;Complementar;2344254;HOSPITAL JESUS PEQUENINO;Bezerros;IV Região de Saúde - PE;03 Procedimentos clínicos;49;233058,73
+202609;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;441;396254,9
+202609;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;115;238149,87
+202609;Complementar;3369293;HOSPITAL MEMORIAL ARCOVERDE LTDA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;52;144722,08
+202609;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;211;149729,72
+202609;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;133;485187,11
+202609;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;39;148194,9
+202609;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;146;250598,16
+202609;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;9;61080,39
+202609;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;108;398257,76
+202609;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;217;3702303,78
+202609;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;220;2060095,76
+202609;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;51;12279,19
+202609;Complementar;2777460;HOSPITAL SANTO AMARO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;406;2009318,12
+202609;Complementar;4017455;HOSPITAL SAO JOSE;Pesqueira;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;65;145085,6
+202609;Complementar;2354551;HOSPITAL SAO LUIZ;Surubim;II Região de Saúde - PE;04 Procedimentos cirúrgicos;63;189540,88
+202609;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;61;359399,14
+202609;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;179;325931,09
+202609;Complementar;7152566;IBVASF;Petrolândia;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;94;281016,78
+202609;Complementar;6228852;ICIA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;29;167197,64
+202609;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;21;15877,18
+202609;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;2623;4142799,96
+202609;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1451;7398002
+202609;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;297;2623206,05
+202609;Complementar;8025991;INSTITUTO ESPERANCA DE BENEFICENCIA EM SAUDE;Escada;III Região de Saúde - PE;03 Procedimentos clínicos;83;67470,11
+202609;Complementar;8025991;INSTITUTO ESPERANCA DE BENEFICENCIA EM SAUDE;Escada;III Região de Saúde - PE;04 Procedimentos cirúrgicos;16;57670,31
+202609;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;26;108997,71
+202609;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;54;634626,35
+202609;Complementar;4239423;INTENSIVA DAY HOSPITAL;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;110;322751,27
+202609;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;19;68535,92
+202609;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;3;6210
+202609;Complementar;5333504;MAX DAY HOSPITAL;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;161;858636,28
+202609;Complementar;3812553;MEMORIAL HOSPITAL DE GOIANA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;6;1413,07
+202609;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;81;305929,77
+202609;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;3;6210
+202609;Complementar;2713497;PRONTO SOCORRO SAO FRANCISCO LTDA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;33;220117,81
+202609;Complementar;2713497;PRONTO SOCORRO SAO FRANCISCO LTDA;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;1;1840,78
+202609;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;26;97927,2
+202609;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;3;6210
+202609;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;128;865294,51
+202609;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;100;378024,87
+202609;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;268;103776,43
+202609;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;170;121797,04
+202609;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;351;332747,08
+202609;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;04 Procedimentos cirúrgicos;335;992153,8
+202609;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;2;1270
+202609;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;879;513402,52
+202609;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;510;518934,85
+202609;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;548;567080,61
+202609;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;261;270382,95
+202609;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;03 Procedimentos clínicos;249;104816,13
+202609;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;04 Procedimentos cirúrgicos;70;37695,3
+202609;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;437;472217,87
+202609;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;199;226869,9
+202609;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1;9765,87
+202609;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;1079;1233127,78
+202609;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;619;3033650,24
+202609;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;14;13332,13
+202609;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;469;313094,36
+202609;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;326;438764,53
+202609;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;7;4445
+202609;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;210;532640,82
+202609;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;345;402443,93
+202609;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;6;5318,15
+202609;OSS;9309594;HOSPITAL NOSSA SENHORA DE APARECIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;186;113833,38
+202609;OSS;9309594;HOSPITAL NOSSA SENHORA DE APARECIDA;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;4;2259,04
+202609;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3;9444,73
+202609;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;606;608854,38
+202609;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;190;1307423,13
+202609;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;11;6440
+202609;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;693;444496,73
+202609;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;353;270498,25
+202609;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;03 Procedimentos clínicos;384;191737,47
+202609;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;04 Procedimentos cirúrgicos;339;238865,76
+202609;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;03 Procedimentos clínicos;271;179723,51
+202609;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;424;338876,95
+202609;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;765;365192,13
+202609;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;296;240785,83
+202609;OSS;2428989;HOSPITAL SAO SEBASTIAO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;166;98703,46
+202609;OSS;2344858;MATERNIDADE BRITES DE ALBUQUERQUE;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;57;36875,34
+202609;OSS;7296762;UPAE ANTONIO SIMAO DOS SANTOS FIGUEIRA GARANHUNS;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;19;12673,92
+202609;OSS;7297394;UPAE DR EMANUEL ALIRIO BRANDAO PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;444;107586,55
+202609;OSS;7381344;UPAE MINISTRO FERNANDO LYRA CARUARU;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;8;3292
+202609;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;457;418785,93
+202609;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;236;176050,64
+202609;Rede própria;0000809;FUNDACAO HEMOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;162;142375,13
+202609;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;737;2033855,91
+202609;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;742;1578670,08
+202609;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;14;4270
+202609;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1177;1598709,7
+202609;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;611;984555,26
+202609;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;282;86142,49
+202609;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;04 Procedimentos cirúrgicos;108;60584,71
+202609;Rede própria;0000981;HOSPITAL CORREIA PICANCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;108;199331,28
+202609;Rede própria;2433044;HOSPITAL DA MIRUEIRA SANATORIO PADRE ANTONIO MANOEL;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;125;105814,47
+202609;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2;3897,78
+202609;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;2012;2751630,95
+202609;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1089;3913714,42
+202609;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;282;138286,62
+202609;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;169;103864,74
+202609;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;845;1700808,06
+202609;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1195;3004566,79
+202609;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;202;72117,62
+202609;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;04 Procedimentos cirúrgicos;69;30657,62
+202609;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;38;19180,43
+202609;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;550;860224,95
+202609;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;577;1557683,49
+202609;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;8;35384,07
+202609;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;29;33066,81
+202609;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;644;1879646,24
+202609;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;686;1313308,69
+202609;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;332;128895,82
+202609;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;99;55379,92
+202609;Rede própria;0001546;HOSPITAL PSIQUIATRICO ULYSSES PERNAMBUCANO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;390;179332,44
+202609;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;212;62017,1
+202609;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;166;91386,19
+202609;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;209;641922,51
+202609;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;686;1042826,56
+202609;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;4;4474,28
+202609;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;478;243216,23
+202609;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;250;184041,87
+202609;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;516;227952,22
+202609;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;370;290822,36
+202609;Rede própria;2429586;HOSPITAL SAO LUCAS;Fernando de Noronha;I Região de Saúde - PE;03 Procedimentos clínicos;12;624,22
+202609;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;50;9879,36
+202609;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;262;675965,91
+202609;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;313;3576577,18
+202609;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;2;46456,24
