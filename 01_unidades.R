@@ -47,7 +47,12 @@ main <- function() {
   assinatura <- paste(escolhidos[, paste(nome, tamanho, data, sep = "|")], collapse = ";")
 
   ctrl <- ler_controle(UNID$controle, "fonte")
-  ultimos <- lst[, .(mes = max(mes)), by = ano]$mes
+  # Cadastro com vínculo SUS: último mês de cada ano (planilhas anuais) e todos os
+  # meses dos dois últimos anos (planilhas mensais)
+  ultimos <- unique(c(lst[, .(mes = max(mes)), by = ano]$mes,
+                      lst[as.integer(ano) >= as.integer(max(ano)) - 1L]$mes))
+  escolhidos <- unique(rbindlist(list(escolhidos, lst[mes %chin% ultimos]), use.names = TRUE), by = "mes")
+  assinatura <- paste(escolhidos[, paste(nome, tamanho, data, sep = "|")], collapse = ";")
   arq_ano <- file.path(UNID$dir_ano, paste0("st_", ultimos, ".parquet"))
   if (!tem_flag("reprocessar-tudo") && file.exists(UNID$saida) && all(file.exists(arq_ano)) &&
       identical(ctrl[fonte == "CNES-ST"]$assinatura, assinatura)) {

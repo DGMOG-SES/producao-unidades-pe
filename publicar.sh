@@ -2,7 +2,7 @@
 # Grava no repositório o que mudou em dados/ e planilhas/ (usado no GitHub Actions).
 # Uso: bash publicar.sh "mensagem do commit"
 set -u
-git add dados planilhas 2>/dev/null
+git add dados planilhas planilhas_mensais 2>/dev/null
 if git diff --cached --quiet; then
   echo "Sem mudanças para publicar."
   exit 0

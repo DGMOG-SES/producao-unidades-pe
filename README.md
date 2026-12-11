@@ -1,4 +1,4 @@
-# Produção e valor por unidade de saúde – Pernambuco (2019 a 2026)
+# Produção e valor por unidade de saúde – Pernambuco (2019 em diante)
 
 Planilhas de produção e valor da rede estadual de saúde de PE, por unidade,
 a partir dos dados abertos do DATASUS (SIA, SIH, CNES e SIGTAP). Os dados vêm
@@ -37,6 +37,20 @@ mm/aaaa…, sujeitos a alteração"); quando o ano já está completo, não há 
 | `atualizacao.csv` | Último mês disponível de cada fonte e data da geração | | |
 
 
+## Planilhas mensais do ano corrente
+
+A pasta `planilhas_mensais/` tem **as mesmas planilhas** (00 a 10, mesmas abas e regras), mas
+com os **meses do ano corrente** nas colunas no lugar dos anos (ex.: jan/2026 … set/2026\*).
+O ano corrente é o do último mês do SIA já baixado: na virada do ano, a pasta continua no
+ano anterior até o DATASUS publicar janeiro, e então passa sozinha para o ano novo.
+
+- Produção (01 a 05 e 07): um mês por coluna, pela competência de processamento.
+- CNES (06, 08 e 09): a posição de cada mês publicado do CNES no ano (o CNES costuma ter um
+  mês a mais que o SIA/SIH). A 10 é igual à das anuais (mês mais recente).
+- O último mês leva o asterisco de dados preliminares.
+
+Gerada pelo mesmo `04_planilhas.R`, com `--mensal`.
+
 ## Baixar todas as planilhas de uma vez
 
 A cada atualização em que as planilhas mudam, o GitHub publica um `planilhas.zip` com todas
@@ -44,6 +58,10 @@ elas em **Releases** (área de downloads do repositório). A versão mais recent
 mesmo link:
 
 https://github.com/DGMOG-SES/producao-unidades-pe/releases/latest/download/planilhas.zip
+
+E as mensais do ano corrente, em `planilhas_mensais.zip`:
+
+https://github.com/DGMOG-SES/producao-unidades-pe/releases/latest/download/planilhas_mensais.zip
 
 As versões anteriores ficam listadas em
 https://github.com/DGMOG-SES/producao-unidades-pe/releases (script `publicar_release.sh`).
@@ -67,8 +85,9 @@ M/1 municipal, `GESTAO.CNV`); no SIA, `PA_CONDIC` (E estadual, P municipal, D
 dupla, `TPGESTAO.CNV`). A seleção "Gestão: Estadual" dos logs da área é E.
 
 **Período e competência.** Mês de processamento: no SIA, o movimento
-(`PA_MVM`); no SIH, `ANO_CMPT`/`MES_CMPT`. Vai de 01/2019 até 12/2026 (ou o
-último mês publicado). Cada movimento traz também produção atrasada de meses
+(`PA_MVM`); no SIH, `ANO_CMPT`/`MES_CMPT`. Vai de 01/2019 até o último mês publicado; o
+fim do período é o mês corrente (`CFG$fim` em `utils.R`), então os anos seguintes entram
+sozinhos, sem mudar o código. Cada movimento traz também produção atrasada de meses
 anteriores, então **os últimos 3 a 4 meses são parciais**. A base do SIA guarda
 também `PA_CMP` (competência de atendimento) para quem precisar dessa visão.
 
@@ -88,12 +107,12 @@ início do `04_planilhas.R`. Para mudar o período, edite `inicio` e `fim` em `u
 
 | Script | O que faz | Saída |
 |---|---|---|
-| `01_unidades.R` | Baixa o CNES-ST de PE (primeiro e último mês de cada ano) e guarda natureza jurídica, tipo e município de cada CNES; grava também o cadastro de dezembro de cada ano com o vínculo SUS | `dados/referencias/cnes_st_pe.csv` e `dados/cnes_st/*.parquet` |
-| `01b_leitos.R` | CNES-LT de PE: o mês de dezembro de cada ano e o último mês do ano corrente; guarda leitos existentes, SUS e não SUS por CNES, tipo de leito, especialidade, tipo de gestão e natureza jurídica | `dados/leitos/*.parquet` → `dados/saida/leitos.parquet` |
+| `01_unidades.R` | Baixa o CNES-ST de PE (primeiro e último mês de cada ano) e guarda natureza jurídica, tipo e município de cada CNES; grava também o cadastro de dezembro de cada ano (e de todos os meses dos dois últimos anos) com o vínculo SUS | `dados/referencias/cnes_st_pe.csv` e `dados/cnes_st/*.parquet` |
+| `01b_leitos.R` | CNES-LT de PE: o mês de dezembro de cada ano, o último mês do ano corrente e todos os meses dos dois últimos anos (para as mensais); guarda leitos existentes, SUS e não SUS por CNES, tipo de leito, especialidade, tipo de gestão e natureza jurídica | `dados/leitos/*.parquet` → `dados/saida/leitos.parquet` |
 | `02_sia.R` | SIA-PA de PE por movimento, toda a produção do estado; agrega por movimento, competência, CNES, gestor, procedimento, CBO (só nas consultas 0301), município, tipo de unidade e de prestador, natureza jurídica, financiamento e instrumento de registro | `dados/sia/*.parquet` → `dados/saida/sia_unidades.parquet` |
 | `03_sih.R` | SIH-RD de PE por mês, todas as AIH do estado; agrega por competência, CNES, gestor, procedimento, leito, caráter, complexidade, tipo de AIH, natureza jurídica, município e financiamento | `dados/sih/*.parquet` → `dados/saida/sih_unidades.parquet` |
-| `04_planilhas.R` | Classifica as unidades, baixa o SIGTAP e os nomes do CNES e grava as planilhas 00 a 10 | `planilhas/` |
-| `publicar.sh` | Grava no repositório o que mudou em `dados/` e `planilhas/` | |
+| `04_planilhas.R` | Classifica as unidades, baixa o SIGTAP e os nomes do CNES e grava as planilhas 00 a 10; com `--mensal`, as mesmas planilhas por mês do ano corrente | `planilhas/` e `planilhas_mensais/` |
+| `publicar.sh` | Grava no repositório o que mudou em `dados/`, `planilhas/` e `planilhas_mensais/` | |
 | `publicar_release.sh` | Publica `planilhas.zip` em Releases quando as planilhas mudam | |
 | `juntar_partes.R` | Junta as partes baixadas em paralelo pela carga paralela | |
 | `utils.R` | Funções comuns (FTP, leitura de .dbc, controle do que já foi processado) e configuração | |

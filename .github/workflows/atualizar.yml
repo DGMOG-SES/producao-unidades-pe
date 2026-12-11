@@ -96,7 +96,9 @@ jobs:
 
       - name: 04 Planilhas
         if: always()
-        run: Rscript 04_planilhas.R
+        run: |
+          Rscript 04_planilhas.R
+          Rscript 04_planilhas.R --mensal
 
       - name: Publicar no repositório
         if: always()

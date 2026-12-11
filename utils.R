@@ -14,8 +14,8 @@ CFG <- list(
   dir_planilhas = Sys.getenv("PROD_DIR_PLANILHAS", "planilhas"),
   # Primeiro mês do período (movimento do SIA / mês do arquivo do SIH)
   inicio     = "201901",
-  # Último mês do período: dezembro de 2026
-  fim        = "202612",
+  # Último mês do período: o mês corrente (a série segue sozinha nos anos seguintes)
+  fim        = format(Sys.Date(), "%Y%m"),
   uf         = "PE",
   # Código do gestor estadual de PE no SIA (PA_GESTAO) e no SIH (UF_ZI)
   gestor_estadual = "260000",

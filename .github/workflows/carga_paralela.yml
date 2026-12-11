@@ -150,7 +150,9 @@ jobs:
         run: Rscript 01b_leitos.R
 
       - name: 04 Planilhas
-        run: Rscript 04_planilhas.R
+        run: |
+          Rscript 04_planilhas.R
+          Rscript 04_planilhas.R --mensal
 
       - name: Publicar planilhas
         run: bash publicar.sh "Atualiza planilhas após carga paralela ($(date +%Y-%m-%d))"

@@ -42,7 +42,10 @@ source("utils.R")
 
 SAIDA <- file.path(CFG$dir_dados, "saida")
 REF   <- file.path(CFG$dir_dados, "referencias")
-PLAN  <- CFG$dir_planilhas
+# --mensal: mesmas planilhas, com os meses do ano corrente nas colunas, em planilhas_mensais/
+MENSAL <- tem_flag("mensal")
+PLAN  <- if (MENSAL) paste0(CFG$dir_planilhas, "_mensais") else CFG$dir_planilhas
+rot_periodo <- function(p) if (MENSAL && is.numeric(p)) vapply(as.character(p), mes_txt, "") else as.character(p)
 
 # ---- Regras de cada tema (editar aqui) ----------------------------------------
 
@@ -342,9 +345,10 @@ unidades_ano <- function(dt, unidades, anos, rotulo_qtd, agrupar = "TIPO_REDE", 
 
 escrever_tabela <- function(wb, aba, r, ref = NULL) {
   n_id <- length(r$ids); n_anos <- length(r$anos)
-  rot_anos <- as.character(r$anos)
-  # "*" no último ano quando ele é o ano do último mês de referência
-  marca <- !is.null(ref) && is.numeric(r$anos) && as.character(max(r$anos)) == substr(ref$mes, 1, 4)
+  rot_anos <- unname(rot_periodo(r$anos))
+  # "*" no último ano (ou mês, nas mensais) quando ele é o do último mês de referência
+  marca <- !is.null(ref) && is.numeric(r$anos) &&
+    as.character(max(r$anos)) == (if (MENSAL) ref$mes else substr(ref$mes, 1, 4))
   if (marca) rot_anos[n_anos] <- paste0(rot_anos[n_anos], "*")
   cab1 <- c(fcoalesce(unname(ROTULOS[r$ids]), r$ids), as.vector(rbind(rot_anos, "")))
   cab2 <- c(rep("", n_id), rep(r$rotulos, n_anos))
@@ -493,7 +497,7 @@ main <- function() {
                 list.files(file.path(CFG$dir_dados, "cnes_st"), "\\.parquet$", full.names = TRUE),
                 file.path(CFG$dir_dados, "controle", c("sia_processados_v3.csv", "sih_processados_v2.csv")))
   hash <- paste(tools::md5sum(entradas[file.exists(entradas)]), collapse = "")
-  arq_hash <- file.path(CFG$dir_dados, "controle", "planilhas_hash.txt")
+  arq_hash <- file.path(CFG$dir_dados, "controle", if (MENSAL) "planilhas_mensais_hash.txt" else "planilhas_hash.txt")
   if (!tem_flag("forcar") && file.exists(arq_hash) && identical(readLines(arq_hash), hash) &&
       file.exists(file.path(PLAN, "02_internamentos.xlsx"))) {
     log_msg("Entradas sem mudança; planilhas mantidas.")
@@ -509,29 +513,36 @@ main <- function() {
   # os meses daquele ano em diante): durante a carga histórica, os anos antigos
   # entram sozinhos à medida que são baixados.
   inicio <- primeiro_ano_completo()
-  log_msg("Planilhas a partir de %s", inicio)
+  # Mensais: o ano corrente = ano do último mês do SIA já baixado
+  ano_cor <- substr(max(meses_sia()), 1, 4)
+  if (MENSAL) inicio <- paste0(ano_cor, "01")
+  log_msg("Planilhas %s a partir de %s", if (MENSAL) "mensais" else "anuais", inicio)
   # Só os meses registrados como baixados no layout atual: partições antigas
   # (layout anterior, ainda não refeitas) ficam de fora até serem refeitas.
   sia <- ler_parquet(arq_sia)[PA_MVM >= inicio & PA_MVM <= CFG$fim & PA_MVM %chin% meses_sia()]
-  if (file.exists(arq_lt)) lt <- ler_parquet(arq_lt)[COMPETENCIA >= inicio & COMPETENCIA <= CFG$fim]
+  # CNES: anuais usam o último mês de cada ano; mensais, todos os meses do ano corrente
+  so_ref <- function(x) if (MENSAL) x[substr(COMPETENCIA, 1, 4) == ano_cor] else
+    x[x[, .I[COMPETENCIA == max(COMPETENCIA)], by = .(substr(COMPETENCIA, 1, 4))]$V1]
+  if (file.exists(arq_lt)) lt <- so_ref(ler_parquet(arq_lt)[COMPETENCIA >= inicio & COMPETENCIA <= CFG$fim])
   sih <- ler_parquet(arq_sih)[COMPETENCIA >= inicio & COMPETENCIA <= CFG$fim & COMPETENCIA %chin% meses_sih()]
   for (cl in c("PA_CONDIC", "PA_UFMUN", "PA_CATEND")) if (!cl %in% names(sia)) set(sia, j = cl, value = NA_character_)
   for (cl in c("TP_GESTAO", "MUNIC_MOV")) if (!cl %in% names(sih)) set(sih, j = cl, value = NA_character_)
-  sia[, `:=`(ANO = as.integer(substr(PA_MVM, 1, 4)), GESTAO = gestao_sia(PA_CONDIC),
+  sia[, `:=`(ANO = as.integer(if (MENSAL) PA_MVM else substr(PA_MVM, 1, 4)), GESTAO = gestao_sia(PA_CONDIC),
              GRUPO = substr(PA_PROC_ID, 1, 2), QTD = QTD_APROVADA, VALOR = VALOR_APROVADO)]
-  sih[, `:=`(ANO = as.integer(substr(COMPETENCIA, 1, 4)), GESTAO = gestao_sih(TP_GESTAO),
+  sih[, `:=`(ANO = as.integer(if (MENSAL) COMPETENCIA else substr(COMPETENCIA, 1, 4)), GESTAO = gestao_sih(TP_GESTAO),
              GRUPO = substr(PROC_REA, 1, 2), QTD = N_AIH, VALOR = VALOR_TOTAL)]
   log_msg("Gestão (registros) SIA: %s | SIH: %s",
           paste(sia[, .N, by = GESTAO][, paste(GESTAO, N, sep = "=")], collapse = ", "),
           paste(sih[, .N, by = GESTAO][, paste(GESTAO, N, sep = "=")], collapse = ", "))
-  anos <- seq(as.integer(substr(inicio, 1, 4)), max(c(sia$ANO, sih$ANO)))
+  anos <- if (MENSAL) sort(unique(c(sia$ANO, sih$ANO))) else seq(as.integer(substr(inicio, 1, 4)), max(c(sia$ANO, sih$ANO)))
 
   # Cadastro de dezembro de cada ano (01_unidades.R), para os estabelecimentos SUS
   arqs_st <- list.files(file.path(CFG$dir_dados, "cnes_st"), "\\.parquet$", full.names = TRUE)
   st_ano <- if (length(arqs_st)) rbindlist(lapply(arqs_st, ler_parquet), use.names = TRUE, fill = TRUE) else NULL
   if (!is.null(st_ano)) {
-    st_ano[, ANO := as.integer(substr(COMPETENCIA, 1, 4))]
-    st_ano <- st_ano[ANO %in% anos & VINC_SUS == "1"]
+    st_ano <- so_ref(st_ano)
+    st_ano[, ANO := as.integer(if (MENSAL) COMPETENCIA else substr(COMPETENCIA, 1, 4))]
+    st_ano <- st_ano[(MENSAL | ANO %in% anos) & VINC_SUS == "1"]
   }
   mun_prod <- rbind(sia[, .(CNES, MUN_PROD = PA_UFMUN)], sih[, .(CNES, MUN_PROD = MUNIC_MOV)],
                     if (!is.null(lt)) lt[, .(CNES, MUN_PROD = CODUFMUN)],
@@ -648,10 +659,12 @@ main <- function() {
                   atualizacao, csv = csv_tema(pt, unidades, c("GESTAO", "TIPO_DE_PARTO", "PROCEDIMENTO")),
                   itens = c(Unidades = "Todas as unidades de PE com parto, separadas pela gestão da AIH (campo GESTAO)."))
 
+  # Planilhas do CNES (06, 08, 09): nas mensais, os meses publicados do CNES no ano corrente
+  anos_cn <- if (MENSAL) sort(unique(as.integer(c(lt$COMPETENCIA, st_ano$COMPETENCIA)))) else anos
   # 06 Leitos (todo o estado, por tipo de gestão)
   if (!is.null(lt) && nrow(lt)) {
     tipos <- ler_csv("referencias/leitos_tipo.csv"); esp <- ler_csv("referencias/leitos_especialidade.csv")
-    lt[, `:=`(ANO = as.integer(substr(COMPETENCIA, 1, 4)),
+    lt[, `:=`(ANO = as.integer(if (MENSAL) COMPETENCIA else substr(COMPETENCIA, 1, 4)),
               GESTAO = fcase(TPGESTAO == "E", "Estadual", TPGESTAO == "M", "Municipal", TPGESTAO == "D", "Dupla",
                              TPGESTAO %chin% c("S", "Z"), "Sem gestão", default = "Não informada"),
               TIPO_DE_LEITO = fcoalesce(tipos$TIPO_LEITO[match(TP_LEITO, tipos$TP_LEITO)], paste("Tipo", TP_LEITO)),
@@ -660,10 +673,10 @@ main <- function() {
     rl <- list(rotulos = c("Existentes", "SUS"), formatos = c("#,##0", "#,##0"))
     meses_ref <- paste(sort(unique(lt$COMPETENCIA)), collapse = ", ")
     abas_lt <- list(
-      Geral = do.call(por_gestao, c(list(lt, "TIPO_DE_LEITO", NULL, anos, tipos$TIPO_LEITO, NULL, "Existentes", c(24, 12)), rl)),
-      `Por especialidade` = do.call(por_gestao, c(list(lt, "TIPO_DE_LEITO", "ESPECIALIDADE_LEITO", anos, tipos$TIPO_LEITO,
+      Geral = do.call(por_gestao, c(list(lt, "TIPO_DE_LEITO", NULL, anos_cn, tipos$TIPO_LEITO, NULL, "Existentes", c(24, 12)), rl)),
+      `Por especialidade` = do.call(por_gestao, c(list(lt, "TIPO_DE_LEITO", "ESPECIALIDADE_LEITO", anos_cn, tipos$TIPO_LEITO,
                                                       sort(unique(lt$ESPECIALIDADE_LEITO)), "Existentes", c(24, 40, 12)), rl)),
-      Unidades = do.call(unidades_ano, c(list(lt, unidades, anos, "Existentes", "GESTAO"), rl)))
+      Unidades = do.call(unidades_ano, c(list(lt, unidades, anos_cn, "Existentes", "GESTAO"), rl)))
     gravar_planilha("06_leitos", abas_lt, "Leitos por tipo de leito e tipo de gestão",
                     paste("CNES-LT (Leitos_Especialidade.def do TabWin): leitos existentes (QT_EXIST, a Freqüência do TabWin)",
                           "e leitos SUS (QT_SUS), por tipo de leito (TIP1LEIT.CNV), especialidade (ESP_LEIT.CNV) e tipo de",
@@ -694,9 +707,9 @@ main <- function() {
   # Eletivas da Portaria 339: SIA + SIH, como nos dois logs da área
   ele <- rbind(
     sia[PA_PROC_ID %chin% p339 & GRUPO == "04" & PA_CATEND == "01" & GESTAO == "Estadual",
-        .(ANO_EXEC = as.character(ANO), MES = substr(PA_MVM, 5, 6), FONTE = "Ambulatorial (SIA)", QTD, VALOR)],
+        .(ANO_EXEC = substr(PA_MVM, 1, 4), MES = substr(PA_MVM, 5, 6), FONTE = "Ambulatorial (SIA)", QTD, VALOR)],
     sih[PROC_REA %chin% p339 & GRUPO == "04" & CAR_INT == "01" & GESTAO == "Estadual",
-        .(ANO_EXEC = as.character(ANO), MES = substr(COMPETENCIA, 5, 6), FONTE = "Hospitalar (SIH)", QTD, VALOR)])
+        .(ANO_EXEC = substr(COMPETENCIA, 1, 4), MES = substr(COMPETENCIA, 5, 6), FONTE = "Hospitalar (SIH)", QTD, VALOR)])
   ele[, ANO := MESES[as.integer(MES)]]
   ele_t <- rbind(ele, ele[, .(QTD = sum(QTD), VALOR = sum(VALOR), FONTE = "Total"), by = .(ANO_EXEC, ANO)], fill = TRUE)
   ele_t <- rbind(ele_t, ele_t[, .(QTD = sum(QTD), VALOR = sum(VALOR), ANO_EXEC = "Total geral"), by = .(FONTE, ANO)], fill = TRUE)
@@ -780,13 +793,13 @@ main <- function() {
               QTD = 1)]
     es[, VALOR := QTD / .N, by = ANO]
     ordem_tipo <- es[, .N, by = TIPO_DE_ESTABELECIMENTO][order(-N)]$TIPO_DE_ESTABELECIMENTO
-    un_es <- pct_bloco(do.call(unidades_ano, c(list(es, unidades, anos, "Estabelecimentos", "GESTAO"),
+    un_es <- pct_bloco(do.call(unidades_ano, c(list(es, unidades, anos_cn, "Estabelecimentos", "GESTAO"),
                                      rot_pct("Estabelecimentos"), list(cols = cols_sus))))
     # % por unidade não diz nada: fica só nos subtotais e no total
     un_es$dados[!seq_len(nrow(un_es$dados)) %in% un_es$linhas_total,
                 (grep("^VALOR_", names(un_es$dados), value = TRUE)) := NA_real_]
     gravar_planilha("08_estabelecimentos_sus", list(
-      Geral = pct_bloco(do.call(por_gestao, c(list(es, "TIPO_DE_ESTABELECIMENTO", NULL, anos, ordem_tipo, NULL,
+      Geral = pct_bloco(do.call(por_gestao, c(list(es, "TIPO_DE_ESTABELECIMENTO", NULL, anos_cn, ordem_tipo, NULL,
                                          "Estabelecimentos", c(40, 12)), rot_pct("Estabelecimentos")))),
       Unidades = un_es),
       "Estabelecimentos com vínculo SUS por tipo de gestão",
@@ -831,16 +844,16 @@ main <- function() {
     }
     est_dupla <- ls_[GESTAO %chin% c("Estadual", "Dupla")]
     gravar_planilha("09_leitos_sus", pct_abas(list(
-      Geral = do.call(por_gestao, c(list(ls_, "TIPO_DE_LEITO", NULL, anos, tipos$TIPO_LEITO, NULL,
+      Geral = do.call(por_gestao, c(list(ls_, "TIPO_DE_LEITO", NULL, anos_cn, tipos$TIPO_LEITO, NULL,
                                          "Leitos SUS", c(24, 12)), rot_pct("Leitos SUS"))),
-      Unidades = do.call(unidades_ano, c(list(ls_, unidades, anos, "Leitos SUS", "GESTAO"),
+      Unidades = do.call(unidades_ano, c(list(ls_, unidades, anos_cn, "Leitos SUS", "GESTAO"),
                                          rot_pct("Leitos SUS"), list(cols = cols_sus))),
-      `Est. e dupla por natureza` = se(est_dupla, do.call(por_gestao, c(list(est_dupla, "NATUREZA_LEITO", NULL, anos,
+      `Est. e dupla por natureza` = se(est_dupla, do.call(por_gestao, c(list(est_dupla, "NATUREZA_LEITO", NULL, anos_cn,
                                          ord_nat, NULL, "Leitos SUS", c(28, 12)), rot_pct("Leitos SUS")))),
       `Estadual por natureza` = se(ls_[GESTAO == "Estadual"], ordena(do.call(geral, c(list(ls_[GESTAO == "Estadual"],
-                                         "NATUREZA_LEITO", anos, "Leitos SUS", 28), rot_pct("Leitos SUS"))),
+                                         "NATUREZA_LEITO", anos_cn, "Leitos SUS", 28), rot_pct("Leitos SUS"))),
                                          "NATUREZA_LEITO", ord_nat)),
-      `Próprios por administração` = se(prop, ordena(do.call(geral, c(list(prop, "ADMINISTRACAO", anos, "Leitos SUS", 44),
+      `Próprios por administração` = se(prop, ordena(do.call(geral, c(list(prop, "ADMINISTRACAO", anos_cn, "Leitos SUS", 44),
                                          rot_pct("Leitos SUS"))), "ADMINISTRACAO", ADM_CAT)))),
       "Leitos SUS por tipo de gestão",
       paste("CNES-LT, posição de dezembro de cada ano (meses:", meses_cnes(ls_$COMPETENCIA), "). Leitos SUS",

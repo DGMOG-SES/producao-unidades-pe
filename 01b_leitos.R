@@ -42,9 +42,11 @@ main <- function() {
   lst <- lst[grepl(padrao, nome, ignore.case = TRUE)]
   lst[, mes := sub(padrao, "20\\1\\2", nome, ignore.case = TRUE)]
   lst <- lst[mes >= CFG$inicio & mes <= CFG$fim]
-  # Um mês por ano: dezembro, ou o último publicado no ano corrente
+  # Um mês por ano (dezembro, ou o último publicado no ano corrente) para as
+  # planilhas anuais e, para as mensais, todos os meses dos dois últimos anos
   lst[, ano := substr(mes, 1, 4)]
-  alvo <- lst[, .SD[which.max(mes)], by = ano]
+  alvo <- unique(rbind(lst[, .SD[which.max(mes)], by = ano],
+                       lst[as.integer(ano) >= as.integer(max(ano)) - 1L], use.names = TRUE), by = "mes")
   alvo[, assinatura := paste(nome, tamanho, data, sep = "|")]
 
   # Partições que deixaram de ser o mês de referência do ano
