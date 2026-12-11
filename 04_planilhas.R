@@ -347,8 +347,9 @@ escrever_tabela <- function(wb, aba, r, ref = NULL) {
   n_id <- length(r$ids); n_anos <- length(r$anos)
   rot_anos <- unname(rot_periodo(r$anos))
   # "*" no último ano (ou mês, nas mensais) quando ele é o do último mês de referência
-  marca <- !is.null(ref) && is.numeric(r$anos) &&
-    as.character(max(r$anos)) == (if (MENSAL) ref$mes else substr(ref$mes, 1, 4))
+  marca <- !is.null(ref) && ((is.numeric(r$anos) &&
+    as.character(max(r$anos)) == (if (MENSAL) ref$mes else substr(ref$mes, 1, 4))) ||
+    isTRUE(r$marca_ultimo))
   if (marca) rot_anos[n_anos] <- paste0(rot_anos[n_anos], "*")
   cab1 <- c(fcoalesce(unname(ROTULOS[r$ids]), r$ids), as.vector(rbind(rot_anos, "")))
   cab2 <- c(rep("", n_id), rep(r$rotulos, n_anos))
@@ -374,6 +375,9 @@ escrever_tabela <- function(wb, aba, r, ref = NULL) {
     openxlsx::addStyle(wb, aba, openxlsx::createStyle(textDecoration = "italic"), rows = nlin + 4, cols = 1)
   }
 }
+
+# Tabela com meses nas colunas (Eletivas Portaria 339): nas mensais, asterisco no último mês
+marca_mes <- function(t) { t$marca_ultimo <- MENSAL; t }
 
 # Último mês de referência de cada planilha (preenchido no main): o último ano
 # das tabelas leva "*" e uma nota embaixo com o mês.
@@ -713,7 +717,9 @@ main <- function() {
   ele[, ANO := MESES[as.integer(MES)]]
   ele_t <- rbind(ele, ele[, .(QTD = sum(QTD), VALOR = sum(VALOR), FONTE = "Total"), by = .(ANO_EXEC, ANO)], fill = TRUE)
   ele_t <- rbind(ele_t, ele_t[, .(QTD = sum(QTD), VALOR = sum(VALOR), ANO_EXEC = "Total geral"), by = .(FONTE, ANO)], fill = TRUE)
-  we <- largo(ele_t, c("ANO_EXEC", "FONTE"), MESES)
+  # Nas mensais, só os meses já disponíveis do ano corrente (sem colunas vazias)
+  meses_ele <- if (MENSAL && nrow(ele)) MESES[seq_len(max(as.integer(ele$MES)))] else MESES
+  we <- largo(ele_t, c("ANO_EXEC", "FONTE"), meses_ele)
   we[, `:=`(O1_ = fifelse(ANO_EXEC == "Total geral", "9999", ANO_EXEC),
             O2_ = match(FONTE, c("Ambulatorial (SIA)", "Hospitalar (SIH)", "Total")))]
   setorder(we, O1_, O2_); we[, c("O1_", "O2_") := NULL]
@@ -734,8 +740,8 @@ main <- function() {
     `Proporção cirurgias` = se(cir, tabela(wp, c("GESTAO", "CARATER"), anos, NULL, which(wp$GESTAO == "Total"), c(12, 16),
                                            rotulos = c("Cirurgias", "% na gestão"), formatos = c("#,##0", "0.0%"))),
     `RNM e TC` = se(img, geral(img, "SUBGRUPO", anos, "Exames", 45)),
-    `Eletivas Portaria 339` = se(ele, tabela(we, c("ANO_EXEC", "FONTE"), MESES, "Cirurgias",
-                                             which(we$FONTE == "Total" | we$ANO_EXEC == "Total geral"), c(11, 20)))))
+    `Eletivas Portaria 339` = se(ele, marca_mes(tabela(we, c("ANO_EXEC", "FONTE"), meses_ele, "Cirurgias",
+                                             which(we$FONTE == "Total" | we$ANO_EXEC == "Total geral"), c(11, 20))))))
   gravar_planilha("07_cuida_pe", abas_cuida, "Indicadores do Cuida PE",
                   paste("Consultas UPAEs: SIA, 0301010072, gestão estadual (PA_CONDIC = E), nas 15 UPAEs do log da área.",
                         "Cirurgias por caráter: SIA + SIH, grupo 04, caráter eletivo (01) ou urgência (02) (CARAT_AT.CNV e",
