@@ -949,6 +949,7 @@
 202605;Outro público;2344408;HOSPITAL GERAL ALFREDO ALVES DE LIMA;Chã Grande;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;2;1326,22
 202605;Outro público;2344408;HOSPITAL GERAL ALFREDO ALVES DE LIMA;Chã Grande;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;4;2652,44
 202605;Outro público;2344408;HOSPITAL GERAL ALFREDO ALVES DE LIMA;Chã Grande;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;499,6
+202605;Outro público;2349566;HOSPITAL GERAL IMACULADA CONCEICAO;Serrita;VII Região de Saúde - PE;Municipal;Parto normal;Parto normal;5;2257
 202605;Outro público;2344033;HOSPITAL JOSEFA CORDEIRO VILACA;São João;V Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;5;2808,65
 202605;Outro público;2638940;HOSPITAL JOSINA GODOY;Saloá;V Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;6;3328,38
 202605;Outro público;2712016;HOSPITAL MARIA ALICE GOMES LAFAYETTE;Sertânia;VI Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;7;4360,37
@@ -1086,6 +1087,7 @@
 202606;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;22;15202,42
 202606;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;12;8114,94
 202606;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;80;44867,5
+202606;Complementar;2703041;HOSPITAL E MATERNIDADE ALCIDES CURSINO;Buíque;VI Região de Saúde - PE;Municipal;Parto normal;Parto normal;7;3593,2
 202606;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;73;54752,68
 202606;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;Municipal;Parto normal;Parto normal;72;47240,5
 202606;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;17;12763,61
@@ -1377,6 +1379,8 @@
 202607;Outro público;2432048;HOSPITAL E MATERNIDADES PETRONILA CAMPOS;São Lourenço da Mata;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;25;17310,55
 202607;Outro público;2432048;HOSPITAL E MATERNIDADES PETRONILA CAMPOS;São Lourenço da Mata;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;12;8357,32
 202607;Outro público;2432048;HOSPITAL E MATERNIDADES PETRONILA CAMPOS;São Lourenço da Mata;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;57;30037,3
+202607;Outro público;2344408;HOSPITAL GERAL ALFREDO ALVES DE LIMA;Chã Grande;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;1;662,11
+202607;Outro público;2344408;HOSPITAL GERAL ALFREDO ALVES DE LIMA;Chã Grande;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;1;663,11
 202607;Outro público;2344033;HOSPITAL JOSEFA CORDEIRO VILACA;São João;V Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;6;3370,38
 202607;Outro público;2638940;HOSPITAL JOSINA GODOY;Saloá;V Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;5;2773,65
 202607;Outro público;2355841;HOSPITAL MAE KYOLA;Correntes;V Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;7;4248,37
@@ -1415,6 +1419,7 @@
 202607;Outro público;2354845;HOSPITAL MUNICIPAL JOSE VERISSIMO DE SOUZA;Cupira;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;886,8
 202607;Outro público;2712024;HOSPITAL MUNICIPAL JOSEFA EUSEBIA DA ROCHA;Feira Nova;II Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;2;1213,82
 202607;Outro público;2638894;HOSPITAL MUNICIPAL MANOEL ABRANTES FERREIRA;São Joaquim do Monte;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;451,4
+202607;Outro público;2715228;HOSPITAL MUNICIPAL MARCELINO DA SILVA MUDO;Ipubi;IX Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1354,2
 202607;Outro público;2639238;HOSPITAL MUNICIPAL MARIA COELHO CAVALCANTI RODRIGUES;Afrânio;VIII Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;4;2182,92
 202607;Outro público;2702835;HOSPITAL MUNICIPAL MARIA SENHORINHA DE SOUSA;Granito;IX Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;443,4
 202607;Outro público;2703505;HOSPITAL MUNICIPAL MARIA SILVA;Itapetim;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;10;5618,1
@@ -1431,6 +1436,7 @@
 202607;Outro público;2344289;HOSPITAL MUNICIPAL RAYMUNDO FRANCELINO ARAGAO;Santa Cruz do Capibaribe;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;10;6159,1
 202607;Outro público;2344289;HOSPITAL MUNICIPAL RAYMUNDO FRANCELINO ARAGAO;Santa Cruz do Capibaribe;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;26;11914,4
 202607;Outro público;2703068;HOSPITAL MUNICIPAL SANTA RITA;Inajá;VI Região de Saúde - PE;Municipal;Parto normal;Parto normal;11;4877,4
+202607;Outro público;2638908;HOSPITAL NAIR ALVES RAIMUNDO;Cachoeirinha;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;443,4
 202607;Outro público;2436310;HOSPITAL REGIONAL JULIO ALVES DE LIRA;Belo Jardim;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;7;4315,37
 202607;Outro público;2436310;HOSPITAL REGIONAL JULIO ALVES DE LIRA;Belo Jardim;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;15;6815
 202607;Outro público;2715201;HOSPITAL SENADOR ANTONIO FARIAS;Cortês;III Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;443,4
@@ -1577,6 +1583,9 @@
 202608;Outro público;2702991;HOSPITAL DR JOAO SECUNDINO DE SOUZA;Águas Belas;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;507,6
 202608;Outro público;2349574;HOSPITAL DR JOSE ALVENTINO LIMA;Belém do São Francisco;VII Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;886,8
 202608;Outro público;2436205;HOSPITAL DR JOSE CARLOS DE SANTANA;Brejo da Madre de Deus;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;517,6
+202608;Outro público;2638878;HOSPITAL DR LIDIO PARAIBA;Pesqueira;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;28;19191,9
+202608;Outro público;2638878;HOSPITAL DR LIDIO PARAIBA;Pesqueira;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;4;2752,44
+202608;Outro público;2638878;HOSPITAL DR LIDIO PARAIBA;Pesqueira;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;12;6207,2
 202608;Outro público;2348497;HOSPITAL DR LUIZ JOSE DA SILVA NETO;Tabira;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;4;2271,32
 202608;Outro público;2348497;HOSPITAL DR LUIZ JOSE DA SILVA NETO;Tabira;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;4;2295,52
 202608;Outro público;2348497;HOSPITAL DR LUIZ JOSE DA SILVA NETO;Tabira;X Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;451,4
@@ -1598,6 +1607,8 @@
 202608;Outro público;2715317;HOSPITAL MARIA RAFAEL DE SIQUEIRA;São José do Egito;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;3;1898,73
 202608;Outro público;2715317;HOSPITAL MARIA RAFAEL DE SIQUEIRA;São José do Egito;X Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;461,4
 202608;Outro público;2639025;HOSPITAL MONSENHOR ALFREDO DAMASO;Bom Conselho;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;14;7768,6
+202608;Outro público;2703351;HOSPITAL MUNICIPAL ADOLPHO PEREIRA CARNEIRO;São Caitano;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;19;10538,87
+202608;Outro público;2703351;HOSPITAL MUNICIPAL ADOLPHO PEREIRA CARNEIRO;São Caitano;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;904,8
 202608;Outro público;2433788;HOSPITAL MUNICIPAL ANA ARGEMIRA CORREIA;Jataúba;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;5;2673,28
 202608;Outro público;2638924;HOSPITAL MUNICIPAL ANTONIA ALVES DE MELO;Canhotinho;V Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;9;5462,19
 202608;Outro público;2638924;HOSPITAL MUNICIPAL ANTONIA ALVES DE MELO;Canhotinho;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;9;3990,6
@@ -1622,6 +1633,7 @@
 202608;Outro público;2712024;HOSPITAL MUNICIPAL JOSEFA EUSEBIA DA ROCHA;Feira Nova;II Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;2;1213,82
 202608;Outro público;2638894;HOSPITAL MUNICIPAL MANOEL ABRANTES FERREIRA;São Joaquim do Monte;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;2;1123,46
 202608;Outro público;2638894;HOSPITAL MUNICIPAL MANOEL ABRANTES FERREIRA;São Joaquim do Monte;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;451,4
+202608;Outro público;2715228;HOSPITAL MUNICIPAL MARCELINO DA SILVA MUDO;Ipubi;IX Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;451,4
 202608;Outro público;2639238;HOSPITAL MUNICIPAL MARIA COELHO CAVALCANTI RODRIGUES;Afrânio;VIII Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;9;4911,57
 202608;Outro público;2356430;HOSPITAL MUNICIPAL MARIA DIGNA PESSOA DE MELLO;Quipapá;III Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;886,8
 202608;Outro público;2703505;HOSPITAL MUNICIPAL MARIA SILVA;Itapetim;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;8;4542,44
@@ -1639,6 +1651,7 @@
 202608;Outro público;2344289;HOSPITAL MUNICIPAL RAYMUNDO FRANCELINO ARAGAO;Santa Cruz do Capibaribe;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;8;4927,28
 202608;Outro público;2344289;HOSPITAL MUNICIPAL RAYMUNDO FRANCELINO ARAGAO;Santa Cruz do Capibaribe;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;18;8295,2
 202608;Outro público;2703068;HOSPITAL MUNICIPAL SANTA RITA;Inajá;VI Região de Saúde - PE;Municipal;Parto normal;Parto normal;6;2660,4
+202608;Outro público;2715376;HOSPITAL NOSSA SENHORA DAS DORES;Belém de Maria;III Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;451,4
 202608;Outro público;2436310;HOSPITAL REGIONAL JULIO ALVES DE LIRA;Belo Jardim;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;1;625,91
 202608;Outro público;2436310;HOSPITAL REGIONAL JULIO ALVES DE LIRA;Belo Jardim;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;8;3634,2
 202608;Outro público;2876671;MATERNIDADE E CENTRO DE PARTO NORMAL RITA BARRADAS;Jaboatão dos Guararapes;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;33;14632,2
@@ -1653,6 +1666,7 @@
 202608;Outro público;3083721;MATERNIDADE SANTA DULCE DOS POBRES;Caruaru;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;25;17586,69
 202608;Outro público;3083721;MATERNIDADE SANTA DULCE DOS POBRES;Caruaru;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;533,6
 202608;Outro público;3083721;MATERNIDADE SANTA DULCE DOS POBRES;Caruaru;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal em centro de parto normal;116;11331,14
+202608;Outro público;2712180;MATERNIDADE UNIDADE MISTA SANTA RITA;São Benedito do Sul;III Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;451,4
 202608;Outro público;2715252;UNIDADE HOSPITALAR DE TEREZINHA;Terezinha;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;886,8
 202608;Outro público;2344491;UNIDADE HOSPITALAR JOAO SOARES DA FONSECA;Riacho das Almas;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;8;4983,28
 202608;Outro público;2344491;UNIDADE HOSPITALAR JOAO SOARES DA FONSECA;Riacho das Almas;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;3;1868,73
@@ -1660,6 +1674,7 @@
 202608;Outro público;4018044;UNIDADE MISTA ARGEMIRO JOSE TORRES;Carnaubeira da Penha;XI Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;886,8
 202608;Outro público;2715171;UNIDADE MISTA BELARMINO L P MELO;Aliança;XII Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;2;1213,82
 202608;Outro público;2319284;UNIDADE MISTA DO ALTINHO;Altinho;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1354,2
+202608;Outro público;2352559;UNIDADE MISTA DR HERCILIO MORAES BORBA;Itambé;XII Região de Saúde - PE;Municipal;Parto normal;Parto normal;7;3103,8
 202608;Outro público;2715260;UNIDADE MISTA DR JOAO MAYRINK;Catende;III Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;459,4
 202608;Outro público;2715279;UNIDADE MISTA DR JOSE MUCIO MONTEIRO;Tamandaré;III Região de Saúde - PE;Municipal;Parto normal;Parto normal;5;2262
 202608;Outro público;2354454;UNIDADE MISTA EDSON REGIS DE CARVALHO;São Vicente Férrer;XII Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;443,4
@@ -1677,6 +1692,7 @@
 202608;Outro público;2344246;UNIDADE MISTA SAO JOSE DR RINALDO PACHECO VAZ;Bezerros;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;5;3179,37
 202608;Outro público;2344246;UNIDADE MISTA SAO JOSE DR RINALDO PACHECO VAZ;Bezerros;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1384,2
 202608;Outro público;2639319;UNIDADE MISTA SEVERINO SOUTO DE SIQUEIRA;Tuparetama;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;3;1717,59
+202608;Outro público;2315165;UNIDADE MISTA VIRGINIA GUERRA;Chã de Alegria;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;886,8
 202608;Outro público;0000671;US 153 POLICLINICA E MATERNIDADE ARNALDO MARQUES;Recife;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;38;25965,01
 202608;Outro público;0000671;US 153 POLICLINICA E MATERNIDADE ARNALDO MARQUES;Recife;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;7;4735
 202608;Outro público;0000671;US 153 POLICLINICA E MATERNIDADE ARNALDO MARQUES;Recife;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;143;87833,1
@@ -1721,6 +1737,8 @@
 202609;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;21;14335,95
 202609;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;6;4112,66
 202609;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;93;48338,4
+202609;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;70;52855,03
+202609;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;Municipal;Parto normal;Parto normal;86;55944,94
 202609;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;15;11242,98
 202609;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;20;15119,84
 202609;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;28;17524,72
@@ -1733,6 +1751,8 @@
 202609;Complementar;2354551;HOSPITAL SAO LUIZ;Surubim;II Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;75;51261,07
 202609;Complementar;2354551;HOSPITAL SAO LUIZ;Surubim;II Região de Saúde - PE;Municipal;Parto normal;Parto normal;6;2862,8
 202609;Complementar;2712067;HOSPITAL SEVERINO TAVORA;Orobó;II Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;451,4
+202609;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;12;8070,1
+202609;Complementar;2315343;HVU HOSPITAL VALE DO UNA;Palmares;III Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;18;12079,98
 202609;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana em gestação de alto risco;205;252530,09
 202609;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;Estadual;Parto normal;Parto normal em centro de parto normal;15;1517,81
 202609;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;Estadual;Parto normal;Parto normal em gestação de alto risco;162;126299,71
@@ -1763,6 +1783,7 @@
 202609;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;2;1535,33
 202609;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;Estadual;Parto normal;Parto normal;79;41519,46
 202609;Outro público;0519529;CENTRO DE PARTO NORMAL DE CAMARAGIBE;Camaragibe;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;8;4108,8
+202609;Outro público;9578161;CENTRO DE PARTO NORMAL DE PAUDALHO GABRIELLY RAMOS CPNP;Paudalho;II Região de Saúde - PE;Municipal;Parto normal;Parto normal em centro de parto normal;10;687
 202609;Outro público;0214299;CENTRO DE PARTO NORMAL MARIA DAS DORES DE SOUZA;Petrolina;VIII Região de Saúde - PE;Municipal;Parto normal;Parto normal;28;12415,2
 202609;Outro público;2435802;H G G DR PAULO DA VEIGA PESSOA;Gravatá;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;1;579,73
 202609;Outro público;2435802;H G G DR PAULO DA VEIGA PESSOA;Gravatá;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;2;1151,46
@@ -1779,6 +1800,9 @@
 202609;Outro público;2702991;HOSPITAL DR JOAO SECUNDINO DE SOUZA;Águas Belas;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;507,6
 202609;Outro público;2349574;HOSPITAL DR JOSE ALVENTINO LIMA;Belém do São Francisco;VII Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;886,8
 202609;Outro público;2436205;HOSPITAL DR JOSE CARLOS DE SANTANA;Brejo da Madre de Deus;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;517,6
+202609;Outro público;2638878;HOSPITAL DR LIDIO PARAIBA;Pesqueira;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;20;13778,2
+202609;Outro público;2638878;HOSPITAL DR LIDIO PARAIBA;Pesqueira;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;8;5528,88
+202609;Outro público;2638878;HOSPITAL DR LIDIO PARAIBA;Pesqueira;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;12;6150
 202609;Outro público;2348497;HOSPITAL DR LUIZ JOSE DA SILVA NETO;Tabira;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;9;5064,17
 202609;Outro público;2348497;HOSPITAL DR LUIZ JOSE DA SILVA NETO;Tabira;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;4;2303,52
 202609;Outro público;2703084;HOSPITAL E MATERNIDADE JUSTA MARIA BEZERRA;Venturosa;VI Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;11;6662,83
@@ -1791,10 +1815,14 @@
 202609;Outro público;2638940;HOSPITAL JOSINA GODOY;Saloá;V Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;8;4437,84
 202609;Outro público;2638940;HOSPITAL JOSINA GODOY;Saloá;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;4;1809,6
 202609;Outro público;2355841;HOSPITAL MAE KYOLA;Correntes;V Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;2;1213,82
+202609;Outro público;2712016;HOSPITAL MARIA ALICE GOMES LAFAYETTE;Sertânia;VI Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;14;8608,74
+202609;Outro público;2712016;HOSPITAL MARIA ALICE GOMES LAFAYETTE;Sertânia;VI Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;1;606,91
 202609;Outro público;2715317;HOSPITAL MARIA RAFAEL DE SIQUEIRA;São José do Egito;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;12;7586,92
 202609;Outro público;2715317;HOSPITAL MARIA RAFAEL DE SIQUEIRA;São José do Egito;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;5;3164,55
 202609;Outro público;2715317;HOSPITAL MARIA RAFAEL DE SIQUEIRA;São José do Egito;X Região de Saúde - PE;Municipal;Parto normal;Parto normal;4;1863,6
 202609;Outro público;2639025;HOSPITAL MONSENHOR ALFREDO DAMASO;Bom Conselho;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;8;4527,2
+202609;Outro público;2703351;HOSPITAL MUNICIPAL ADOLPHO PEREIRA CARNEIRO;São Caitano;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;12;6656,76
+202609;Outro público;2703351;HOSPITAL MUNICIPAL ADOLPHO PEREIRA CARNEIRO;São Caitano;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;904,8
 202609;Outro público;2433788;HOSPITAL MUNICIPAL ANA ARGEMIRA CORREIA;Jataúba;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1552,8
 202609;Outro público;2638924;HOSPITAL MUNICIPAL ANTONIA ALVES DE MELO;Canhotinho;V Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;3;1820,73
 202609;Outro público;2638924;HOSPITAL MUNICIPAL ANTONIA ALVES DE MELO;Canhotinho;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;4;1773,6
@@ -1803,12 +1831,15 @@
 202609;Outro público;2343894;HOSPITAL MUNICIPAL DAS VERTENTES EVARISTO FERREIRA FILHO;Vertentes;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;1;561,73
 202609;Outro público;2343894;HOSPITAL MUNICIPAL DAS VERTENTES EVARISTO FERREIRA FILHO;Vertentes;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;902,8
 202609;Outro público;2349361;HOSPITAL MUNICIPAL DE JATOBA;Jatobá;VI Região de Saúde - PE;Municipal;Parto normal;Parto normal;4;1773,6
+202609;Outro público;2516764;HOSPITAL MUNICIPAL DE PAUDALHO;Paudalho;II Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;9;6174,99
+202609;Outro público;2516764;HOSPITAL MUNICIPAL DE PAUDALHO;Paudalho;II Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;28;19211,08
 202609;Outro público;2352133;HOSPITAL MUNICIPAL DR JOSE ANTONIO DE SIQUEIRA NETO;São Bento do Una;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;10;4500
 202609;Outro público;2639270;HOSPITAL MUNICIPAL DR JOSE MIRANDA FILHO;Moreilândia;IX Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;443,4
 202609;Outro público;2639068;HOSPITAL MUNICIPAL ELIZABETH BARBOSA;Custódia;VI Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;2;1245,82
 202609;Outro público;2639068;HOSPITAL MUNICIPAL ELIZABETH BARBOSA;Custódia;VI Região de Saúde - PE;Municipal;Parto normal;Parto normal;7;3207,8
 202609;Outro público;2639203;HOSPITAL MUNICIPAL EULINA DE NOVAES BIONE;Orocó;VIII Região de Saúde - PE;Municipal;Parto normal;Parto normal;5;2222
 202609;Outro público;2345374;HOSPITAL MUNICIPAL EULINA SILVA LOCIO DE ALENCAR;Bodocó;IX Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;451,4
+202609;Outro público;2714485;HOSPITAL MUNICIPAL JOAO RODRIGUES DE SOUZA;Santa Cruz;IX Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;452,4
 202609;Outro público;2639211;HOSPITAL MUNICIPAL JOSE HENRIQUE DE LIMA;Lagoa Grande;VIII Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1527,8
 202609;Outro público;2638967;HOSPITAL MUNICIPAL JOSE JOSY DUARTE;Lagoa do Ouro;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1330,2
 202609;Outro público;2431106;HOSPITAL MUNICIPAL JOSE PINTO SARAIVA;Exu;IX Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1330,2
@@ -1822,10 +1853,14 @@
 202609;Outro público;2703505;HOSPITAL MUNICIPAL MARIA SILVA;Itapetim;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;2;1131,66
 202609;Outro público;2702975;HOSPITAL MUNICIPAL NOSSA SENHORA DA CONCEICAO;Iati;V Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;3;1853,79
 202609;Outro público;2702975;HOSPITAL MUNICIPAL NOSSA SENHORA DA CONCEICAO;Iati;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;5;2538
+202609;Outro público;2350289;HOSPITAL MUNICIPAL NOSSA SENHORA DA PAZ;Dormentes;VIII Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;2;1180,66
+202609;Outro público;2350289;HOSPITAL MUNICIPAL NOSSA SENHORA DA PAZ;Dormentes;VIII Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;507,6
 202609;Outro público;2631180;HOSPITAL MUNICIPAL NOSSA SENHORA DE FATIMA;Toritama;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;3;1697,19
 202609;Outro público;2631180;HOSPITAL MUNICIPAL NOSSA SENHORA DE FATIMA;Toritama;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;8;4505,84
 202609;Outro público;2631180;HOSPITAL MUNICIPAL NOSSA SENHORA DE FATIMA;Toritama;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1333,2
 202609;Outro público;2346869;HOSPITAL MUNICIPAL QUITERIA ALVES VILELA;Capoeiras;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;4;1773,6
+202609;Outro público;2344289;HOSPITAL MUNICIPAL RAYMUNDO FRANCELINO ARAGAO;Santa Cruz do Capibaribe;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;14;8622,74
+202609;Outro público;2344289;HOSPITAL MUNICIPAL RAYMUNDO FRANCELINO ARAGAO;Santa Cruz do Capibaribe;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;24;11009,6
 202609;Outro público;2703068;HOSPITAL MUNICIPAL SANTA RITA;Inajá;VI Região de Saúde - PE;Municipal;Parto normal;Parto normal;7;3103,8
 202609;Outro público;2349906;HOSPITAL MUNICIPAL SAO SEBASTIAO;Poção;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;459,4
 202609;Outro público;5015499;HOSPITAL TEOFILO SALES ASFORA;Brejo da Madre de Deus;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;1013,2
@@ -1838,11 +1873,13 @@
 202609;Outro público;3083721;MATERNIDADE SANTA DULCE DOS POBRES;Caruaru;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;19;13573,62
 202609;Outro público;3083721;MATERNIDADE SANTA DULCE DOS POBRES;Caruaru;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;517,6
 202609;Outro público;3083721;MATERNIDADE SANTA DULCE DOS POBRES;Caruaru;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal em centro de parto normal;66;6096,3
+202609;Outro público;2702843;MATERNIDADE UNIDADE MISTA FELINTO WANDERLEY;Triunfo;XI Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;506,6
 202609;Outro público;2344491;UNIDADE HOSPITALAR JOAO SOARES DA FONSECA;Riacho das Almas;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;10;6221,1
 202609;Outro público;2344491;UNIDADE HOSPITALAR JOAO SOARES DA FONSECA;Riacho das Almas;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;3;1868,73
 202609;Outro público;2344491;UNIDADE HOSPITALAR JOAO SOARES DA FONSECA;Riacho das Almas;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;451,4
 202609;Outro público;2715171;UNIDADE MISTA BELARMINO L P MELO;Aliança;XII Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;2;1213,82
 202609;Outro público;2715279;UNIDADE MISTA DR JOSE MUCIO MONTEIRO;Tamandaré;III Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;452,4
+202609;Outro público;2354454;UNIDADE MISTA EDSON REGIS DE CARVALHO;São Vicente Férrer;XII Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;886,8
 202609;Outro público;3513351;UNIDADE MISTA JOAO PAULO II;Manari;VI Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;507,6
 202609;Outro público;2715309;UNIDADE MISTA JOAQUIM FRANCISCO DE MELO CAVALCANTI;Macaparana;XII Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1330,2
 202609;Outro público;2715163;UNIDADE MISTA LEONIDAS PEREIRA DE MENEZES;São José do Belmonte;XI Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;13;7993,83
@@ -1890,3 +1927,191 @@
 202609;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana;92;62701,01
 202609;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;28;19153,34
 202609;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;Estadual;Parto normal;Parto normal;31;15862,23
+202610;Complementar;2432307;CENTRO HOSPITALAR SANTA MARIA;Vitória de Santo Antão;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;17;9277,41
+202610;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;38;33148,13
+202610;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana em gestação de alto risco;96;114853,46
+202610;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;Estadual;Parto normal;Parto normal em gestação de alto risco;74;60424,69
+202610;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;18;12428,8
+202610;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;4;2715,26
+202610;Complementar;2344882;HOSPITAL DO TRICENTENARIO;Olinda;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;104;54308,39
+202610;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;7;5222,26
+202610;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;20;15227,86
+202610;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana em gestação de alto risco;5;5621,69
+202610;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;17;10978,28
+202610;Complementar;2319454;HOSPITAL GUARARAPES;Jaboatão dos Guararapes;I Região de Saúde - PE;Municipal;Parto normal;Parto normal em gestação de alto risco;1;741,93
+202610;Complementar;2638991;HOSPITAL INFANTIL PALMIRA SALES;Garanhuns;V Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;57;39412,65
+202610;Complementar;2638991;HOSPITAL INFANTIL PALMIRA SALES;Garanhuns;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;24;12681,96
+202610;Complementar;9417435;HOSPITAL MEMORIAL ALZIRA RIBEIRO;Agrestina;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;12;7502,92
+202610;Complementar;2517124;HOSPITAL SAO FRANCISCO;Serra Talhada;XI Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;29;19723,19
+202610;Complementar;2354551;HOSPITAL SAO LUIZ;Surubim;II Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;56;38574,16
+202610;Complementar;2354551;HOSPITAL SAO LUIZ;Surubim;II Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1549,8
+202610;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana em gestação de alto risco;207;252087,71
+202610;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;Estadual;Parto normal;Parto normal em centro de parto normal;21;2251,09
+202610;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;Estadual;Parto normal;Parto normal em gestação de alto risco;170;131254,3
+202610;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana;32;26503,18
+202610;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;64;56651,69
+202610;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;Estadual;Parto normal;Parto normal;102;55648,79
+202610;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;91;77952,82
+202610;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana em gestação de alto risco;197;244548,2
+202610;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;Estadual;Parto normal;Parto normal;161;103848,36
+202610;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;Estadual;Parto normal;Parto normal em gestação de alto risco;63;46989,92
+202610;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana;37;26052,55
+202610;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;7;4824,77
+202610;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;Estadual;Parto normal;Parto normal;99;52268,44
+202610;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana;12;10338,67
+202610;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana em gestação de alto risco;142;180690,79
+202610;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;Estadual;Parto normal;Parto normal;38;20459,64
+202610;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;Estadual;Parto normal;Parto normal em gestação de alto risco;115;86745,39
+202610;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana;45;31962,43
+202610;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;4;3149,22
+202610;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;Estadual;Parto normal;Parto normal;158;84964,82
+202610;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana;52;35559,7
+202610;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;7;4644,37
+202610;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;Estadual;Parto normal;Parto normal;70;39274,15
+202610;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana;64;44201,04
+202610;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;22;15198,37
+202610;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;Estadual;Parto normal;Parto normal;47;24407,8
+202610;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana;20;13644,2
+202610;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;4;2833,72
+202610;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;Estadual;Parto normal;Parto normal;32;16723,18
+202610;Outro público;0267317;CASA DE PARTO DR GERALDO DE OLIVEIRA PASSOS;Lajedo;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;5;2217
+202610;Outro público;0519529;CENTRO DE PARTO NORMAL DE CAMARAGIBE;Camaragibe;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1467,6
+202610;Outro público;9578161;CENTRO DE PARTO NORMAL DE PAUDALHO GABRIELLY RAMOS CPNP;Paudalho;II Região de Saúde - PE;Municipal;Parto normal;Parto normal em centro de parto normal;16;996
+202610;Outro público;0214299;CENTRO DE PARTO NORMAL MARIA DAS DORES DE SOUZA;Petrolina;VIII Região de Saúde - PE;Municipal;Parto normal;Parto normal;28;12415,2
+202610;Outro público;2435802;H G G DR PAULO DA VEIGA PESSOA;Gravatá;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;5;2874,65
+202610;Outro público;2435802;H G G DR PAULO DA VEIGA PESSOA;Gravatá;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;1;579,73
+202610;Outro público;2711850;HOMUPE;Petrolândia;VI Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;35;24099,85
+202610;Outro público;2711850;HOMUPE;Petrolândia;VI Região de Saúde - PE;Municipal;Parto normal;Parto normal;9;4193,6
+202610;Outro público;2499975;HOSPITAL DISTRITAL JAILTON MESSIAS DE ALBUQUERQUE;Barreiros;III Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;491,7
+202610;Outro público;2638835;HOSPITAL DR ALBERTO DE OLIVEIRA;Bonito;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;5;3098,55
+202610;Outro público;2638835;HOSPITAL DR ALBERTO DE OLIVEIRA;Bonito;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;4;2491,64
+202610;Outro público;2638835;HOSPITAL DR ALBERTO DE OLIVEIRA;Bonito;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1354,2
+202610;Outro público;2639246;HOSPITAL DR ARNALDO VASCONCELOS DE ALENCAR;Cabrobó;VIII Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;11;6092,03
+202610;Outro público;2639246;HOSPITAL DR ARNALDO VASCONCELOS DE ALENCAR;Cabrobó;VIII Região de Saúde - PE;Municipal;Parto normal;Parto normal;8;3604,2
+202610;Outro público;2436205;HOSPITAL DR JOSE CARLOS DE SANTANA;Brejo da Madre de Deus;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1614,88
+202610;Outro público;2348497;HOSPITAL DR LUIZ JOSE DA SILVA NETO;Tabira;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;1;577,93
+202610;Outro público;2348497;HOSPITAL DR LUIZ JOSE DA SILVA NETO;Tabira;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;1;577,93
+202610;Outro público;2348497;HOSPITAL DR LUIZ JOSE DA SILVA NETO;Tabira;X Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;451,4
+202610;Outro público;2703084;HOSPITAL E MATERNIDADE JUSTA MARIA BEZERRA;Venturosa;VI Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;9;5417,01
+202610;Outro público;2703084;HOSPITAL E MATERNIDADE JUSTA MARIA BEZERRA;Venturosa;VI Região de Saúde - PE;Municipal;Parto normal;Parto normal;4;1781,6
+202610;Outro público;2432048;HOSPITAL E MATERNIDADES PETRONILA CAMPOS;São Lourenço da Mata;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;16;11091,58
+202610;Outro público;2432048;HOSPITAL E MATERNIDADES PETRONILA CAMPOS;São Lourenço da Mata;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;11;7574,03
+202610;Outro público;2432048;HOSPITAL E MATERNIDADES PETRONILA CAMPOS;São Lourenço da Mata;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;38;19939,8
+202610;Outro público;2703378;HOSPITAL GERAL SEVERINO PEREIRA DA SILVA;Taquaritinga do Norte;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;902,8
+202610;Outro público;2344033;HOSPITAL JOSEFA CORDEIRO VILACA;São João;V Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;8;4493,84
+202610;Outro público;2638940;HOSPITAL JOSINA GODOY;Saloá;V Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;6;3328,38
+202610;Outro público;2638940;HOSPITAL JOSINA GODOY;Saloá;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;452,4
+202610;Outro público;2712016;HOSPITAL MARIA ALICE GOMES LAFAYETTE;Sertânia;VI Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;6;3689,46
+202610;Outro público;2712016;HOSPITAL MARIA ALICE GOMES LAFAYETTE;Sertânia;VI Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;4;2451,64
+202610;Outro público;2712016;HOSPITAL MARIA ALICE GOMES LAFAYETTE;Sertânia;VI Região de Saúde - PE;Municipal;Parto normal;Parto normal;4;1797,6
+202610;Outro público;2715317;HOSPITAL MARIA RAFAEL DE SIQUEIRA;São José do Egito;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;13;8227,83
+202610;Outro público;2715317;HOSPITAL MARIA RAFAEL DE SIQUEIRA;São José do Egito;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;4;2531,64
+202610;Outro público;2715317;HOSPITAL MARIA RAFAEL DE SIQUEIRA;São José do Egito;X Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;922,8
+202610;Outro público;2639025;HOSPITAL MONSENHOR ALFREDO DAMASO;Bom Conselho;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;8;4535,2
+202610;Outro público;2703351;HOSPITAL MUNICIPAL ADOLPHO PEREIRA CARNEIRO;São Caitano;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;10;5547,3
+202610;Outro público;2703351;HOSPITAL MUNICIPAL ADOLPHO PEREIRA CARNEIRO;São Caitano;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;5;2262
+202610;Outro público;2352524;HOSPITAL MUNICIPAL ALICE FIGUEIRA;Brejão;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;443,4
+202610;Outro público;2433788;HOSPITAL MUNICIPAL ANA ARGEMIRA CORREIA;Jataúba;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;4;2054,4
+202610;Outro público;2638924;HOSPITAL MUNICIPAL ANTONIA ALVES DE MELO;Canhotinho;V Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;7;4248,37
+202610;Outro público;2638924;HOSPITAL MUNICIPAL ANTONIA ALVES DE MELO;Canhotinho;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;8;3547,2
+202610;Outro público;2638932;HOSPITAL MUNICIPAL ANTONIO XAVIER SOBRINHO;Paranatama;V Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;3;1637,19
+202610;Outro público;2638932;HOSPITAL MUNICIPAL ANTONIO XAVIER SOBRINHO;Paranatama;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;443,4
+202610;Outro público;2638975;HOSPITAL MUNICIPAL CLAUDINA TEIXEIRA;Jupi;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;443,4
+202610;Outro público;2343894;HOSPITAL MUNICIPAL DAS VERTENTES EVARISTO FERREIRA FILHO;Vertentes;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;1;561,73
+202610;Outro público;2349361;HOSPITAL MUNICIPAL DE JATOBA;Jatobá;VI Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;443,4
+202610;Outro público;2516764;HOSPITAL MUNICIPAL DE PAUDALHO;Paudalho;II Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;6;4108,66
+202610;Outro público;2516764;HOSPITAL MUNICIPAL DE PAUDALHO;Paudalho;II Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;28;19147,08
+202610;Outro público;2352133;HOSPITAL MUNICIPAL DR JOSE ANTONIO DE SIQUEIRA NETO;São Bento do Una;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;12;5372,8
+202610;Outro público;2428881;HOSPITAL MUNICIPAL DR JOSE DANTAS FILHO;Carnaíba;X Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;910,8
+202610;Outro público;2639068;HOSPITAL MUNICIPAL ELIZABETH BARBOSA;Custódia;VI Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;3;1868,73
+202610;Outro público;2639068;HOSPITAL MUNICIPAL ELIZABETH BARBOSA;Custódia;VI Região de Saúde - PE;Municipal;Parto normal;Parto normal;4;1837,6
+202610;Outro público;2639203;HOSPITAL MUNICIPAL EULINA DE NOVAES BIONE;Orocó;VIII Região de Saúde - PE;Municipal;Parto normal;Parto normal;6;2714,4
+202610;Outro público;2345374;HOSPITAL MUNICIPAL EULINA SILVA LOCIO DE ALENCAR;Bodocó;IX Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;459,4
+202610;Outro público;2714485;HOSPITAL MUNICIPAL JOAO RODRIGUES DE SOUZA;Santa Cruz;IX Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;452,4
+202610;Outro público;2639211;HOSPITAL MUNICIPAL JOSE HENRIQUE DE LIMA;Lagoa Grande;VIII Região de Saúde - PE;Municipal;Parto normal;Parto normal;16;8244,96
+202610;Outro público;2638967;HOSPITAL MUNICIPAL JOSE JOSY DUARTE;Lagoa do Ouro;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;886,8
+202610;Outro público;2431106;HOSPITAL MUNICIPAL JOSE PINTO SARAIVA;Exu;IX Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1330,2
+202610;Outro público;2354845;HOSPITAL MUNICIPAL JOSE VERISSIMO DE SOUZA;Cupira;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;6;2660,4
+202610;Outro público;2712024;HOSPITAL MUNICIPAL JOSEFA EUSEBIA DA ROCHA;Feira Nova;II Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;1;606,91
+202610;Outro público;2638894;HOSPITAL MUNICIPAL MANOEL ABRANTES FERREIRA;São Joaquim do Monte;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;1;561,73
+202610;Outro público;2638894;HOSPITAL MUNICIPAL MANOEL ABRANTES FERREIRA;São Joaquim do Monte;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;8;4509,84
+202610;Outro público;2638894;HOSPITAL MUNICIPAL MANOEL ABRANTES FERREIRA;São Joaquim do Monte;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;451,4
+202610;Outro público;2639238;HOSPITAL MUNICIPAL MARIA COELHO CAVALCANTI RODRIGUES;Afrânio;VIII Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;3;1637,19
+202610;Outro público;2356430;HOSPITAL MUNICIPAL MARIA DIGNA PESSOA DE MELLO;Quipapá;III Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;886,8
+202610;Outro público;2703505;HOSPITAL MUNICIPAL MARIA SILVA;Itapetim;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;13;7343,49
+202610;Outro público;2703505;HOSPITAL MUNICIPAL MARIA SILVA;Itapetim;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;2;1107,46
+202610;Outro público;2702975;HOSPITAL MUNICIPAL NOSSA SENHORA DA CONCEICAO;Iati;V Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;18;11122,74
+202610;Outro público;2702975;HOSPITAL MUNICIPAL NOSSA SENHORA DA CONCEICAO;Iati;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;4;2030,4
+202610;Outro público;2350289;HOSPITAL MUNICIPAL NOSSA SENHORA DA PAZ;Dormentes;VIII Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;3;1853,79
+202610;Outro público;2350289;HOSPITAL MUNICIPAL NOSSA SENHORA DA PAZ;Dormentes;VIII Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;507,6
+202610;Outro público;2639033;HOSPITAL MUNICIPAL NOSSA SENHORA DAS NEVES;Palmeirina;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;443,4
+202610;Outro público;2631180;HOSPITAL MUNICIPAL NOSSA SENHORA DE FATIMA;Toritama;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;13;7354,49
+202610;Outro público;2631180;HOSPITAL MUNICIPAL NOSSA SENHORA DE FATIMA;Toritama;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;3;1697,19
+202610;Outro público;2631180;HOSPITAL MUNICIPAL NOSSA SENHORA DE FATIMA;Toritama;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;4;1785,6
+202610;Outro público;2346869;HOSPITAL MUNICIPAL QUITERIA ALVES VILELA;Capoeiras;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;443,4
+202610;Outro público;2344289;HOSPITAL MUNICIPAL RAYMUNDO FRANCELINO ARAGAO;Santa Cruz do Capibaribe;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;6;3695,46
+202610;Outro público;2344289;HOSPITAL MUNICIPAL RAYMUNDO FRANCELINO ARAGAO;Santa Cruz do Capibaribe;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;13;5953,2
+202610;Outro público;2703068;HOSPITAL MUNICIPAL SANTA RITA;Inajá;VI Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1330,2
+202610;Outro público;2876671;MATERNIDADE E CENTRO DE PARTO NORMAL RITA BARRADAS;Jaboatão dos Guararapes;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;29;12858,6
+202610;Outro público;7772408;MATERNIDADE MUNICIPAL MARIA COELHO CAVALCANTI RODRIGUES;Afrânio;VIII Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1330,2
+202610;Outro público;0000094;MATERNIDADE PADRE GERALDO LEITE BASTOS;Cabo de Santo Agostinho;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;10;5763,3
+202610;Outro público;0000094;MATERNIDADE PADRE GERALDO LEITE BASTOS;Cabo de Santo Agostinho;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;5;2858,65
+202610;Outro público;0000094;MATERNIDADE PADRE GERALDO LEITE BASTOS;Cabo de Santo Agostinho;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;42;19728,08
+202610;Outro público;3083721;MATERNIDADE SANTA DULCE DOS POBRES;Caruaru;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;71;50560,99
+202610;Outro público;3083721;MATERNIDADE SANTA DULCE DOS POBRES;Caruaru;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;29;20510,21
+202610;Outro público;3083721;MATERNIDADE SANTA DULCE DOS POBRES;Caruaru;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal em centro de parto normal;168;16183,05
+202610;Outro público;2715252;UNIDADE HOSPITALAR DE TEREZINHA;Terezinha;V Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;443,4
+202610;Outro público;2344491;UNIDADE HOSPITALAR JOAO SOARES DA FONSECA;Riacho das Almas;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;4;2491,64
+202610;Outro público;2344491;UNIDADE HOSPITALAR JOAO SOARES DA FONSECA;Riacho das Almas;IV Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;5;3114,55
+202610;Outro público;2639106;UNIDADE HOSPITALAR JUSTINO ALVES BEZERRA;Pedra;VI Região de Saúde - PE;Municipal;Parto normal;Parto normal;6;3093,6
+202610;Outro público;2715171;UNIDADE MISTA BELARMINO L P MELO;Aliança;XII Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;1;606,91
+202610;Outro público;2715171;UNIDADE MISTA BELARMINO L P MELO;Aliança;XII Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;2;1213,82
+202610;Outro público;2319284;UNIDADE MISTA DO ALTINHO;Altinho;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1378,2
+202610;Outro público;2715260;UNIDADE MISTA DR JOAO MAYRINK;Catende;III Região de Saúde - PE;Municipal;Parto normal;Parto normal;2;920,8
+202610;Outro público;2715287;UNIDADE MISTA JOANA AMELIA CAVALCANTI;João Alfredo;II Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;451,4
+202610;Outro público;3513351;UNIDADE MISTA JOAO PAULO II;Manari;VI Região de Saúde - PE;Municipal;Parto normal;Parto normal;6;3061,6
+202610;Outro público;2715309;UNIDADE MISTA JOAQUIM FRANCISCO DE MELO CAVALCANTI;Macaparana;XII Região de Saúde - PE;Municipal;Parto normal;Parto normal;4;1773,6
+202610;Outro público;2715163;UNIDADE MISTA LEONIDAS PEREIRA DE MENEZES;São José do Belmonte;XI Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;14;8608,74
+202610;Outro público;2715163;UNIDADE MISTA LEONIDAS PEREIRA DE MENEZES;São José do Belmonte;XI Região de Saúde - PE;Municipal;Parto normal;Parto normal;3;1362,2
+202610;Outro público;2639092;UNIDADE MISTA MARCOS FERREIRA DAVILA;Ibimirim;VI Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;443,4
+202610;Outro público;2715368;UNIDADE MISTA NOSSA SENHORA DA CONCEICAO;Passira;II Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;451,4
+202610;Outro público;2703394;UNIDADE MISTA NOSSA SENHORA DE FATIMA;Panelas;IV Região de Saúde - PE;Municipal;Parto normal;Parto normal;4;1845,6
+202610;Outro público;2353954;UNIDADE MISTA SANTA ROSA;Lagoa dos Gatos;III Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;443,4
+202610;Outro público;2639319;UNIDADE MISTA SEVERINO SOUTO DE SIQUEIRA;Tuparetama;X Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;1;577,93
+202610;Outro público;2715392;UNIDADE MISTA SIMEAO RIBEIRO DE LEMOS;Lagoa do Carro;II Região de Saúde - PE;Municipal;Parto normal;Parto normal;1;443,4
+202610;Outro público;0000671;US 153 POLICLINICA E MATERNIDADE ARNALDO MARQUES;Recife;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;47;32284,6
+202610;Outro público;0000671;US 153 POLICLINICA E MATERNIDADE ARNALDO MARQUES;Recife;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;12;8067
+202610;Outro público;0000671;US 153 POLICLINICA E MATERNIDADE ARNALDO MARQUES;Recife;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;199;121704,1
+202610;Outro público;0000701;US 165 MATERNIDADE BANDEIRA FILHO;Recife;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;39;29448,79
+202610;Outro público;0000701;US 165 MATERNIDADE BANDEIRA FILHO;Recife;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;20;14560,24
+202610;Outro público;0000701;US 165 MATERNIDADE BANDEIRA FILHO;Recife;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;112;68153,15
+202610;Outro público;0020516;US 167 POLICLINICA E MATERNIDADE PROFESSOR BARROS LIMA;Recife;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;33;25148,95
+202610;Outro público;0020516;US 167 POLICLINICA E MATERNIDADE PROFESSOR BARROS LIMA;Recife;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;13;9559,34
+202610;Outro público;0020516;US 167 POLICLINICA E MATERNIDADE PROFESSOR BARROS LIMA;Recife;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;170;103509,81
+202610;Outro público;7958838;US 411 HOSPITAL DA MULHER DO RECIFE DRA MERCES PONTES CUNHA;Recife;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana;98;83201,83
+202610;Outro público;7958838;US 411 HOSPITAL DA MULHER DO RECIFE DRA MERCES PONTES CUNHA;Recife;I Região de Saúde - PE;Municipal;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;64;51874,17
+202610;Outro público;7958838;US 411 HOSPITAL DA MULHER DO RECIFE DRA MERCES PONTES CUNHA;Recife;I Região de Saúde - PE;Municipal;Parto normal;Parto normal;196;125757,14
+202610;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;54;41708,51
+202610;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana em gestação de alto risco;83;93350,79
+202610;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;Estadual;Parto normal;Parto normal;20;12279,56
+202610;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;Estadual;Parto normal;Parto normal em gestação de alto risco;155;117937,19
+202610;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana em gestação de alto risco;161;190348,34
+202610;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;Estadual;Parto normal;Parto normal em gestação de alto risco;100;75810,25
+202610;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;67;63318,78
+202610;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana em gestação de alto risco;98;135699,65
+202610;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;Estadual;Parto normal;Parto normal em gestação de alto risco;139;129737,92
+202610;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana;19;11672,31
+202610;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;5;2981,19
+202610;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;Estadual;Parto normal;Parto normal;31;14201,64
+202610;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana;14;9661,02
+202610;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;6;4093,66
+202610;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;Estadual;Parto normal;Parto normal;24;12326,88
+202610;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana;2;1346,22
+202610;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;1;673,11
+202610;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;Estadual;Parto normal;Parto normal;26;13184,4
+202610;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana;11;7235,02
+202610;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;1;679,39
+202610;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;Estadual;Parto normal;Parto normal;10;4787,36
+202610;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana;75;51273,5
+202610;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;Estadual;Parto cesáreo;Cirurgia cesariana c/ laqueadura tubária;23;15852,96
+202610;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;Estadual;Parto normal;Parto normal;19;9779,5
