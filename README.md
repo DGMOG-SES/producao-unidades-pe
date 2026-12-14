@@ -51,6 +51,15 @@ ano anterior até o DATASUS publicar janeiro, e então passa sozinha para o ano 
 
 Gerada pelo mesmo `04_planilhas.R`, com `--mensal`.
 
+## Planilhas de um município (uso avulso)
+
+`Rscript 04_planilhas.R --municipio=260640` (código IBGE de 6 dígitos; ex.: Gravatá) gera
+as mesmas planilhas só com os estabelecimentos localizados no município, em
+`planilhas_260640/` (com `--mensal`, em `planilhas_mensais_260640/`). Nesse modo entra a
+produção **de todas as gestões** (a regra de gestão estadual das planilhas 01 a 04 e do
+Cuida PE deixaria de fora quase tudo em município de gestão plena), e internamentos ganha a
+aba Unidades. Não roda no workflow; é para pedidos pontuais.
+
 ## Baixar todas as planilhas de uma vez
 
 A cada atualização em que as planilhas mudam, o GitHub publica um `planilhas.zip` com todas

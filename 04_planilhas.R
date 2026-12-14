@@ -45,6 +45,11 @@ REF   <- file.path(CFG$dir_dados, "referencias")
 # --mensal: mesmas planilhas, com os meses do ano corrente nas colunas, em planilhas_mensais/
 MENSAL <- tem_flag("mensal")
 PLAN  <- if (MENSAL) paste0(CFG$dir_planilhas, "_mensais") else CFG$dir_planilhas
+# --municipio=IBGE6 (ex.: 260640, Gravatá): mesmas planilhas só com os estabelecimentos
+# localizados no município, em planilhas[_mensais]_<código>/ (uso avulso; não entra no workflow)
+MUNIC <- argumento("municipio")
+if (!is.null(MUNIC)) PLAN <- paste0(PLAN, "_", MUNIC)
+so_mun <- function(x, col) if (is.null(MUNIC) || is.null(x)) x else x[get(col) == MUNIC]
 rot_periodo <- function(p) if (MENSAL && is.numeric(p)) vapply(as.character(p), mes_txt, "") else as.character(p)
 
 # ---- Regras de cada tema (editar aqui) ----------------------------------------
@@ -244,9 +249,12 @@ nomear <- function(u) {
 
 # Rede estadual (temas 01 a 04): unidades da lista (rede própria e OSS) com toda a
 # produção; complementar e estaduais fora da lista, só sob gestão estadual.
+# Filtro de gestão estadual; no modo --municipio, todas as gestões (a produção do município)
+ges_est <- function(g) if (!is.null(MUNIC)) rep(TRUE, length(g)) else g == "Estadual"
+
 rede_estadual <- function(dt, unidades) {
   # Toda a produção sob gestão estadual, de qualquer unidade (= filtro do TabWin)
-  dt[GESTAO == "Estadual"][CNES %chin% unidades$CNES]
+  dt[ges_est(GESTAO)][CNES %chin% unidades$CNES]
 }
 
 # ---- Tabelas no formato "produção | valor por ano" ------------------------------
@@ -501,7 +509,9 @@ main <- function() {
                 list.files(file.path(CFG$dir_dados, "cnes_st"), "\\.parquet$", full.names = TRUE),
                 file.path(CFG$dir_dados, "controle", c("sia_processados_v3.csv", "sih_processados_v2.csv")))
   hash <- paste(tools::md5sum(entradas[file.exists(entradas)]), collapse = "")
-  arq_hash <- file.path(CFG$dir_dados, "controle", if (MENSAL) "planilhas_mensais_hash.txt" else "planilhas_hash.txt")
+  arq_hash <- file.path(CFG$dir_dados, "controle", paste0(basename(PLAN), "_hash.txt"))
+  if (is.null(MUNIC) && !MENSAL) arq_hash <- file.path(CFG$dir_dados, "controle", "planilhas_hash.txt")
+  if (is.null(MUNIC) && MENSAL) arq_hash <- file.path(CFG$dir_dados, "controle", "planilhas_mensais_hash.txt")
   if (!tem_flag("forcar") && file.exists(arq_hash) && identical(readLines(arq_hash), hash) &&
       file.exists(file.path(PLAN, "02_internamentos.xlsx"))) {
     log_msg("Entradas sem mudança; planilhas mantidas.")
@@ -523,12 +533,12 @@ main <- function() {
   log_msg("Planilhas %s a partir de %s", if (MENSAL) "mensais" else "anuais", inicio)
   # Só os meses registrados como baixados no layout atual: partições antigas
   # (layout anterior, ainda não refeitas) ficam de fora até serem refeitas.
-  sia <- ler_parquet(arq_sia)[PA_MVM >= inicio & PA_MVM <= CFG$fim & PA_MVM %chin% meses_sia()]
+  sia <- so_mun(ler_parquet(arq_sia)[PA_MVM >= inicio & PA_MVM <= CFG$fim & PA_MVM %chin% meses_sia()], "PA_UFMUN")
   # CNES: anuais usam o último mês de cada ano; mensais, todos os meses do ano corrente
   so_ref <- function(x) if (MENSAL) x[substr(COMPETENCIA, 1, 4) == ano_cor] else
     x[x[, .I[COMPETENCIA == max(COMPETENCIA)], by = .(substr(COMPETENCIA, 1, 4))]$V1]
-  if (file.exists(arq_lt)) lt <- so_ref(ler_parquet(arq_lt)[COMPETENCIA >= inicio & COMPETENCIA <= CFG$fim])
-  sih <- ler_parquet(arq_sih)[COMPETENCIA >= inicio & COMPETENCIA <= CFG$fim & COMPETENCIA %chin% meses_sih()]
+  if (file.exists(arq_lt)) lt <- so_mun(so_ref(ler_parquet(arq_lt)[COMPETENCIA >= inicio & COMPETENCIA <= CFG$fim]), "CODUFMUN")
+  sih <- so_mun(ler_parquet(arq_sih)[COMPETENCIA >= inicio & COMPETENCIA <= CFG$fim & COMPETENCIA %chin% meses_sih()], "MUNIC_MOV")
   for (cl in c("PA_CONDIC", "PA_UFMUN", "PA_CATEND")) if (!cl %in% names(sia)) set(sia, j = cl, value = NA_character_)
   for (cl in c("TP_GESTAO", "MUNIC_MOV")) if (!cl %in% names(sih)) set(sih, j = cl, value = NA_character_)
   sia[, `:=`(ANO = as.integer(if (MENSAL) PA_MVM else substr(PA_MVM, 1, 4)), GESTAO = gestao_sia(PA_CONDIC),
@@ -544,7 +554,7 @@ main <- function() {
   arqs_st <- list.files(file.path(CFG$dir_dados, "cnes_st"), "\\.parquet$", full.names = TRUE)
   st_ano <- if (length(arqs_st)) rbindlist(lapply(arqs_st, ler_parquet), use.names = TRUE, fill = TRUE) else NULL
   if (!is.null(st_ano)) {
-    st_ano <- so_ref(st_ano)
+    st_ano <- so_mun(so_ref(st_ano), "CODUFMUN")
     st_ano[, ANO := as.integer(if (MENSAL) COMPETENCIA else substr(COMPETENCIA, 1, 4))]
     st_ano <- st_ano[(MENSAL | ANO %in% anos) & VINC_SUS == "1"]
   }
@@ -626,6 +636,8 @@ main <- function() {
   if (nrow(x)) abas_int[["Rede própria e OSS"]] <- unidades_ano(x[, !"TIPO_REDE"], unidades, anos, "AIH")
   x <- int[TIPO_REDE == "Complementar"]
   if (nrow(x)) abas_int[["Rede complementar"]] <- geral(x, "GRUPO_PROC", anos, "AIH", larg_grupo)
+  # Modo --municipio: todas as unidades do município (municipais, privadas etc.), por tipo de rede
+  if (!is.null(MUNIC) && nrow(int)) abas_int[["Unidades"]] <- unidades_ano(int[, !"TIPO_REDE"], unidades, anos, "AIH")
   int[, TIPO_REDE := NULL]
   gravar_planilha("02_internamentos", abas_int, "Internamentos por grupo de procedimento",
                   paste("SIH (AIH reduzida), grupo do procedimento realizado (PROC_REA), grupos",
@@ -652,9 +664,11 @@ main <- function() {
 
   # 05 Partos (todo o estado, por gestão)
   setnames(pt, c("TIPO_PARTO", "SUBTIPO"), c("TIPO_DE_PARTO", "PROCEDIMENTO"))
+  if (nrow(pt)) {
   abas_pt <- list(Geral = por_gestao(pt, "TIPO_DE_PARTO", "PROCEDIMENTO", anos, c("Parto normal", "Parto cesáreo"),
                                      PARTOS$SUBTIPO, "Partos", c(16, 42, 12)))
-  for (tp in c("Parto normal", "Parto cesáreo")) abas_pt[[tp]] <- unidades_ano(pt[TIPO_DE_PARTO == tp], unidades, anos, "Partos", "GESTAO")
+  for (tp in c("Parto normal", "Parto cesáreo")) if (nrow(pt[TIPO_DE_PARTO == tp]))
+    abas_pt[[tp]] <- unidades_ano(pt[TIPO_DE_PARTO == tp], unidades, anos, "Partos", "GESTAO")
   gravar_planilha("05_partos", abas_pt, "Partos por tipo de parto e gestão",
                   paste("SIH, procedimento realizado entre os 6 do PROCOBS2C.CNV (Proced obst do TabWin): parto normal",
                         "(0310010039, 0310010047, 0310010055) e cesáreo (0411010034, 0411010026, 0411010042).",
@@ -662,6 +676,7 @@ main <- function() {
                         "valor = valor total da AIH. Nas abas por tipo, as unidades estão agrupadas por gestão."),
                   atualizacao, csv = csv_tema(pt, unidades, c("GESTAO", "TIPO_DE_PARTO", "PROCEDIMENTO")),
                   itens = c(Unidades = "Todas as unidades de PE com parto, separadas pela gestão da AIH (campo GESTAO)."))
+  }
 
   # Planilhas do CNES (06, 08, 09): nas mensais, os meses publicados do CNES no ano corrente
   anos_cn <- if (MENSAL) sort(unique(as.integer(c(lt$COMPETENCIA, st_ano$COMPETENCIA)))) else anos
@@ -706,13 +721,13 @@ main <- function() {
     sih[GRUPO == "04" & CAR_INT %chin% names(CARATER_CIR) & GESTAO %chin% c("Estadual", "Municipal"),
         .(CARATER = CARATER_CIR[CAR_INT], FONTE = "Hospitalar (SIH)", GESTAO, ANO, QTD, VALOR)])
   img  <- sia[substr(PA_PROC_ID, 1, 4) %chin% names(SUBGRUPOS_IMAGEM) & PA_CATEND %chin% names(CARATER_CIR) &
-                GESTAO == "Estadual"]
+                ges_est(GESTAO)]
   img[, SUBGRUPO := SUBGRUPOS_IMAGEM[substr(PA_PROC_ID, 1, 4)]]
   # Eletivas da Portaria 339: SIA + SIH, como nos dois logs da área
   ele <- rbind(
-    sia[PA_PROC_ID %chin% p339 & GRUPO == "04" & PA_CATEND == "01" & GESTAO == "Estadual",
+    sia[PA_PROC_ID %chin% p339 & GRUPO == "04" & PA_CATEND == "01" & ges_est(GESTAO),
         .(ANO_EXEC = substr(PA_MVM, 1, 4), MES = substr(PA_MVM, 5, 6), FONTE = "Ambulatorial (SIA)", QTD, VALOR)],
-    sih[PROC_REA %chin% p339 & GRUPO == "04" & CAR_INT == "01" & GESTAO == "Estadual",
+    sih[PROC_REA %chin% p339 & GRUPO == "04" & CAR_INT == "01" & ges_est(GESTAO),
         .(ANO_EXEC = substr(COMPETENCIA, 1, 4), MES = substr(COMPETENCIA, 5, 6), FONTE = "Hospitalar (SIH)", QTD, VALOR)])
   ele[, ANO := MESES[as.integer(MES)]]
   ele_t <- rbind(ele, ele[, .(QTD = sum(QTD), VALOR = sum(VALOR), FONTE = "Total"), by = .(ANO_EXEC, ANO)], fill = TRUE)
@@ -875,7 +890,7 @@ main <- function() {
 
   # 10 Estabelecimentos de PE (todos, qualquer gestão), só o mês mais recente ---------
   if (length(arqs_st)) {
-    e10 <- ler_parquet(sort(arqs_st)[length(arqs_st)])
+    e10 <- so_mun(ler_parquet(sort(arqs_st)[length(arqs_st)]), "CODUFMUN")
     comp10 <- max(e10$COMPETENCIA)
     nj1 <- substr(e10$NAT_JUR, 1, 1)
     e10[, `:=`(
@@ -892,14 +907,15 @@ main <- function() {
     ord_t <- e10[, .N, by = TIPO][order(-N)]$TIPO
     ord_s <- c("Com vínculo SUS", "Sem vínculo SUS")
     N_TOT <- nrow(e10)
+    ROT_PCT10 <- if (is.null(MUNIC)) "% do estado" else "% do município"
     nota10 <- if (substr(comp10, 5, 6) != "12") sprintf("* Dados preliminares de %s, sujeitos a alteração.", mes_txt(comp10)) else
       sprintf("Competência: %s.", mes_txt(comp10))
     rot_tot <- sprintf("Total (%s%s)", mes_txt(comp10), if (substr(comp10, 5, 6) != "12") "*" else "")
     medidas <- function(x) list(`Com vínculo SUS` = sum(x == "Com vínculo SUS"),
                                 `Sem vínculo SUS` = sum(x == "Sem vínculo SUS"), Total = length(x))
-    pct <- function(d) { d[, `% do estado` := Total / N_TOT]; setnames(d, "Total", rot_tot); d }
+    pct <- function(d) { d[, (ROT_PCT10) := Total / N_TOT]; setnames(d, "Total", rot_tot); d }
     marca <- function(d, niveis, larg) { setattr(d, "niveis", niveis); setattr(d, "larguras", larg)
-      setattr(d, "nota", nota10); setattr(d, "formatos", c(`% do estado` = "0.0%")); d }
+      setattr(d, "nota", nota10); setattr(d, "formatos", setNames("0.0%", ROT_PCT10)); d }
 
     # Aba principal: gestão > tipo > natureza, com subtotais
     linhas <- list(data.table(`Gestão` = "Total geral", `Tipo de estabelecimento` = "", `Natureza jurídica` = "",
@@ -931,7 +947,7 @@ main <- function() {
                bloco("NATUREZA", ord_n, "Por natureza jurídica"), bloco("SUS", ord_s, "Por vínculo SUS"))
     res <- rbind(data.table(Categoria = "Total geral", as.data.table(medidas(e10$SUS))), rbindlist(lapply(bl, `[[`, 1)))
     resumo <- marca(pct(res), c(0L, unlist(lapply(bl, `[[`, 2))), c(50, 16, 16, 18, 12))
-    resumo[Categoria %chin% vapply(bl, function(b) b[[1]]$Categoria[1], ""), `% do estado` := NA_real_]
+    resumo[Categoria %chin% vapply(bl, function(b) b[[1]]$Categoria[1], ""), (ROT_PCT10) := NA_real_]
 
     # Matrizes: linha × coluna, com totais
     matriz <- function(lin, col, ord_l, ord_c, rot_l) {

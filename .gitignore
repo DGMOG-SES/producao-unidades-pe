@@ -4,3 +4,5 @@
 .Rproj.user/
 ~$*.xlsx
 dados/saida/
+planilhas_[0-9]*/
+planilhas_mensais_[0-9]*/
