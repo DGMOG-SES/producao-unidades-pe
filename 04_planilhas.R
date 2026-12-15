@@ -615,11 +615,20 @@ main <- function() {
   unlink(list.files(PLAN, recursive = TRUE, full.names = TRUE))
 
   larg_grupo <- c(48)
+  # Modo --municipio: Geral aberto por gestão (Estadual, Municipal, Total) e Unidades
+  # agrupadas por gestão; nas planilhas do estado, como sempre
+  geral_m <- function(x, dim, rot, larg) {
+    if (is.null(MUNIC)) return(geral(x, dim, anos, rot, larg))
+    ordem <- if (dim == "GRUPO_PROC") sort(unique(x[[dim]])) else x[, .(t = sum(QTD)), by = dim][order(-t)][[dim]]
+    por_gestao(x, dim, NULL, anos, ordem, NULL, rot, c(larg, 12))
+  }
+  unid_m <- function(x, rot) unidades_ano(x, unidades, anos, rot, if (is.null(MUNIC)) "TIPO_REDE" else "GESTAO")
+
   # 01 Procedimentos ambulatoriais
   amb[, GRUPO_PROC := paste(GRUPO, nome_grupo(GRUPO))]
   gravar_planilha("01_procedimentos_ambulatoriais",
-                  list(Geral = geral(amb, "GRUPO_PROC", anos, "Quantidade", larg_grupo),
-                       Unidades = unidades_ano(amb, unidades, anos, "Quantidade")),
+                  list(Geral = geral_m(amb, "GRUPO_PROC", "Quantidade", larg_grupo),
+                       Unidades = unid_m(amb, "Quantidade")),
                   "Procedimentos ambulatoriais",
                   paste("SIA, todos os grupos SIGTAP (01 a 09).",
                         "Produção = quantidade aprovada (PA_QTDAPR,",
@@ -631,13 +640,13 @@ main <- function() {
   # Geral (grupo × ano); Rede própria e OSS (unidades × ano, todos os grupos somados);
   # Rede complementar (grupo × ano, só as unidades complementares)
   int <- merge(int, unidades[, .(CNES, TIPO_REDE)], by = "CNES")
-  abas_int <- list(Geral = geral(int, "GRUPO_PROC", anos, "AIH", larg_grupo))
+  abas_int <- list(Geral = geral_m(int, "GRUPO_PROC", "AIH", larg_grupo))
   x <- int[TIPO_REDE %chin% c("Rede própria", "OSS")]
   if (nrow(x)) abas_int[["Rede própria e OSS"]] <- unidades_ano(x[, !"TIPO_REDE"], unidades, anos, "AIH")
   x <- int[TIPO_REDE == "Complementar"]
   if (nrow(x)) abas_int[["Rede complementar"]] <- geral(x, "GRUPO_PROC", anos, "AIH", larg_grupo)
   # Modo --municipio: todas as unidades do município (municipais, privadas etc.), por tipo de rede
-  if (!is.null(MUNIC) && nrow(int)) abas_int[["Unidades"]] <- unidades_ano(int[, !"TIPO_REDE"], unidades, anos, "AIH")
+  if (!is.null(MUNIC) && nrow(int)) abas_int[["Unidades"]] <- unid_m(int[, !"TIPO_REDE"], "AIH")
   int[, TIPO_REDE := NULL]
   gravar_planilha("02_internamentos", abas_int, "Internamentos por grupo de procedimento",
                   paste("SIH (AIH reduzida), grupo do procedimento realizado (PROC_REA), grupos",
@@ -653,8 +662,8 @@ main <- function() {
                          "consulta de profissionais de nível superior na atenção especializada, exceto médico"))) {
     x <- tema[[2]]
     gravar_planilha(tema[[1]],
-                    list(Geral = geral(x, "ESPECIALIDADE", anos, "Consultas", 55),
-                         Unidades = unidades_ano(x, unidades, anos, "Consultas")),
+                    list(Geral = geral_m(x, "ESPECIALIDADE", "Consultas", 55),
+                         Unidades = unid_m(x, "Consultas")),
                     tema[[4]],
                     sprintf(paste("SIA, procedimento %s (%s). Aba Geral por ocupação do profissional (CBO), como a linha",
                                   "Profissional-CBO do TabWin. Produção = quantidade aprovada; valor = valor aprovado."),
