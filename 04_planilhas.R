@@ -382,10 +382,27 @@ escrever_tabela <- function(wb, aba, r, ref = NULL) {
     openxlsx::writeData(wb, aba, paste0("* ", ref$texto), startRow = nlin + 4, startCol = 1, colNames = FALSE)
     openxlsx::addStyle(wb, aba, openxlsx::createStyle(textDecoration = "italic"), rows = nlin + 4, cols = 1)
   }
+  if (!is.null(r$nota_extra)) {
+    lin <- nlin + if (marca) 5 else 4
+    openxlsx::writeData(wb, aba, r$nota_extra, startRow = lin, startCol = 1, colNames = FALSE)
+    openxlsx::addStyle(wb, aba, openxlsx::createStyle(textDecoration = "italic"), rows = lin, cols = 1)
+  }
 }
 
 # Tabela com meses nas colunas (Eletivas Portaria 339): nas mensais, asterisco no último mês
 marca_mes <- function(t) { t$marca_ultimo <- MENSAL; t }
+
+# Modo --municipio: rodapé com a gestão da produção, nas abas que não separam por gestão
+com_nota_gestao <- function(t, dt) {
+  if (is.null(MUNIC) || is.null(t) || is.null(dt) || !nrow(dt) || !"GESTAO" %in% names(dt)) return(t)
+  g <- dt[, .(q = sum(QTD)), by = GESTAO][order(-q)][q > 0]
+  if (!nrow(g)) return(t)
+  fmt <- function(x) format(x, big.mark = ".", decimal.mark = ",", scientific = FALSE, trim = TRUE)
+  partes <- sprintf("%s %s (%s%%)", tolower(g$GESTAO), fmt(round(g$q)), fmt(round(100 * g$q / sum(g$q), 1)))
+  t$nota_extra <- paste0("Gestão desta produção (todo o período): ", paste(partes, collapse = "; "),
+                         if (nrow(g) == 1) ". Não há produção de outra gestão." else ".")
+  t
+}
 
 # Último mês de referência de cada planilha (preenchido no main): o último ano
 # das tabelas leva "*" e uma nota embaixo com o mês.
@@ -642,9 +659,9 @@ main <- function() {
   int <- merge(int, unidades[, .(CNES, TIPO_REDE)], by = "CNES")
   abas_int <- list(Geral = geral_m(int, "GRUPO_PROC", "AIH", larg_grupo))
   x <- int[TIPO_REDE %chin% c("Rede própria", "OSS")]
-  if (nrow(x)) abas_int[["Rede própria e OSS"]] <- unidades_ano(x[, !"TIPO_REDE"], unidades, anos, "AIH")
+  if (nrow(x)) abas_int[["Rede própria e OSS"]] <- com_nota_gestao(unidades_ano(x[, !"TIPO_REDE"], unidades, anos, "AIH"), x)
   x <- int[TIPO_REDE == "Complementar"]
-  if (nrow(x)) abas_int[["Rede complementar"]] <- geral(x, "GRUPO_PROC", anos, "AIH", larg_grupo)
+  if (nrow(x)) abas_int[["Rede complementar"]] <- com_nota_gestao(geral(x, "GRUPO_PROC", anos, "AIH", larg_grupo), x)
   # Modo --municipio: todas as unidades do município (municipais, privadas etc.), por tipo de rede
   if (!is.null(MUNIC) && nrow(int)) abas_int[["Unidades"]] <- unid_m(int[, !"TIPO_REDE"], "AIH")
   int[, TIPO_REDE := NULL]
@@ -735,9 +752,9 @@ main <- function() {
   # Eletivas da Portaria 339: SIA + SIH, como nos dois logs da área
   ele <- rbind(
     sia[PA_PROC_ID %chin% p339 & GRUPO == "04" & PA_CATEND == "01" & ges_est(GESTAO),
-        .(ANO_EXEC = substr(PA_MVM, 1, 4), MES = substr(PA_MVM, 5, 6), FONTE = "Ambulatorial (SIA)", QTD, VALOR)],
+        .(ANO_EXEC = substr(PA_MVM, 1, 4), MES = substr(PA_MVM, 5, 6), FONTE = "Ambulatorial (SIA)", GESTAO, QTD, VALOR)],
     sih[PROC_REA %chin% p339 & GRUPO == "04" & CAR_INT == "01" & ges_est(GESTAO),
-        .(ANO_EXEC = substr(COMPETENCIA, 1, 4), MES = substr(COMPETENCIA, 5, 6), FONTE = "Hospitalar (SIH)", QTD, VALOR)])
+        .(ANO_EXEC = substr(COMPETENCIA, 1, 4), MES = substr(COMPETENCIA, 5, 6), FONTE = "Hospitalar (SIH)", GESTAO, QTD, VALOR)])
   ele[, ANO := MESES[as.integer(MES)]]
   ele_t <- rbind(ele, ele[, .(QTD = sum(QTD), VALOR = sum(VALOR), FONTE = "Total"), by = .(ANO_EXEC, ANO)], fill = TRUE)
   ele_t <- rbind(ele_t, ele_t[, .(QTD = sum(QTD), VALOR = sum(VALOR), ANO_EXEC = "Total geral"), by = .(FONTE, ANO)], fill = TRUE)
@@ -763,9 +780,9 @@ main <- function() {
                                                  c("Ambulatorial (SIA)", "Hospitalar (SIH)"), "Cirurgias", c(16, 20, 12))),
     `Proporção cirurgias` = se(cir, tabela(wp, c("GESTAO", "CARATER"), anos, NULL, which(wp$GESTAO == "Total"), c(12, 16),
                                            rotulos = c("Cirurgias", "% na gestão"), formatos = c("#,##0", "0.0%"))),
-    `RNM e TC` = se(img, geral(img, "SUBGRUPO", anos, "Exames", 45)),
-    `Eletivas Portaria 339` = se(ele, marca_mes(tabela(we, c("ANO_EXEC", "FONTE"), meses_ele, "Cirurgias",
-                                             which(we$FONTE == "Total" | we$ANO_EXEC == "Total geral"), c(11, 20))))))
+    `RNM e TC` = se(img, com_nota_gestao(geral(img, "SUBGRUPO", anos, "Exames", 45), img)),
+    `Eletivas Portaria 339` = se(ele, com_nota_gestao(marca_mes(tabela(we, c("ANO_EXEC", "FONTE"), meses_ele, "Cirurgias",
+                                             which(we$FONTE == "Total" | we$ANO_EXEC == "Total geral"), c(11, 20))), ele))))
   gravar_planilha("07_cuida_pe", abas_cuida, "Indicadores do Cuida PE",
                   paste("Consultas UPAEs: SIA, 0301010072, gestão estadual (PA_CONDIC = E), nas 15 UPAEs do log da área.",
                         "Cirurgias por caráter: SIA + SIH, grupo 04, caráter eletivo (01) ou urgência (02) (CARAT_AT.CNV e",
