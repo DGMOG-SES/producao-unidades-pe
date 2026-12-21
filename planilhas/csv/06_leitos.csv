@@ -15366,6 +15366,7 @@
 2026;Complementar;0823074;ASSOCIACAO TERAPEUTICA RECOVERY PRIME;Caruaru;IV Região de Saúde - PE;Municipal;Outras especialidades;47 PSIQUIATRIA;10;0
 2026;Complementar;3375129;ATENDO NURSING HOME;Recife;I Região de Saúde - PE;Municipal;Outras especialidades;34 CRONICOS;22;0
 2026;Complementar;7886942;B HEALTH CONSULTORIA GESTAO E ADMINISTRACAO DE SAUDE LTDA;Cabo de Santo Agostinho;I Região de Saúde - PE;Municipal;Clínico;44 ONCOLOGIA;22;0
+2026;Complementar;7728689;CASA DE SAUDE E MATERNIDADE DR CLOVIS CARVALHO;Floresta;XI Região de Saúde - PE;Municipal;Obstétrico;43 OBSTETRICIA CLINICA;10;0
 2026;Complementar;2711400;CASA DE SAUDE E MATERNIDADE SANTA CLARA;Escada;III Região de Saúde - PE;Municipal;Cirúrgico;03 CIRURGIA GERAL;7;0
 2026;Complementar;2711400;CASA DE SAUDE E MATERNIDADE SANTA CLARA;Escada;III Região de Saúde - PE;Municipal;Clínico;33 CLINICA GERAL;5;0
 2026;Complementar;2315300;CASA DE SAUDE E MATERNIDADE SANTA MONICA;Trindade;IX Região de Saúde - PE;Municipal;Cirúrgico;03 CIRURGIA GERAL;4;0
@@ -15520,7 +15521,8 @@
 2026;Complementar;4206290;FUNDACAO NEUROCARDIO;Petrolina;VIII Região de Saúde - PE;Municipal;Cirúrgico;09 NEUROCIRURGIA;6;0
 2026;Complementar;4206290;FUNDACAO NEUROCARDIO;Petrolina;VIII Região de Saúde - PE;Municipal;Cirúrgico;13 ORTOPEDIATRAUMATOLOGIA;6;0
 2026;Complementar;4206290;FUNDACAO NEUROCARDIO;Petrolina;VIII Região de Saúde - PE;Municipal;Hospital/dia;07 CIRURGICO/DIAGNOSTICO/TERAPEUTICO;1;0
-2026;Complementar;6934692;GRUPO RECANTO UNIDADE I;Igarassu;I Região de Saúde - PE;Municipal;Outras especialidades;47 PSIQUIATRIA;75;0
+2026;Complementar;6934692;GRUPO RECANTO UNIDADE I;Igarassu;I Região de Saúde - PE;Municipal;Outras especialidades;47 PSIQUIATRIA;97;0
+2026;Complementar;9968830;GRUPO RECANTO UNIDADE II;Igarassu;I Região de Saúde - PE;Municipal;Outras especialidades;47 PSIQUIATRIA;37;0
 2026;Complementar;6454232;GRUPO SAUDE;Abreu e Lima;I Região de Saúde - PE;Municipal;Clínico;33 CLINICA GERAL;4;0
 2026;Complementar;2430495;HGU HOSPITAL GERAL E URGENCIA;Petrolina;VIII Região de Saúde - PE;Municipal;Cirúrgico;03 CIRURGIA GERAL;8;4
 2026;Complementar;2430495;HGU HOSPITAL GERAL E URGENCIA;Petrolina;VIII Região de Saúde - PE;Municipal;Clínico;33 CLINICA GERAL;10;5
@@ -15631,10 +15633,10 @@
 2026;Complementar;2819279;HOSPITAL DE BOA VIAGEM;Recife;I Região de Saúde - PE;Municipal;Clínico;33 CLINICA GERAL;10;0
 2026;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;Estadual;Cirúrgico;12 ONCOLOGIA;94;94
 2026;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;Estadual;Clínico;38 HEMATOLOGIA;20;20
-2026;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;Estadual;Clínico;44 ONCOLOGIA;77;77
+2026;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;Estadual;Clínico;44 ONCOLOGIA;98;98
 2026;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;Estadual;Complementar;66 UNIDADE ISOLAMENTO;3;3
 2026;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;Estadual;Complementar;75 UTI ADULTO - TIPO II;35;35
-2026;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;Estadual;Outras especialidades;34 CRONICOS;20;20
+2026;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;Estadual;Outras especialidades;34 CRONICOS;26;26
 2026;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;Estadual;Pediátrico;45 PEDIATRIA CLINICA;7;7
 2026;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;Estadual;Pediátrico;68 PEDIATRIA CIRURGICA;7;7
 2026;Complementar;3733696;HOSPITAL DE FRATURAS E REABILITACAO;Recife;I Região de Saúde - PE;Municipal;Cirúrgico;01 BUCO MAXILO FACIAL;1;0
@@ -16191,8 +16193,8 @@
 2026;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;Dupla;Cirúrgico;03 CIRURGIA GERAL;5;5
 2026;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;Dupla;Cirúrgico;11 OFTALMOLOGIA;1;1
 2026;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;Dupla;Cirúrgico;12 ONCOLOGIA;7;4
-2026;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;Dupla;Clínico;32 CARDIOLOGIA;8;6
-2026;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;Dupla;Clínico;38 HEMATOLOGIA;2;2
+2026;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;Dupla;Clínico;32 CARDIOLOGIA;8;8
+2026;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;Dupla;Clínico;38 HEMATOLOGIA;2;0
 2026;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;Dupla;Clínico;44 ONCOLOGIA;7;2
 2026;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;Dupla;Complementar;75 UTI ADULTO - TIPO II;14;8
 2026;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;Dupla;Complementar;85 UTI CORONARIANA TIPO II - UCO TIPO II;4;0
@@ -16367,7 +16369,7 @@
 2026;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;Dupla;Clínico;33 CLINICA GERAL;11;11
 2026;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;Dupla;Complementar;75 UTI ADULTO - TIPO II;40;40
 2026;Complementar;0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;Recife;I Região de Saúde - PE;Dupla;Hospital/dia;07 CIRURGICO/DIAGNOSTICO/TERAPEUTICO;8;0
-2026;Complementar;3496295;SOS MAO;Recife;I Região de Saúde - PE;Municipal;Cirúrgico;13 ORTOPEDIATRAUMATOLOGIA;13;0
+2026;Complementar;3496295;SOS MAO;Recife;I Região de Saúde - PE;Estadual;Cirúrgico;13 ORTOPEDIATRAUMATOLOGIA;13;0
 2026;Complementar;9203346;SUPERAR CENTRO DE REABILITACAO;Jaboatão dos Guararapes;I Região de Saúde - PE;Municipal;Outras especialidades;48 REABILITACAO;12;0
 2026;Complementar;3244075;U E P;Jaboatão dos Guararapes;I Região de Saúde - PE;Municipal;Clínico;33 CLINICA GERAL;1;0
 2026;Complementar;6397018;UNIDADE AVANCADA DO HOSPITAL PORTUGUES DE BOA VIAGEM;Recife;I Região de Saúde - PE;Municipal;Clínico;33 CLINICA GERAL;17;0
@@ -16808,9 +16810,7 @@
 2026;Outro público;2516764;HOSPITAL MUNICIPAL DE PAUDALHO;Paudalho;II Região de Saúde - PE;Municipal;Complementar;66 UNIDADE ISOLAMENTO;2;2
 2026;Outro público;2516764;HOSPITAL MUNICIPAL DE PAUDALHO;Paudalho;II Região de Saúde - PE;Municipal;Obstétrico;43 OBSTETRICIA CLINICA;8;8
 2026;Outro público;2516764;HOSPITAL MUNICIPAL DE PAUDALHO;Paudalho;II Região de Saúde - PE;Municipal;Pediátrico;45 PEDIATRIA CLINICA;23;23
-2026;Outro público;4737288;HOSPITAL MUNICIPAL DE PETROLINA;Petrolina;VIII Região de Saúde - PE;Municipal;Cirúrgico;03 CIRURGIA GERAL;10;10
-2026;Outro público;4737288;HOSPITAL MUNICIPAL DE PETROLINA;Petrolina;VIII Região de Saúde - PE;Municipal;Clínico;33 CLINICA GERAL;21;21
-2026;Outro público;4737288;HOSPITAL MUNICIPAL DE PETROLINA;Petrolina;VIII Região de Saúde - PE;Municipal;Pediátrico;45 PEDIATRIA CLINICA;10;10
+2026;Outro público;4737288;HOSPITAL MUNICIPAL DE PETROLINA;Petrolina;VIII Região de Saúde - PE;Municipal;Cirúrgico;03 CIRURGIA GERAL;12;12
 2026;Outro público;0164542;HOSPITAL MUNICIPAL DO RIBEIRAO;Ribeirão;III Região de Saúde - PE;Municipal;Clínico;33 CLINICA GERAL;4;4
 2026;Outro público;0164542;HOSPITAL MUNICIPAL DO RIBEIRAO;Ribeirão;III Região de Saúde - PE;Municipal;Obstétrico;43 OBSTETRICIA CLINICA;2;2
 2026;Outro público;0164542;HOSPITAL MUNICIPAL DO RIBEIRAO;Ribeirão;III Região de Saúde - PE;Municipal;Pediátrico;45 PEDIATRIA CLINICA;2;2
@@ -17092,7 +17092,9 @@
 2026;Outro público;2715198;UNIDADE MISTA CECILIA LEAL DE MIRANDA;Casinhas;II Região de Saúde - PE;Municipal;Clínico;33 CLINICA GERAL;15;15
 2026;Outro público;2715198;UNIDADE MISTA CECILIA LEAL DE MIRANDA;Casinhas;II Região de Saúde - PE;Municipal;Obstétrico;43 OBSTETRICIA CLINICA;9;9
 2026;Outro público;2715198;UNIDADE MISTA CECILIA LEAL DE MIRANDA;Casinhas;II Região de Saúde - PE;Municipal;Pediátrico;45 PEDIATRIA CLINICA;11;11
-2026;Outro público;2715155;UNIDADE MISTA DE ARACOIABA;Araçoiaba;I Região de Saúde - PE;Municipal;Clínico;33 CLINICA GERAL;6;6
+2026;Outro público;2715155;UNIDADE MISTA DE ARACOIABA;Araçoiaba;I Região de Saúde - PE;Municipal;Clínico;33 CLINICA GERAL;4;4
+2026;Outro público;2715155;UNIDADE MISTA DE ARACOIABA;Araçoiaba;I Região de Saúde - PE;Municipal;Obstétrico;43 OBSTETRICIA CLINICA;1;1
+2026;Outro público;2715155;UNIDADE MISTA DE ARACOIABA;Araçoiaba;I Região de Saúde - PE;Municipal;Pediátrico;45 PEDIATRIA CLINICA;1;1
 2026;Outro público;2639297;UNIDADE MISTA DE IGUARACY;Iguaracy;X Região de Saúde - PE;Municipal;Clínico;33 CLINICA GERAL;9;9
 2026;Outro público;2639297;UNIDADE MISTA DE IGUARACY;Iguaracy;X Região de Saúde - PE;Municipal;Obstétrico;43 OBSTETRICIA CLINICA;3;3
 2026;Outro público;2639297;UNIDADE MISTA DE IGUARACY;Iguaracy;X Região de Saúde - PE;Municipal;Pediátrico;45 PEDIATRIA CLINICA;4;4
@@ -17446,7 +17448,6 @@
 2026;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;Estadual;Complementar;75 UTI ADULTO - TIPO II;27;27
 2026;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;Estadual;Complementar;76 UTI ADULTO - TIPO III;27;0
 2026;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;Estadual;Complementar;78 UTI PEDIATRICA - TIPO II;10;10
-2026;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;Estadual;Complementar;79 UTI PEDIATRICA - TIPO III;10;0
 2026;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;Estadual;Hospital/dia;07 CIRURGICO/DIAGNOSTICO/TERAPEUTICO;42;42
 2026;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;Estadual;Hospital/dia;69 AIDS;4;4
 2026;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;Estadual;Hospital/dia;71 INTERCORRENCIA POS-TRANSPLANTE;6;6
