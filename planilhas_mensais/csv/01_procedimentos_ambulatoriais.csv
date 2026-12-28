@@ -920,7 +920,7 @@
 202603;Complementar;7323646;ARCOVERDE CENTRO DE DIAGNOSTICO LTDA;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;254;86068,75
 202603;Complementar;6850766;BARROS E CALAZANS CENTRO DE DIAGNOSTICOS LTDA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;118;6501,8
 202603;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;6336;30285,26
-202603;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;10823;1225686,58
+202603;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;10696;1310230,51
 202603;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;04 Procedimentos cirúrgicos;52;26039,41
 202603;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;65;3101,64
 202603;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4861;36877,27
@@ -950,7 +950,7 @@
 202603;Complementar;2636808;CLINICA DO RIM;Carpina;II Região de Saúde - PE;04 Procedimentos cirúrgicos;14;4813,26
 202603;Complementar;2636808;CLINICA DO RIM;Carpina;II Região de Saúde - PE;07 Órteses, próteses e materiais especiais;19;1092,9
 202603;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;9238;76320,46
-202603;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;15087;1350972
+202603;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;14615;1350866,84
 202603;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;18;8875,05
 202603;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;17;1473,48
 202603;Complementar;6501826;CLINICA DO RIM DO CARPINA UNIDADE II;Carpina;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;7277;52608,34
@@ -969,7 +969,7 @@
 202603;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;6053;28974,89
 202603;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4306;21371,63
 202603;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2715;8768,06
-202603;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;6073;1434857,1
+202603;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;6073;1579882,8
 202603;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;4242;1001459,11
 202603;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;2518;592322,78
 202603;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;49;21538,37
@@ -979,7 +979,7 @@
 202603;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;30;2362,86
 202603;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;16;2336,4
 202603;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1103;2485,73
-202603;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;1850;435821,43
+202603;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;1850;479522,97
 202603;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;15;7411,81
 202603;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;07 Órteses, próteses e materiais especiais;9;2995,8
 202603;Complementar;0002038;DAVITA RECIFE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4707;24704,13
@@ -1053,7 +1053,7 @@
 202603;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;08 Ações complementares da atenção à saúde;1633;0
 202603;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;25;7002
 202603;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2207;14951,33
-202603;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;2190;507643,17
+202603;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;2152;548502,85
 202603;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;10;4300,04
 202603;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;07 Órteses, próteses e materiais especiais;12;407,04
 202603;Complementar;6984703;INCITO DIAGNOSTICO LTDA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2054;29297,58
@@ -1066,7 +1066,7 @@
 202603;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1062;82246,48
 202603;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;158;85760,25
 202603;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3767;32092,72
-202603;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;5838;466509,65
+202603;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;5838;511642,55
 202603;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;6;694,86
 202603;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;07 Órteses, próteses e materiais especiais;18;610,56
 202603;Complementar;9115641;LABORATORIO EXAMES;Sertânia;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;142;2029,49
@@ -1086,14 +1086,14 @@
 202603;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;18;8720,96
 202603;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;20;1575,24
 202603;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5604;41297,4
-202603;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;8218;900134,33
+202603;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;8218;987439,71
 202603;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;23;11196,01
 202603;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;35;2084,04
 202603;Complementar;9601554;NEPHRONCARE;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2344;15362,16
 202603;Complementar;9601554;NEPHRONCARE;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;1443;339312,2
 202603;Complementar;9601554;NEPHRONCARE;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;18;11005,26
 202603;Complementar;9601554;NEPHRONCARE;Caruaru;IV Região de Saúde - PE;07 Órteses, próteses e materiais especiais;18;610,56
-202603;Complementar;3484599;NEURO IMAGEM;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;407;47732,75
+202603;Complementar;3484599;NEURO IMAGEM;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;528;83830,19
 202603;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;833;0
 202603;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;65057;724261,84
 202603;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;9676;315587,63
@@ -1114,7 +1114,7 @@
 202603;Complementar;3660710;SOS RIM;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;33;21003,89
 202603;Complementar;3660710;SOS RIM;Caruaru;IV Região de Saúde - PE;07 Órteses, próteses e materiais especiais;28;1398,18
 202603;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;6678;51473,43
-202603;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;4956;1162844,1
+202603;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;4956;1280326,82
 202603;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;64;21135,78
 202603;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;07 Órteses, próteses e materiais especiais;77;12925,5
 202603;Complementar;0519499;UNIDADE EINSTEIN RECIFE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;715;319584,76
@@ -1343,7 +1343,7 @@
 202603;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;101;2123,32
 202603;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;10;1580
 202603;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;10516;213828,67
-202603;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;13337;792426,35
+202603;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;13608;947415,85
 202603;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;117;3712,48
 202603;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;07 Órteses, próteses e materiais especiais;4408;53697,16
 202603;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;794;2143,8
@@ -1377,7 +1377,7 @@
 202604;Complementar;7323646;ARCOVERDE CENTRO DE DIAGNOSTICO LTDA;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;136;36550
 202604;Complementar;6850766;BARROS E CALAZANS CENTRO DE DIAGNOSTICOS LTDA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;56;3085,6
 202604;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4909;34903,81
-202604;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;12020;1226688,65
+202604;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;11923;1318781,18
 202604;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;04 Procedimentos cirúrgicos;53;22323,77
 202604;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;72;5132,76
 202604;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5523;91825,52
@@ -1407,7 +1407,7 @@
 202604;Complementar;2636808;CLINICA DO RIM;Carpina;II Região de Saúde - PE;04 Procedimentos cirúrgicos;14;3392,31
 202604;Complementar;2636808;CLINICA DO RIM;Carpina;II Região de Saúde - PE;07 Órteses, próteses e materiais especiais;33;1119,36
 202604;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4802;24805,43
-202604;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;15174;1372316,1
+202604;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;14767;1392383,45
 202604;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;35;15956,73
 202604;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;43;3252,24
 202604;Complementar;6501826;CLINICA DO RIM DO CARPINA UNIDADE II;Carpina;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;7124;51097,11
@@ -1426,7 +1426,7 @@
 202604;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;6921;35068,42
 202604;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4741;23932,75
 202604;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2675;9072,95
-202604;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;5997;1414913,41
+202604;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;5997;1558135,47
 202604;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;4168;982118,22
 202604;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;2563;603097,16
 202604;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;68;25509,48
@@ -1436,7 +1436,7 @@
 202604;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;22;2539,92
 202604;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;12;1752,3
 202604;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1100;2493,43
-202604;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;1795;421746,84
+202604;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;1795;464462,08
 202604;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;12;2210,67
 202604;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;07 Órteses, próteses e materiais especiais;25;2641,68
 202604;Complementar;0002038;DAVITA RECIFE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5415;29162,96
@@ -1512,7 +1512,7 @@
 202604;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;08 Ações complementares da atenção à saúde;1548;0
 202604;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;28;7086
 202604;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;6;111,3
-202604;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;2040;514356,55
+202604;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;1968;546662,85
 202604;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;2;315,81
 202604;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;07 Órteses, próteses e materiais especiais;3;101,76
 202604;Complementar;6984703;INCITO DIAGNOSTICO LTDA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2656;37900,87
@@ -1525,7 +1525,7 @@
 202604;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1148;62122,96
 202604;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;186;96016,08
 202604;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1514;3942,74
-202604;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;5909;472456,7
+202604;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;5909;518168,46
 202604;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;12;1389,72
 202604;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;07 Órteses, próteses e materiais especiais;36;1221,12
 202604;Complementar;9115641;LABORATORIO EXAMES;Sertânia;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;325;4648,15
@@ -1544,7 +1544,7 @@
 202604;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;26;8010,67
 202604;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;28;4088,7
 202604;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3707;22231,98
-202604;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;9351;902976,78
+202604;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;9351;990400,94
 202604;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;18;9586,82
 202604;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;10;2132,88
 202604;Complementar;9601554;NEPHRONCARE;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;757;1598,89
@@ -1570,7 +1570,7 @@
 202604;Complementar;3660710;SOS RIM;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;42;17585,84
 202604;Complementar;3660710;SOS RIM;Caruaru;IV Região de Saúde - PE;07 Órteses, próteses e materiais especiais;73;2924,58
 202604;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;7735;53728,15
-202604;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;7314;1184971,37
+202604;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;7314;1304385,13
 202604;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;51;20406,79
 202604;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;07 Órteses, próteses e materiais especiais;69;7721,52
 202604;Complementar;0519499;UNIDADE EINSTEIN RECIFE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;770;330955,17
@@ -1794,7 +1794,7 @@
 202604;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;19536;96380,89
 202604;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;87;1939,48
 202604;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;10814;175400,73
-202604;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;13092;830858,14
+202604;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;13277;1058146,14
 202604;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;116;3694,16
 202604;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;07 Órteses, próteses e materiais especiais;3762;41886,6
 202604;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;537;1449,9
@@ -1803,7 +1803,7 @@
 202604;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;238;5481,91
 202604;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;13573;74024,12
 202604;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;10626;93301,51
-202604;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;304469;9786,26
+202604;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;329;9786,26
 202604;Rede própria;2429586;HOSPITAL SAO LUCAS;Fernando de Noronha;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;63;0
 202604;Rede própria;2429586;HOSPITAL SAO LUCAS;Fernando de Noronha;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5824;24729,54
 202604;Rede própria;2429586;HOSPITAL SAO LUCAS;Fernando de Noronha;I Região de Saúde - PE;03 Procedimentos clínicos;5933;31943,21
@@ -1814,11 +1814,10 @@
 202604;Rede própria;2712105;LABORATORIO DA MULHER DRA MERCES PONTES CUNHA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;3;67,86
 202604;Rede própria;7731086;LABORATORIO DE SAUDE PUBLICA VIII GERES;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;160;37
 202604;Rede própria;2636379;LABORATORIO REGIONAL DE SAUDE;Limoeiro;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;11482;30414,2
-202604;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;28611;720952,76
-202604;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;7487;56227,15
+202604;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;28525;720952,76
+202604;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;7447;56227,15
 202604;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;295;6573,47
 202604;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1;340,2
-202604;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;40;32130
 202604;Rede própria;7408641;SAMU FERNANDO DE NORONHA;Fernando de Noronha;I Região de Saúde - PE;03 Procedimentos clínicos;45;0
 202604;Rede própria;6471188;SECRETARIA DE SAUDE DO ESTADO DE PERNAMBUCO;Recife;I Região de Saúde - PE;06 Medicamentos;4334254;6267196,27
 202604;Rede própria;6471188;SECRETARIA DE SAUDE DO ESTADO DE PERNAMBUCO;Recife;I Região de Saúde - PE;08 Ações complementares da atenção à saúde;2048;151321,5
@@ -1827,7 +1826,7 @@
 202605;Complementar;7323646;ARCOVERDE CENTRO DE DIAGNOSTICO LTDA;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;178;47837,5
 202605;Complementar;6850766;BARROS E CALAZANS CENTRO DE DIAGNOSTICOS LTDA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;90;4959
 202605;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3930;10038,24
-202605;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;12300;1229812,13
+202605;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;12203;1321904,66
 202605;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;04 Procedimentos cirúrgicos;51;29761,43
 202605;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;43;2919,65
 202605;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5475;135300,79
@@ -1857,7 +1856,7 @@
 202605;Complementar;2636808;CLINICA DO RIM;Carpina;II Região de Saúde - PE;04 Procedimentos cirúrgicos;33;12076,58
 202605;Complementar;2636808;CLINICA DO RIM;Carpina;II Região de Saúde - PE;07 Órteses, próteses e materiais especiais;57;3278,7
 202605;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5023;26817,54
-202605;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;15819;1386589,48
+202605;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;15488;1428665,93
 202605;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;32;16277,72
 202605;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;38;2185,8
 202605;Complementar;6501826;CLINICA DO RIM DO CARPINA UNIDADE II;Carpina;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;7238;51891,79
@@ -1877,7 +1876,7 @@
 202605;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5996;33696,48
 202605;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3973;21760,42
 202605;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2496;19309,5
-202605;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;6055;1429800,14
+202605;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;6055;1574610,86
 202605;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;4204;992712,91
 202605;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;2745;600466,31
 202605;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;55;23032,78
@@ -1887,7 +1886,7 @@
 202605;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;26;1778,76
 202605;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;16;991,14
 202605;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1640;9713,11
-202605;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;1807;427314,75
+202605;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;1807;470596,79
 202605;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;5;579,05
 202605;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;07 Órteses, próteses e materiais especiais;15;508,8
 202605;Complementar;0002038;DAVITA RECIFE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4699;27394
@@ -1963,7 +1962,7 @@
 202605;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;08 Ações complementares da atenção à saúde;1232;0
 202605;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;54;14418
 202605;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5331;29644,27
-202605;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;2462;529688,77
+202605;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;2344;550422,85
 202605;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;12;1389,72
 202605;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;07 Órteses, próteses e materiais especiais;36;1221,12
 202605;Complementar;6984703;INCITO DIAGNOSTICO LTDA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2035;29067,45
@@ -1976,7 +1975,7 @@
 202605;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1207;70121,32
 202605;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;178;93672,68
 202605;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1407;3101,43
-202605;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;5916;472832,85
+202605;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;5916;518579,19
 202605;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;11;1273,91
 202605;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;07 Órteses, próteses e materiais especiais;33;1119,36
 202605;Complementar;9115641;LABORATORIO EXAMES;Sertânia;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;318;4539,76
@@ -1995,7 +1994,7 @@
 202605;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;30;11779,13
 202605;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;42;2769,9
 202605;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5291;39914,35
-202605;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;9990;902485,47
+202605;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;9990;989935,19
 202605;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;22;13299,87
 202605;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;8;1168,2
 202605;Complementar;9601554;NEPHRONCARE;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1309;2867,77
@@ -2022,7 +2021,7 @@
 202605;Complementar;3660710;SOS RIM;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;43;29680,08
 202605;Complementar;3660710;SOS RIM;Caruaru;IV Região de Saúde - PE;07 Órteses, próteses e materiais especiais;26;1778,76
 202605;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;6848;43808,46
-202605;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;8244;1192708,22
+202605;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;8244;1312577,04
 202605;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;53;19485,8
 202605;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;07 Órteses, próteses e materiais especiais;71;7340,94
 202605;Complementar;0519499;UNIDADE EINSTEIN RECIFE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;844;407067,46
@@ -2245,7 +2244,7 @@
 202605;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;91;1919,95
 202605;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;11;1460
 202605;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;10603;267263,17
-202605;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;11949;833857,36
+202605;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;12201;1021027,96
 202605;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;252;6352,05
 202605;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;07 Órteses, próteses e materiais especiais;3379;38148,04
 202605;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;884;2386,8
@@ -2268,11 +2267,10 @@
 202605;Rede própria;7731086;LABORATORIO DE SAUDE PUBLICA VIII GERES;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;130;37
 202605;Rede própria;3840581;LABORATORIO DE SAUDE PUBLICA XII GERES;Goiana;XII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;130;0
 202605;Rede própria;2636379;LABORATORIO REGIONAL DE SAUDE;Limoeiro;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;12026;33049
-202605;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;32946;677646,47
-202605;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;8342;65030,06
+202605;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;32804;677646,47
+202605;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;8278;65030,06
 202605;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;273;6109,75
 202605;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;4;9875,32
-202605;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;64;50330
 202605;Rede própria;7408641;SAMU FERNANDO DE NORONHA;Fernando de Noronha;I Região de Saúde - PE;03 Procedimentos clínicos;20;0
 202605;Rede própria;6471188;SECRETARIA DE SAUDE DO ESTADO DE PERNAMBUCO;Recife;I Região de Saúde - PE;06 Medicamentos;4378408;6404188,3
 202606;Complementar;2711303;AACD;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;4735;97057,47
@@ -2280,7 +2278,7 @@
 202606;Complementar;7323646;ARCOVERDE CENTRO DE DIAGNOSTICO LTDA;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;227;61006,25
 202606;Complementar;6850766;BARROS E CALAZANS CENTRO DE DIAGNOSTICOS LTDA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;24;1322,4
 202606;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;6998;23909,61
-202606;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;13975;1222017,42
+202606;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;13908;1321655,55
 202606;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;04 Procedimentos cirúrgicos;29;15462,87
 202606;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;28;4088,7
 202606;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4340;61899,42
@@ -2309,7 +2307,7 @@
 202606;Complementar;2636808;CLINICA DO RIM;Carpina;II Região de Saúde - PE;03 Procedimentos clínicos;2573;651904,61
 202606;Complementar;2636808;CLINICA DO RIM;Carpina;II Região de Saúde - PE;04 Procedimentos cirúrgicos;5;4296
 202606;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;8800;70265,51
-202606;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;22767;1400907,48
+202606;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;22381;1428813,78
 202606;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;36;16559,32
 202606;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;42;4115,16
 202606;Complementar;6501826;CLINICA DO RIM DO CARPINA UNIDADE II;Carpina;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;7083;50322,03
@@ -2329,7 +2327,7 @@
 202606;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;7834;25957,54
 202606;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5442;17960,17
 202606;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;966;1889,15
-202606;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;6098;1439296,37
+202606;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;6098;1585067,85
 202606;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;4214;995366,72
 202606;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;1737;440349,59
 202606;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;71;29501,37
@@ -2339,7 +2337,7 @@
 202606;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;31;2845,2
 202606;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;6;203,52
 202606;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1112;2517,39
-202606;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;1794;421406,52
+202606;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;1794;464087,18
 202606;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;1;600
 202606;Complementar;0002038;DAVITA RECIFE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;6379;24351
 202606;Complementar;0002038;DAVITA RECIFE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;4805;1133637,63
@@ -2415,7 +2413,7 @@
 202606;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;08 Ações complementares da atenção à saúde;1858;0
 202606;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;61;15352
 202606;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1806;4309,25
-202606;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;2219;512523
+202606;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;2162;548602,85
 202606;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;3;515,81
 202606;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;07 Órteses, próteses e materiais especiais;3;101,76
 202606;Complementar;6984703;INCITO DIAGNOSTICO LTDA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1716;24497,07
@@ -2428,7 +2426,7 @@
 202606;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1113;66104,92
 202606;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;206;97586,62
 202606;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2054;12605,6
-202606;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;5857;468236,3
+202606;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;5857;513539,1
 202606;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;6;779,05
 202606;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;07 Órteses, próteses e materiais especiais;16;991,14
 202606;Complementar;9115641;LABORATORIO EXAMES;Sertânia;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;32;457,24
@@ -2447,7 +2445,7 @@
 202606;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;23;9384,2
 202606;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;34;2946,96
 202606;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5047;28975,73
-202606;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;11306;915970,51
+202606;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;11298;1002452,57
 202606;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;23;7994,9
 202606;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;32;1982,28
 202606;Complementar;9601554;NEPHRONCARE;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;217;1548,08
@@ -2475,7 +2473,7 @@
 202606;Complementar;3660710;SOS RIM;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;59;33931,59
 202606;Complementar;3660710;SOS RIM;Caruaru;IV Região de Saúde - PE;07 Órteses, próteses e materiais especiais;61;3862,8
 202606;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5282;31105,77
-202606;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;8592;1200323,58
+202606;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;8592;1320908,08
 202606;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;37;15075,13
 202606;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;07 Órteses, próteses e materiais especiais;49;6146,28
 202606;Complementar;6840701;UNIDADE DE TRATAMENTO RENAL;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;166;41760,62
@@ -2698,7 +2696,7 @@
 202606;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;26631;92278,34
 202606;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;108;2297,89
 202606;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;10490;201094,53
-202606;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;12905;881700,61
+202606;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;13111;1008528,41
 202606;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;432;9636,91
 202606;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;07 Órteses, próteses e materiais especiais;3178;32600,72
 202606;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;430;1161
@@ -2721,10 +2719,9 @@
 202606;Rede própria;7731086;LABORATORIO DE SAUDE PUBLICA VIII GERES;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;110;27,75
 202606;Rede própria;3840581;LABORATORIO DE SAUDE PUBLICA XII GERES;Goiana;XII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;37;0
 202606;Rede própria;2636379;LABORATORIO REGIONAL DE SAUDE;Limoeiro;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;11735;31955,23
-202606;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;28797;602437,08
-202606;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;7470;56977,08
+202606;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;28681;602437,08
+202606;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;7416;56977,08
 202606;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;281;6997,24
-202606;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;54;43400
 202606;Rede própria;7408641;SAMU FERNANDO DE NORONHA;Fernando de Noronha;I Região de Saúde - PE;03 Procedimentos clínicos;33;0
 202606;Rede própria;6471188;SECRETARIA DE SAUDE DO ESTADO DE PERNAMBUCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;281;0
 202606;Rede própria;6471188;SECRETARIA DE SAUDE DO ESTADO DE PERNAMBUCO;Recife;I Região de Saúde - PE;06 Medicamentos;4239093;6100748,11
@@ -2762,8 +2759,8 @@
 202607;Complementar;2636808;CLINICA DO RIM;Carpina;II Região de Saúde - PE;03 Procedimentos clínicos;3087;680195,94
 202607;Complementar;2636808;CLINICA DO RIM;Carpina;II Região de Saúde - PE;04 Procedimentos cirúrgicos;22;14035,43
 202607;Complementar;2636808;CLINICA DO RIM;Carpina;II Região de Saúde - PE;07 Órteses, próteses e materiais especiais;13;2234,64
-202607;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4814;27042,72
-202607;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;17991;1589383,38
+202607;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4814;25224,72
+202607;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;17991;1589792,34
 202607;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;27;12750,1
 202607;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;32;1982,28
 202607;Complementar;6501826;CLINICA DO RIM DO CARPINA UNIDADE II;Carpina;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;7358;53225,49
@@ -2784,7 +2781,7 @@
 202607;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;6344;31823,01
 202607;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4190;19764,31
 202607;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1044;1954,92
-202607;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;6275;1484504,84
+202607;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;6122;1592169,36
 202607;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;4340;1030530,53
 202607;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;1980;502812,35
 202607;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;56;24032,78
@@ -2794,7 +2791,7 @@
 202607;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;24;2159,34
 202607;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;12;407,04
 202607;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1085;3045,5
-202607;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;1860;441032,38
+202607;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;1860;485714,22
 202607;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;5;1322,44
 202607;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;07 Órteses, próteses e materiais especiais;12;407,04
 202607;Complementar;0002038;DAVITA RECIFE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5318;27444,31
@@ -2839,7 +2836,7 @@
 202607;Complementar;7551584;HOSPITAL DO VALE;Limoeiro;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;39;4672,29
 202607;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;12513;206151,28
 202607;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;8822;1600272,14
-202607;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;24;35062,39
+202607;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;24;11701,11
 202607;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;1;23,16
 202607;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3294;12477,13
 202607;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;3618;817285,82
@@ -2862,15 +2859,15 @@
 202607;Complementar;9197184;IMAG;Vitória de Santo Antão;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;55;13274,98
 202607;Complementar;0956724;IMEDIATA SAUDE SERVICOS DE RESSONANCIA MAGNETICA LTDA;Araripina;IX Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;80;21500
 202607;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;2828;2457,66
-202607;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;139705;2487711,49
+202607;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;139705;2332856,69
 202607;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;80700;4665713,62
 202607;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1499;49265,73
-202607;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1999;399898,58
+202607;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1999;399070,58
 202607;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;641;608938,7
 202607;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;08 Ações complementares da atenção à saúde;1241;0
 202607;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;52;12546
 202607;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2621;15365,36
-202607;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;2339;542075,44
+202607;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;2188;555104,61
 202607;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;19;7165,87
 202607;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;07 Órteses, próteses e materiais especiais;21;712,32
 202607;Complementar;6984703;INCITO DIAGNOSTICO LTDA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2171;30958,07
@@ -2904,7 +2901,7 @@
 202607;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;26;13344,47
 202607;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;28;4088,7
 202607;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4267;38463,51
-202607;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;11850;944493,93
+202607;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;11701;994785,98
 202607;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;40;16456,66
 202607;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;52;3557,52
 202607;Complementar;3484599;NEURO IMAGEM;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;290;29427,44
@@ -3156,7 +3153,7 @@
 202607;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;18636;94607,8
 202607;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;125;2654,7
 202607;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;12016;172931,43
-202607;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;11942;434881,18
+202607;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;11997;650754,18
 202607;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;93;3023,3
 202607;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;07 Órteses, próteses e materiais especiais;3317;31941,76
 202607;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;811;2189,7
@@ -3242,7 +3239,7 @@
 202608;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5522;31644,9
 202608;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3785;21488,32
 202608;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1447;2650,71
-202608;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;6100;1440189,16
+202608;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;6100;1586046,32
 202608;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;4168;985924,5
 202608;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;2796;586350,8
 202608;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;60;29790,77
@@ -3252,7 +3249,7 @@
 202608;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;24;6195,12
 202608;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;15;508,8
 202608;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2517;20463,76
-202608;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;1755;413981,57
+202608;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;1755;455911,95
 202608;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;5;1063,24
 202608;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;07 Órteses, próteses e materiais especiais;17;2818,74
 202608;Complementar;0002038;DAVITA RECIFE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4841;28760
@@ -3298,7 +3295,7 @@
 202608;Complementar;7551584;HOSPITAL DO VALE;Limoeiro;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;36;3939,66
 202608;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;10193;182098,67
 202608;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;8236;1646699,78
-202608;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;12;26281,44
+202608;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;12;8760,48
 202608;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;03 Procedimentos clínicos;7;70
 202608;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3118;11005,02
 202608;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;3311;754753,7
@@ -3320,15 +3317,15 @@
 202608;Complementar;2516802;IHENE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;5618;86144
 202608;Complementar;0956724;IMEDIATA SAUDE SERVICOS DE RESSONANCIA MAGNETICA LTDA;Araripina;IX Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;63;16931,25
 202608;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;3608;2365,84
-202608;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;139395;2381351,53
+202608;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;139395;2228414,73
 202608;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;85359;4863914,3
 202608;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1442;49063,35
-202608;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;2072;469040,79
+202608;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;2072;468428,79
 202608;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;516;489622,98
 202608;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;08 Ações complementares da atenção à saúde;1259;0
 202608;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;75;30125,87
 202608;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1711;4989,79
-202608;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;2190;511320,82
+202608;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;2138;548694,62
 202608;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;10;4384,23
 202608;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;07 Órteses, próteses e materiais especiais;9;305,28
 202608;Complementar;6984703;INCITO DIAGNOSTICO LTDA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2174;31020,68
@@ -3359,7 +3356,7 @@
 202608;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;31;15248,58
 202608;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;28;2743,44
 202608;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5645;39278,89
-202608;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;11526;907723,15
+202608;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;11508;990579,9
 202608;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;24;10393,45
 202608;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;21;3402,84
 202608;Complementar;3484599;NEURO IMAGEM;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;343;34625,22
@@ -3382,7 +3379,7 @@
 202608;Complementar;3660710;SOS RIM;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;13670;1716501,36
 202608;Complementar;3660710;SOS RIM;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;64;30625,31
 202608;Complementar;3660710;SOS RIM;Caruaru;IV Região de Saúde - PE;07 Órteses, próteses e materiais especiais;95;4119,24
-202608;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5611;37362,81
+202608;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5611;33348,06
 202608;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;9006;1360164,92
 202608;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;59;24177,76
 202608;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;07 Órteses, próteses e materiais especiais;66;10310,28
@@ -3608,7 +3605,7 @@
 202608;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;18014;93572,23
 202608;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;106;2402,63
 202608;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;12505;231684,6
-202608;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;13198;688177,9
+202608;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;13449;865338,1
 202608;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;449;9904
 202608;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;07 Órteses, próteses e materiais especiais;2756;26437,64
 202608;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;1002;2705,4
@@ -3691,7 +3688,7 @@
 202609;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4408;22320,41
 202609;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1716;3083,88
 202609;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;6141;1596111,46
-202609;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;4178;989391,77
+202609;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;4065;1054465,57
 202609;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;4629;624112,98
 202609;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;52;16784,45
 202609;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;22;12130,18
@@ -3704,7 +3701,7 @@
 202609;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;11;4956,65
 202609;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;07 Órteses, próteses e materiais especiais;21;3402,84
 202609;Complementar;0002038;DAVITA RECIFE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5243;26123,43
-202609;Complementar;0002038;DAVITA RECIFE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;5174;1223834,37
+202609;Complementar;0002038;DAVITA RECIFE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;4983;1294271,2
 202609;Complementar;0002038;DAVITA RECIFE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;44;15085,94
 202609;Complementar;0002038;DAVITA RECIFE;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;96;7292,1
 202609;Complementar;9841199;DIA MEDICINA NUCLEAR;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;273;105842,83
@@ -3757,7 +3754,7 @@
 202609;Complementar;3369293;HOSPITAL MEMORIAL ARCOVERDE LTDA;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;2713;471989,95
 202609;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;131;22822,8
 202609;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;17329;207963,65
-202609;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;4603;1745819,25
+202609;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;4660;1783019,25
 202609;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;26;11143,01
 202609;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1532;427594,06
 202609;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;14;4062,24
@@ -3805,7 +3802,7 @@
 202609;Complementar;6629717;MG SERVICOS DE IMAGENS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2307;573244,65
 202609;Complementar;3384748;MONTE SINAI DIAGNOSTICOS;Garanhuns;V Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;123;14193,89
 202609;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3751;18551,32
-202609;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;12494;1050654,25
+202609;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;12494;1152411,51
 202609;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;15;6352,61
 202609;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;9;2995,8
 202609;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5688;43692,9
@@ -4089,3 +4086,467 @@
 202609;Rede própria;6471188;SECRETARIA DE SAUDE DO ESTADO DE PERNAMBUCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;129;0
 202609;Rede própria;6471188;SECRETARIA DE SAUDE DO ESTADO DE PERNAMBUCO;Recife;I Região de Saúde - PE;06 Medicamentos;4566646;6897389,83
 202609;Rede própria;6471188;SECRETARIA DE SAUDE DO ESTADO DE PERNAMBUCO;Recife;I Região de Saúde - PE;08 Ações complementares da atenção à saúde;3723;268644,75
+202610;Complementar;2711303;AACD;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;5079;104540,97
+202610;Complementar;2711303;AACD;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;1880;969626,5
+202610;Complementar;7323646;ARCOVERDE CENTRO DE DIAGNOSTICO LTDA;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;187;50256,25
+202610;Complementar;6850766;BARROS E CALAZANS CENTRO DE DIAGNOSTICOS LTDA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;70;3857
+202610;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4366;29978,24
+202610;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;15688;1389697,73
+202610;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;04 Procedimentos cirúrgicos;36;17216,93
+202610;Complementar;6697461;C D C;Cabo de Santo Agostinho;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;45;4216,92
+202610;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5714;105430,17
+202610;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;5449;1421217,91
+202610;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;22;4455,55
+202610;Complementar;2639009;CASA DE SAUDE PERPETUO SOCORRO;Garanhuns;V Região de Saúde - PE;07 Órteses, próteses e materiais especiais;50;3938,1
+202610;Complementar;6292275;CED;Carpina;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;201;2864,32
+202610;Complementar;3274780;CEDOC;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;464;65884,04
+202610;Complementar;7951981;CENTRO DE MEDICINA NUCLEAR DE PETROLINA LTDA ME;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;101;34784,63
+202610;Complementar;9138730;CENTRO DE NEFROLOGIA DO ARARIPE;Araripina;IX Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1835;9493,44
+202610;Complementar;9138730;CENTRO DE NEFROLOGIA DO ARARIPE;Araripina;IX Região de Saúde - PE;03 Procedimentos clínicos;2351;594103,57
+202610;Complementar;9138730;CENTRO DE NEFROLOGIA DO ARARIPE;Araripina;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;20;5044,88
+202610;Complementar;9138730;CENTRO DE NEFROLOGIA DO ARARIPE;Araripina;IX Região de Saúde - PE;07 Órteses, próteses e materiais especiais;33;5155,14
+202610;Complementar;4018834;CENTRO DE TRATAMENTO RENAL;Jaboatão dos Guararapes;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;8533;73724,13
+202610;Complementar;4018834;CENTRO DE TRATAMENTO RENAL;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;17962;1439722,02
+202610;Complementar;4018834;CENTRO DE TRATAMENTO RENAL;Jaboatão dos Guararapes;I Região de Saúde - PE;04 Procedimentos cirúrgicos;58;21901,62
+202610;Complementar;4018834;CENTRO DE TRATAMENTO RENAL;Jaboatão dos Guararapes;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;102;6150,36
+202610;Complementar;2429438;CENTRO HOSPITALAR DR JOSE EVOIDE DE MOURA;Afogados da Ingazeira;X Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;435;64374,26
+202610;Complementar;6919138;CITOLAC LABORATORIO DE CITOLOGIA ANALISE CLINICA;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;289;4132,78
+202610;Complementar;2351641;CLIMATIN;Serra Talhada;XI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;11;606,1
+202610;Complementar;5660378;CLINICA DA IMAGEM;Vitória de Santo Antão;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;69;3105
+202610;Complementar;2517000;CLINICA DIOCLECIO COUTINHO;Carpina;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;227;40495,2
+202610;Complementar;6727786;CLINICA DO CORACAO;Araripina;IX Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;17;1907,54
+202610;Complementar;2636808;CLINICA DO RIM;Carpina;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2998;21663,86
+202610;Complementar;2636808;CLINICA DO RIM;Carpina;II Região de Saúde - PE;03 Procedimentos clínicos;8350;700971,43
+202610;Complementar;2636808;CLINICA DO RIM;Carpina;II Região de Saúde - PE;04 Procedimentos cirúrgicos;16;7056,69
+202610;Complementar;2636808;CLINICA DO RIM;Carpina;II Região de Saúde - PE;07 Órteses, próteses e materiais especiais;27;915,84
+202610;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3721;20960,85
+202610;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;17475;1567728,65
+202610;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;32;18601,19
+202610;Complementar;2434067;CLINICA DO RIM DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;29;1880,52
+202610;Complementar;6501826;CLINICA DO RIM DO CARPINA UNIDADE II;Carpina;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;7357;52614,23
+202610;Complementar;6501826;CLINICA DO RIM DO CARPINA UNIDADE II;Carpina;II Região de Saúde - PE;03 Procedimentos clínicos;19965;1643028,98
+202610;Complementar;6501826;CLINICA DO RIM DO CARPINA UNIDADE II;Carpina;II Região de Saúde - PE;04 Procedimentos cirúrgicos;38;15215,93
+202610;Complementar;6501826;CLINICA DO RIM DO CARPINA UNIDADE II;Carpina;II Região de Saúde - PE;07 Órteses, próteses e materiais especiais;50;5963,44
+202610;Complementar;2711699;CLINICA SANTA PAULA;Palmares;III Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;252;64520,25
+202610;Complementar;3546039;COPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;26747;340698,55
+202610;Complementar;3546039;COPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;2651;62312,24
+202610;Complementar;3546039;COPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1781;1009522,42
+202610;Complementar;5789656;CTRMS;Palmares;III Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4816;22663,21
+202610;Complementar;5789656;CTRMS;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;13893;1127546,79
+202610;Complementar;5789656;CTRMS;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;36;17685,35
+202610;Complementar;5789656;CTRMS;Palmares;III Região de Saúde - PE;07 Órteses, próteses e materiais especiais;50;3938,1
+202610;Complementar;2785242;CUPER;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1446;134182
+202610;Complementar;2785242;CUPER;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;132;2939,64
+202610;Complementar;6340512;DANIEL SALES DIAGNOSTICOS;Garanhuns;V Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;146;26330,33
+202610;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;6404;29462,94
+202610;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;4449;20819,03
+202610;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2425;5508,4
+202610;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;6368;1658922,2
+202610;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;4308;1126377,17
+202610;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;5097;639066,32
+202610;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;61;23510,51
+202610;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;11;3923,72
+202610;Complementar;3240509;DAVITA;Olinda;I Região de Saúde - PE;04 Procedimentos cirúrgicos;16;14570,6
+202610;Complementar;0001449;DAVITA;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;68;11274,96
+202610;Complementar;2708019;DAVITA;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;29;4571,04
+202610;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1088;2054,41
+202610;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;1833;477964,58
+202610;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;2;715,81
+202610;Complementar;2349833;DAVITA PETROLINA;Petrolina;VIII Região de Saúde - PE;07 Órteses, próteses e materiais especiais;4;584,1
+202610;Complementar;0002038;DAVITA RECIFE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5475;25536,98
+202610;Complementar;0002038;DAVITA RECIFE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;5406;1410409,44
+202610;Complementar;0002038;DAVITA RECIFE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;53;25140,93
+202610;Complementar;0002038;DAVITA RECIFE;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;74;4752,18
+202610;Complementar;9841199;DIA MEDICINA NUCLEAR;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;355;137337,13
+202610;Complementar;6939651;DIAGIMAGEM;Vitória de Santo Antão;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;212;33712,02
+202610;Complementar;3541126;FBO;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;14217;175149,19
+202610;Complementar;3541126;FBO;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;1353;13530
+202610;Complementar;3541126;FBO;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;300;40872,47
+202610;Complementar;0000485;FUNDACAO ALTINO VENTURA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;147978;2066817,36
+202610;Complementar;9460144;FUNDACAO ALTINO VENTURA;Serra Talhada;XI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2726;31747,46
+202610;Complementar;0000485;FUNDACAO ALTINO VENTURA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;98884;611540,94
+202610;Complementar;9460144;FUNDACAO ALTINO VENTURA;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;3281;41451,92
+202610;Complementar;0000485;FUNDACAO ALTINO VENTURA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;6683;1995742,43
+202610;Complementar;9460144;FUNDACAO ALTINO VENTURA;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;572;179029,23
+202610;Complementar;0000485;FUNDACAO ALTINO VENTURA;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;155;80385
+202610;Complementar;0000485;FUNDACAO ALTINO VENTURA;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;42;12167,26
+202610;Complementar;0000485;FUNDACAO ALTINO VENTURA;Recife;I Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;584;97800
+202610;Complementar;3481506;FUNDACAO ALTINO VENTURA 2;Salgueiro;VII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;10369;116837,22
+202610;Complementar;3481506;FUNDACAO ALTINO VENTURA 2;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;1198;11519
+202610;Complementar;3481506;FUNDACAO ALTINO VENTURA 2;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;328;81151,33
+202610;Complementar;3481506;FUNDACAO ALTINO VENTURA 2;Salgueiro;VII Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;54;8760
+202610;Complementar;7962312;GOIANA DIAGNOSTICO POR IMAGEM;Goiana;XII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;499;84765,92
+202610;Complementar;2711842;HLA DIAGNOSTICO;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;2150;1112606,99
+202610;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;220;594
+202610;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;67807;658008,51
+202610;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;25957;1300023,5
+202610;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;605;38407,86
+202610;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;90;17997,45
+202610;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;8;23876,48
+202610;Complementar;0000396;HOSPITAL DAS CLINICAS;Recife;I Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;65;15714,55
+202610;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;13;0
+202610;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;88257;1684526,74
+202610;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;38297;5617346,72
+202610;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1390;39550,61
+202610;Complementar;0000582;HOSPITAL DE CANCER DE PERNAMBUCO;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;43;4500
+202610;Complementar;2354888;HOSPITAL DE OLHOS SANTA LUZIA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;8925;164586,26
+202610;Complementar;2354888;HOSPITAL DE OLHOS SANTA LUZIA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;2577;115722,29
+202610;Complementar;2354888;HOSPITAL DE OLHOS SANTA LUZIA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;587;158051,59
+202610;Complementar;2354888;HOSPITAL DE OLHOS SANTA LUZIA;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;3;2300
+202610;Complementar;7551584;HOSPITAL DO VALE;Limoeiro;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;67;7934,64
+202610;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;14064;231043,15
+202610;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;8845;1720708,01
+202610;Complementar;9262407;HOSPITAL DOM TOMAS;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;6;179,15
+202610;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;18;8030,44
+202610;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;03 Procedimentos clínicos;36;220
+202610;Complementar;2639262;HOSPITAL E MATERNIDADE SANTA MARIA;Araripina;IX Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;7;910
+202610;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3547;17366,91
+202610;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;4148;840154,77
+202610;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;20;9556,48
+202610;Complementar;0000566;HOSPITAL MARIA LUCINDA;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;16;3681,66
+202610;Complementar;3369293;HOSPITAL MEMORIAL ARCOVERDE LTDA;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1261;29023,63
+202610;Complementar;3369293;HOSPITAL MEMORIAL ARCOVERDE LTDA;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;2610;472403,49
+202610;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;13;0
+202610;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;13;0
+202610;Complementar;4222466;HOSPITAL MEMORIAL DE PERNAMBUCO;Caruaru;IV Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;13;1690
+202610;Complementar;2351633;HOSPITAL MEMORIAL SAO VICENTE;Serra Talhada;XI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;130;22855,92
+202610;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;16361;221055,13
+202610;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;4828;1722441,4
+202610;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;39;11496,14
+202610;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1189;372326,77
+202610;Complementar;0001120;HOSPITAL PORTUGUES;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;40;7186,26
+202610;Complementar;2354551;HOSPITAL SAO LUIZ;Surubim;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;199;18835,92
+202610;Complementar;5671965;IFP;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;18546;233025,27
+202610;Complementar;5671965;IFP;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;2739;20578,3
+202610;Complementar;5671965;IFP;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;122;1954,64
+202610;Complementar;2516802;IHENE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;9563;325426,84
+202610;Complementar;2516802;IHENE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;6040;92608
+202610;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;2896;2067,02
+202610;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;143116;2254173,9
+202610;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;82126;5049016,39
+202610;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1428;52663,47
+202610;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;2475;565603,19
+202610;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;518;323071,89
+202610;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;08 Ações complementares da atenção à saúde;1288;0
+202610;Complementar;0000434;IMIP;Recife;I Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;60;30071,89
+202610;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2440;14831,8
+202610;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;2298;587959,95
+202610;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;8;926,48
+202610;Complementar;6218458;IMIP SALGUEIRO;Salgueiro;VII Região de Saúde - PE;07 Órteses, próteses e materiais especiais;24;814,08
+202610;Complementar;6984703;INCITO DIAGNOSTICO LTDA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2093;29882,06
+202610;Complementar;7204523;INSTITUTO DE DIAGNOSTICO JOSE ROCHA DE SA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;386;84081,7
+202610;Complementar;9337474;INSTITUTO DE DIAGNOSTICO JOSE ROCHA DE SA LTDA EPP;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;282;55490,75
+202610;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;472;42783,12
+202610;Complementar;9569723;INSTITUTO MEMORIAL DO VALE;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;154;1551,07
+202610;Complementar;2345889;INSTITUTO PERNAMBUCANO I P;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;682;121805,98
+202610;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;9472;155284,95
+202610;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1012;63238,08
+202610;Complementar;2319187;IOR;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;280;146946,06
+202610;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1473;3743,73
+202610;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;6174;542295,51
+202610;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;20;6375,01
+202610;Complementar;0926167;ITR ALICE TORRES PEREIRA DE CARVALHO;Serra Talhada;XI Região de Saúde - PE;07 Órteses, próteses e materiais especiais;13;4925,16
+202610;Complementar;2351609;LACLIM;Limoeiro;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;475;6797,8
+202610;Complementar;9867600;LUCILO MARANHAO DIAGNOSTICOS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;86;20897,95
+202610;Complementar;9013822;MAIS SAUDE;Ouricuri;IX Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;95;18526,8
+202610;Complementar;2427397;MANOEL FLORENCIO DIAGNOSTICOS;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;48;101146,56
+202610;Complementar;5333504;MAX DAY HOSPITAL;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;396;0
+202610;Complementar;5333504;MAX DAY HOSPITAL;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;99;0
+202610;Complementar;5333504;MAX DAY HOSPITAL;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;45;69444
+202610;Complementar;5333504;MAX DAY HOSPITAL;Recife;I Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;99;15840
+202610;Complementar;3036219;MEDILAB;Limoeiro;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;426;6081,97
+202610;Complementar;7254237;MEDIMAGEM;Ouricuri;IX Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;247;21561,34
+202610;Complementar;6629717;MG SERVICOS DE IMAGENS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2239;553281,62
+202610;Complementar;3384748;MONTE SINAI DIAGNOSTICOS;Garanhuns;V Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;65;7850,51
+202610;Complementar;2350505;MULTLAB;Limoeiro;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;764;10912,38
+202610;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3818;19018,34
+202610;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;12569;1185927,14
+202610;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;36;14870,98
+202610;Complementar;0002119;NEFROCENTRO;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;36;6602,16
+202610;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;3731;22214,1
+202610;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;11585;1043964,06
+202610;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;32;13885,72
+202610;Complementar;9641823;NEFROVIDA;Paulista;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;37;1703,46
+202610;Complementar;3484599;NEURO IMAGEM;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;305;31252,27
+202610;Complementar;5002435;OFTALMO PE ARCOVERDE;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;12113;130529,37
+202610;Complementar;5002435;OFTALMO PE ARCOVERDE;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;1186;11860
+202610;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;860;0
+202610;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;59620;656016,78
+202610;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;10561;444734,52
+202610;Complementar;0422207;OFTALMO PE FILIAL;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;1991;821511,43
+202610;Complementar;3122573;PREVIMAGEM;Paulista;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;109;5238,3
+202610;Complementar;2713497;PRONTO SOCORRO SAO FRANCISCO LTDA;Salgueiro;VII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;31;3513,24
+202610;Complementar;3043568;R M SANTA EFIGENIA LTDA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;197;37935,78
+202610;Complementar;7884710;S B LABORATORIO DE ANALISE CLINICA;Serra Talhada;XI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;10;551
+202610;Complementar;9487158;SAUDE MAIS GRAVATA;Gravatá;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;164;19063,61
+202610;Complementar;5459605;SEDIMED;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;171;51399,84
+202610;Complementar;5459605;SEDIMED;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;8;4062,6
+202610;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;13967;186386,44
+202610;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1597;18446,12
+202610;Complementar;2354942;SEOPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;347;178437,8
+202610;Complementar;2428407;SERVICOS DE IMAGENS RADIOGRAFICAS DO RECIFE LTDA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2771;598452,85
+202610;Complementar;3660710;SOS RIM;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;8116;45580,44
+202610;Complementar;3660710;SOS RIM;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;7123;1798728,57
+202610;Complementar;3660710;SOS RIM;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;59;47802,81
+202610;Complementar;3660710;SOS RIM;Caruaru;IV Região de Saúde - PE;07 Órteses, próteses e materiais especiais;34;1601,7
+202610;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;7241;53532,57
+202610;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;9350;1417305,77
+202610;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;58;24118,56
+202610;Complementar;5315654;SOS RIM ARCOVERDE;Arcoverde;VI Região de Saúde - PE;07 Órteses, próteses e materiais especiais;62;8380,92
+202610;Complementar;6672884;T GALVAO ANALISES MEDICAS;Palmares;III Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;774;11046,33
+202610;Complementar;6840701;UNIDADE DE TRATAMENTO RENAL;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;1179;296601,03
+202610;Complementar;6840701;UNIDADE DE TRATAMENTO RENAL;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;4;463,24
+202610;Complementar;6840701;UNIDADE DE TRATAMENTO RENAL;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;10;647,6
+202610;Complementar;0519499;UNIDADE EINSTEIN RECIFE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;1853;1378196,61
+202610;Complementar;5225000;UNIMAGEM;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;199;40175,97
+202610;Complementar;7155735;UNINEURO GRACAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;340;91375
+202610;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;15845;131575,34
+202610;OSS;4306945;HOSPITAL DA MULHER DO AGRESTE;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;7019;67499,56
+202610;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;11219;96961,74
+202610;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;6100;39114,79
+202610;OSS;6559379;HOSPITAL DOM HELDER CAMARA;Cabo de Santo Agostinho;I Região de Saúde - PE;04 Procedimentos cirúrgicos;251;8653,89
+202610;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;361;1058,64
+202610;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;17931;85828,89
+202610;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;18268;74572,24
+202610;OSS;2430711;HOSPITAL DOM MALAN;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;2;90,48
+202610;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;9875;114358,68
+202610;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;5641;36477,98
+202610;OSS;0226491;HOSPITAL EDUARDO CAMPOS;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;12;343,36
+202610;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;149;0
+202610;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;9783;49906,73
+202610;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;03 Procedimentos clínicos;16871;70571,22
+202610;OSS;2711958;HOSPITAL ERMIRIO COUTINHO;Nazaré da Mata;II Região de Saúde - PE;04 Procedimentos cirúrgicos;18;394,24
+202610;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;15753;60938,82
+202610;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;31535;141539,5
+202610;OSS;2712008;HOSPITAL JOAO MURILO E POLICLINICA DE VITORIA;Vitória de Santo Antão;I Região de Saúde - PE;04 Procedimentos cirúrgicos;43;1375,42
+202610;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;16;43,2
+202610;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;34477;391648,93
+202610;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;37844;2076106,98
+202610;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;61;13359,6
+202610;OSS;7498810;HOSPITAL MESTRE VITALINO;Caruaru;IV Região de Saúde - PE;07 Órteses, próteses e materiais especiais;18;8682,12
+202610;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;15;40,5
+202610;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;17723;196947,04
+202610;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;7433;45356,02
+202610;OSS;6431569;HOSPITAL MIGUEL ARRAES;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;77;1929,65
+202610;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;6306;113315,49
+202610;OSS;0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;3533;30056,25
+202610;OSS;9309594;HOSPITAL NOSSA SENHORA DE APARECIDA;Paulista;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1237;22981,88
+202610;OSS;9309594;HOSPITAL NOSSA SENHORA DE APARECIDA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;916;5218,28
+202610;OSS;9309594;HOSPITAL NOSSA SENHORA DE APARECIDA;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;44;663,72
+202610;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;10155;189245,63
+202610;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;6639;47082,86
+202610;OSS;6908268;HOSPITAL PELOPIDAS SILVEIRA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;5;445,45
+202610;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;301;0
+202610;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;18602;222903,43
+202610;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;38495;133552,11
+202610;OSS;2428393;HOSPITAL REGIONAL DE PALMARES DR SILVIO MAGALHAES;Palmares;III Região de Saúde - PE;04 Procedimentos cirúrgicos;509;13948,03
+202610;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;9941;39736,17
+202610;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;03 Procedimentos clínicos;25158;116624,04
+202610;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;04 Procedimentos cirúrgicos;22;538,52
+202610;OSS;2428385;HOSPITAL REGIONAL EMILIA CAMARA;Afogados da Ingazeira;X Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;24;2400
+202610;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;7305;30361,09
+202610;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;03 Procedimentos clínicos;10704;107527,74
+202610;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;26;852,59
+202610;OSS;2712040;HOSPITAL REGIONAL FERNANDO BEZERRA;Ouricuri;IX Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;6;1199,7
+202610;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;14104;66632,19
+202610;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;26884;109978,85
+202610;OSS;2551764;HOSPITAL REGIONAL RUY DE BARROS CORREIA;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;218;5870,05
+202610;OSS;6562205;UPA BARRA DE JANGADA;Jaboatão dos Guararapes;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;14053;47627,95
+202610;OSS;6562205;UPA BARRA DE JANGADA;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;45946;144184,71
+202610;OSS;6562205;UPA BARRA DE JANGADA;Jaboatão dos Guararapes;I Região de Saúde - PE;04 Procedimentos cirúrgicos;52;1664,24
+202610;OSS;6690742;UPA CABO DE SANTO AGOSTINHO;Cabo de Santo Agostinho;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;9635;34269,63
+202610;OSS;6690742;UPA CABO DE SANTO AGOSTINHO;Cabo de Santo Agostinho;I Região de Saúde - PE;03 Procedimentos clínicos;39247;117609,87
+202610;OSS;6690742;UPA CABO DE SANTO AGOSTINHO;Cabo de Santo Agostinho;I Região de Saúde - PE;04 Procedimentos cirúrgicos;240;6904,2
+202610;OSS;6631819;UPA CARUARU;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;122;768,6
+202610;OSS;6631819;UPA CARUARU;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;303;9484,84
+202610;OSS;6488315;UPA CAXANGA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;17944;78390,58
+202610;OSS;6488315;UPA CAXANGA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;77612;274439,79
+202610;OSS;6488315;UPA CAXANGA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;687;15910,92
+202610;OSS;6558992;UPA CURADO;Jaboatão dos Guararapes;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;98;0
+202610;OSS;6558992;UPA CURADO;Jaboatão dos Guararapes;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;19605;67504,71
+202610;OSS;6558992;UPA CURADO;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;47872;167752,53
+202610;OSS;6558992;UPA CURADO;Jaboatão dos Guararapes;I Região de Saúde - PE;04 Procedimentos cirúrgicos;666;7140,11
+202610;OSS;6618464;UPA ENGENHO VELHO;Jaboatão dos Guararapes;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;642;0
+202610;OSS;6618464;UPA ENGENHO VELHO;Jaboatão dos Guararapes;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;16631;53081,7
+202610;OSS;6618464;UPA ENGENHO VELHO;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;57036;161430,78
+202610;OSS;6618464;UPA ENGENHO VELHO;Jaboatão dos Guararapes;I Região de Saúde - PE;04 Procedimentos cirúrgicos;152;2720,21
+202610;OSS;6726852;UPA IBURA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;20219;71024,59
+202610;OSS;6726852;UPA IBURA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;71953;263322,95
+202610;OSS;6726852;UPA IBURA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;449;10326,46
+202610;OSS;6443370;UPA IGARASSU;Igarassu;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;13800;63728,1
+202610;OSS;6443370;UPA IGARASSU;Igarassu;I Região de Saúde - PE;03 Procedimentos clínicos;41838;221620,36
+202610;OSS;6443370;UPA IGARASSU;Igarassu;I Região de Saúde - PE;04 Procedimentos cirúrgicos;542;15877,8
+202610;OSS;6481876;UPA IMBIRIBEIRA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;18189;86426,38
+202610;OSS;6481876;UPA IMBIRIBEIRA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;56997;255028,85
+202610;OSS;6481876;UPA IMBIRIBEIRA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;178;4158,6
+202610;OSS;6703437;UPA NOVA DESCOBERTA;Recife;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;299;0
+202610;OSS;6703437;UPA NOVA DESCOBERTA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;24211;80142,96
+202610;OSS;6703437;UPA NOVA DESCOBERTA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;49126;230373,93
+202610;OSS;6703437;UPA NOVA DESCOBERTA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;73;1476,89
+202610;OSS;6443397;UPA OLINDA;Olinda;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;663;0
+202610;OSS;6443397;UPA OLINDA;Olinda;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;16164;57647,56
+202610;OSS;6443397;UPA OLINDA;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;59311;203653,19
+202610;OSS;6443397;UPA OLINDA;Olinda;I Região de Saúde - PE;04 Procedimentos cirúrgicos;95;1035,22
+202610;OSS;6443419;UPA PAULISTA;Paulista;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;131;0
+202610;OSS;6443419;UPA PAULISTA;Paulista;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;26419;120071,33
+202610;OSS;6443419;UPA PAULISTA;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;48153;194112,11
+202610;OSS;6443419;UPA PAULISTA;Paulista;I Região de Saúde - PE;04 Procedimentos cirúrgicos;816;22746,48
+202610;OSS;6507557;UPA SAO LOURENCO DA MATA;São Lourenço da Mata;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;8883;39930,9
+202610;OSS;6507557;UPA SAO LOURENCO DA MATA;São Lourenço da Mata;I Região de Saúde - PE;03 Procedimentos clínicos;23082;124568,17
+202610;OSS;6507557;UPA SAO LOURENCO DA MATA;São Lourenço da Mata;I Região de Saúde - PE;04 Procedimentos cirúrgicos;123;2797,09
+202610;OSS;6530389;UPA TORROES;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;18960;74845,08
+202610;OSS;6530389;UPA TORROES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;42878;246973,45
+202610;OSS;6530389;UPA TORROES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;192;4446,72
+202610;OSS;7296762;UPAE ANTONIO SIMAO DOS SANTOS FIGUEIRA GARANHUNS;Garanhuns;V Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;10398;90935,35
+202610;OSS;7296762;UPAE ANTONIO SIMAO DOS SANTOS FIGUEIRA GARANHUNS;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;7884;68311,81
+202610;OSS;7296762;UPAE ANTONIO SIMAO DOS SANTOS FIGUEIRA GARANHUNS;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;576;112104,83
+202610;OSS;7296762;UPAE ANTONIO SIMAO DOS SANTOS FIGUEIRA GARANHUNS;Garanhuns;V Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;2;787,1
+202610;OSS;3489302;UPAE CARPINA;Carpina;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5025;74329,06
+202610;OSS;3489302;UPAE CARPINA;Carpina;II Região de Saúde - PE;03 Procedimentos clínicos;4611;38080,18
+202610;OSS;3489302;UPAE CARPINA;Carpina;II Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;8;1510,11
+202610;OSS;7484860;UPAE DEPUTADO AUREO BRADLEY ARCOVERDE;Arcoverde;VI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;6680;78268,97
+202610;OSS;7484860;UPAE DEPUTADO AUREO BRADLEY ARCOVERDE;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;2970;25197,16
+202610;OSS;7484860;UPAE DEPUTADO AUREO BRADLEY ARCOVERDE;Arcoverde;VI Região de Saúde - PE;04 Procedimentos cirúrgicos;7;152,78
+202610;OSS;7465386;UPAE DOM FRANCISCO DE MESQUITA FILHO AFOGADOS DA INGAZEIRA;Afogados da Ingazeira;X Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;7340;68634
+202610;OSS;7465386;UPAE DOM FRANCISCO DE MESQUITA FILHO AFOGADOS DA INGAZEIRA;Afogados da Ingazeira;X Região de Saúde - PE;03 Procedimentos clínicos;3078;26078,2
+202610;OSS;7465386;UPAE DOM FRANCISCO DE MESQUITA FILHO AFOGADOS DA INGAZEIRA;Afogados da Ingazeira;X Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;2;444,9
+202610;OSS;7297394;UPAE DR EMANUEL ALIRIO BRANDAO PETROLINA;Petrolina;VIII Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;3;0
+202610;OSS;7297394;UPAE DR EMANUEL ALIRIO BRANDAO PETROLINA;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;16126;116457,78
+202610;OSS;7297394;UPAE DR EMANUEL ALIRIO BRANDAO PETROLINA;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;58417;215481,82
+202610;OSS;7297394;UPAE DR EMANUEL ALIRIO BRANDAO PETROLINA;Petrolina;VIII Região de Saúde - PE;04 Procedimentos cirúrgicos;129;10402,05
+202610;OSS;7297394;UPAE DR EMANUEL ALIRIO BRANDAO PETROLINA;Petrolina;VIII Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;10;1580
+202610;OSS;7472552;UPAE DR JOSE ALVES DE CARVALHO NUNES SERRA TALHADA;Serra Talhada;XI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;9461;100101,22
+202610;OSS;7472552;UPAE DR JOSE ALVES DE CARVALHO NUNES SERRA TALHADA;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;5663;46939,29
+202610;OSS;7472552;UPAE DR JOSE ALVES DE CARVALHO NUNES SERRA TALHADA;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;168;2409,3
+202610;OSS;7472552;UPAE DR JOSE ALVES DE CARVALHO NUNES SERRA TALHADA;Serra Talhada;XI Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;7;1260
+202610;OSS;3460967;UPAE ESCADA;Escada;III Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;8662;100085,69
+202610;OSS;3460967;UPAE ESCADA;Escada;III Região de Saúde - PE;03 Procedimentos clínicos;4336;34151,25
+202610;OSS;9620508;UPAE IRMA DUDA GRANDE RECIFE;Abreu e Lima;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;27013;190875,7
+202610;OSS;9620508;UPAE IRMA DUDA GRANDE RECIFE;Abreu e Lima;I Região de Saúde - PE;03 Procedimentos clínicos;11068;85172,86
+202610;OSS;7490569;UPAE JOSE NIVALDO BARBOSA DE SOUZA LIMOEIRO;Limoeiro;II Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;390;0
+202610;OSS;7490569;UPAE JOSE NIVALDO BARBOSA DE SOUZA LIMOEIRO;Limoeiro;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;11691;84271,56
+202610;OSS;7490569;UPAE JOSE NIVALDO BARBOSA DE SOUZA LIMOEIRO;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;9816;87570,47
+202610;OSS;7490569;UPAE JOSE NIVALDO BARBOSA DE SOUZA LIMOEIRO;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;65;622,91
+202610;OSS;7381344;UPAE MINISTRO FERNANDO LYRA CARUARU;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;9818;77691,77
+202610;OSS;7381344;UPAE MINISTRO FERNANDO LYRA CARUARU;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;1538;8903,74
+202610;OSS;7381344;UPAE MINISTRO FERNANDO LYRA CARUARU;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;164;5411,01
+202610;OSS;9229221;UPAE OURICURI;Ouricuri;IX Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;1555;14018,26
+202610;OSS;9229221;UPAE OURICURI;Ouricuri;IX Região de Saúde - PE;03 Procedimentos clínicos;1712;14400,74
+202610;OSS;9229221;UPAE OURICURI;Ouricuri;IX Região de Saúde - PE;04 Procedimentos cirúrgicos;29;373,16
+202610;OSS;7490534;UPAE PADRE ASSIS NEVES BELO JARDIM;Belo Jardim;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5994;55195,2
+202610;OSS;7490534;UPAE PADRE ASSIS NEVES BELO JARDIM;Belo Jardim;IV Região de Saúde - PE;03 Procedimentos clínicos;2804;23802,29
+202610;OSS;7490534;UPAE PADRE ASSIS NEVES BELO JARDIM;Belo Jardim;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;40;503,08
+202610;OSS;7490534;UPAE PADRE ASSIS NEVES BELO JARDIM;Belo Jardim;IV Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;5;720
+202610;OSS;3840301;UPAE PALMARES;Palmares;III Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;5198;61246,96
+202610;OSS;3840301;UPAE PALMARES;Palmares;III Região de Saúde - PE;03 Procedimentos clínicos;10002;82110,42
+202610;Rede própria;2861135;1 GRUPAMENTO DE BOMBEIROS;Vitória de Santo Antão;I Região de Saúde - PE;03 Procedimentos clínicos;74;1465,94
+202610;Rede própria;2836793;2 GRUPAMENTO DE BOMBEIROS;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;147;2912,07
+202610;Rede própria;0972096;3 GRUPAMENTO DE BOMBEIROS;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;216;4278,96
+202610;Rede própria;0971545;4 GRUPAMENTO DE BOMBEIROS;Petrolina;VIII Região de Saúde - PE;03 Procedimentos clínicos;176;2832,8
+202610;Rede própria;2841274;5 GRUPAMENTO DE BOMBEIROS;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;233;4615,73
+202610;Rede própria;2866366;6 GRUPAMENTO DE BOMBEIROS;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;98;1941,38
+202610;Rede própria;2876167;7 GRUPAMENTO DE BOMBEIROS;Carpina;II Região de Saúde - PE;03 Procedimentos clínicos;112;2218,72
+202610;Rede própria;2840758;9 GRUPAMENTO DE BOMBEIROS;Arcoverde;VI Região de Saúde - PE;03 Procedimentos clínicos;182;3605,42
+202610;Rede própria;2429594;AMBULATORIO SANTO ANTONIO;Fernando de Noronha;I Região de Saúde - PE;08 Ações complementares da atenção à saúde;504;91476
+202610;Rede própria;5283698;CARRETA DA MULHER PERNAMBUCANA 01 TKX 4C43;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2479;71513,37
+202610;Rede própria;5283698;CARRETA DA MULHER PERNAMBUCANA 01 TKX 4C43;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;360;3600
+202610;Rede própria;5283701;CARRETA DA MULHER PERNAMBUCANA 02 TKV 2J12;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2682;76829,63
+202610;Rede própria;5283701;CARRETA DA MULHER PERNAMBUCANA 02 TKV 2J12;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;308;3080
+202610;Rede própria;5283728;CARRETA DA MULHER PERNAMBUCANA 03 TKP 5G96;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2472;64224,93
+202610;Rede própria;5283728;CARRETA DA MULHER PERNAMBUCANA 03 TKP 5G96;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;374;3740
+202610;Rede própria;5283736;CARRETA DA MULHER PERNAMBUCANA 04 TKB 6I07;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2785;85739,24
+202610;Rede própria;5283736;CARRETA DA MULHER PERNAMBUCANA 04 TKB 6I07;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;294;2940
+202610;Rede própria;7227000;CENTRO DE REFERENCIA EM SAUDE DO TRABALHADOR CEREST PE;Recife;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;8;0
+202610;Rede própria;7227000;CENTRO DE REFERENCIA EM SAUDE DO TRABALHADOR CEREST PE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;5;0
+202610;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;195;37,8
+202610;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;9981;52303,22
+202610;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;7125;45986,8
+202610;Rede própria;2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;53;1118,66
+202610;Rede própria;0000809;FUNDACAO HEMOPE;Recife;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;3;0
+202610;Rede própria;0000809;FUNDACAO HEMOPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;126626;2085447,62
+202610;Rede própria;0000809;FUNDACAO HEMOPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;31866;1178097,04
+202610;Rede própria;0000809;FUNDACAO HEMOPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;8;105,92
+202610;Rede própria;0000809;FUNDACAO HEMOPE;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;556;24135,52
+202610;Rede própria;2435608;GRUPAMENTO DE BOMBEIROS DE MEDICINA PREHOSPITALAR;Olinda;I Região de Saúde - PE;03 Procedimentos clínicos;2201;35578,77
+202610;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;526;1791,08
+202610;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;33970;243225,99
+202610;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;17126;122253,37
+202610;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;157;5718,36
+202610;Rede própria;0000418;HOSPITAL AGAMENON MAGALHAES;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;64;38150
+202610;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;123;353,1
+202610;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;96549;922993,44
+202610;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;19135;871685,68
+202610;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;205;22690,74
+202610;Rede própria;2427427;HOSPITAL BARAO DE LUCENA;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;23450;275682,16
+202610;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;14918;61894,18
+202610;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;03 Procedimentos clínicos;26608;101123,55
+202610;Rede própria;2711885;HOSPITAL BELARMINO CORREIA;Goiana;XII Região de Saúde - PE;04 Procedimentos cirúrgicos;141;3656
+202610;Rede própria;0000981;HOSPITAL CORREIA PICANCO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;22903;91956,9
+202610;Rede própria;0000981;HOSPITAL CORREIA PICANCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;167;1489,09
+202610;Rede própria;2433044;HOSPITAL DA MIRUEIRA SANATORIO PADRE ANTONIO MANOEL;Paulista;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2441;22332,12
+202610;Rede própria;2433044;HOSPITAL DA MIRUEIRA SANATORIO PADRE ANTONIO MANOEL;Paulista;I Região de Saúde - PE;03 Procedimentos clínicos;2882;19236,66
+202610;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;3259;8640
+202610;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;222574;1338200,22
+202610;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;354901;1093304,29
+202610;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1246;29435,17
+202610;Rede própria;0000655;HOSPITAL DA RESTAURACAO;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;13;4143,48
+202610;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;453;0
+202610;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;25585;100892,87
+202610;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;35523;168520,37
+202610;Rede própria;2711974;HOSPITAL GERAL DE AREIAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;398;3293,48
+202610;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;30832;365641,23
+202610;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;14746;106283,89
+202610;Rede própria;2802783;HOSPITAL GETULIO VARGAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1199;38677,55
+202610;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;10938;31834,93
+202610;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;03 Procedimentos clínicos;27651;140302,95
+202610;Rede própria;2711990;HOSPITAL JABOATAO PRAZERES;Jaboatão dos Guararapes;I Região de Saúde - PE;04 Procedimentos cirúrgicos;218;4115,19
+202610;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;428;453,6
+202610;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;54769;646628,13
+202610;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;31794;2358529,57
+202610;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;1372;28453,84
+202610;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;05 Transplantes de orgãos, tecidos e células;401;76617,17
+202610;Rede própria;0000477;HOSPITAL OSWALDO CRUZ;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;42;5095,02
+202610;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;1270;3429
+202610;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;33453;508943,01
+202610;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;52520;521062,47
+202610;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;534;14357,39
+202610;Rede própria;0000426;HOSPITAL OTAVIO DE FREITAS;Recife;I Região de Saúde - PE;07 Órteses, próteses e materiais especiais;97;680,94
+202610;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;17299;64990,66
+202610;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;03 Procedimentos clínicos;10292;98598,16
+202610;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;04 Procedimentos cirúrgicos;2;64,26
+202610;Rede própria;2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;Serra Talhada;XI Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;4;520
+202610;Rede própria;0001546;HOSPITAL PSIQUIATRICO ULYSSES PERNAMBUCANO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;14978;32688,32
+202610;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;68;140,4
+202610;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;2614;25517,29
+202610;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;03 Procedimentos clínicos;18488;110949,95
+202610;Rede própria;2712032;HOSPITAL REGIONAL DE LIMOEIRO JOSE FERNANDES SALSA;Limoeiro;II Região de Saúde - PE;04 Procedimentos cirúrgicos;105;2369,86
+202610;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;11490;222158,18
+202610;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;03 Procedimentos clínicos;12771;1061665,72
+202610;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;04 Procedimentos cirúrgicos;198;5454
+202610;Rede própria;2427419;HOSPITAL REGIONAL DO AGRESTE DR WALDEMIRO FERREIRA;Caruaru;IV Região de Saúde - PE;07 Órteses, próteses e materiais especiais;3373;35837,22
+202610;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;862;2313,9
+202610;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;28112;272087,88
+202610;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;03 Procedimentos clínicos;57992;342183,75
+202610;Rede própria;2702983;HOSPITAL REGIONAL DOM MOURA;Garanhuns;V Região de Saúde - PE;04 Procedimentos cirúrgicos;289;6734,95
+202610;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;115;0
+202610;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;24827;115363,17
+202610;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;03 Procedimentos clínicos;9793;95068,23
+202610;Rede própria;2356287;HOSPITAL REGIONAL INACIO DE SA;Salgueiro;VII Região de Saúde - PE;04 Procedimentos cirúrgicos;272;7424,69
+202610;Rede própria;2429586;HOSPITAL SAO LUCAS;Fernando de Noronha;I Região de Saúde - PE;01 Ações de promoção e prevenção em saúde;4;8,1
+202610;Rede própria;2429586;HOSPITAL SAO LUCAS;Fernando de Noronha;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;546;5199
+202610;Rede própria;2429586;HOSPITAL SAO LUCAS;Fernando de Noronha;I Região de Saúde - PE;03 Procedimentos clínicos;6353;28307,87
+202610;Rede própria;2429586;HOSPITAL SAO LUCAS;Fernando de Noronha;I Região de Saúde - PE;04 Procedimentos cirúrgicos;127;1212,36
+202610;Rede própria;2712075;LAB CENTRAL DE SAUDE PUB DR MILTON BEZERRA SOBRAL LACEN;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;12296;146184,32
+202610;Rede própria;2712105;LABORATORIO DA MULHER DRA MERCES PONTES CUNHA;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;786;12792,74
+202610;Rede própria;2712105;LABORATORIO DA MULHER DRA MERCES PONTES CUNHA;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;123;1230
+202610;Rede própria;2712105;LABORATORIO DA MULHER DRA MERCES PONTES CUNHA;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;12;271,44
+202610;Rede própria;6772854;LABORATORIO DE SAUDE PUBLICA DA IV GERES;Caruaru;IV Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;849;2896,22
+202610;Rede própria;7731086;LABORATORIO DE SAUDE PUBLICA VIII GERES;Petrolina;VIII Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;62;27,75
+202610;Rede própria;2636379;LABORATORIO REGIONAL DE SAUDE;Limoeiro;II Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;12168;36133,01
+202610;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;02 Procedimentos com finalidade diagnóstica;32162;646063,4
+202610;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;8089;58900,14
+202610;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;04 Procedimentos cirúrgicos;350;8557,26
+202610;Rede própria;3983730;PROCAPE;Recife;I Região de Saúde - PE;09 Procedimentos para Ofertas de Cuidados Integrados;67;118297,6
+202610;Rede própria;6471188;SECRETARIA DE SAUDE DO ESTADO DE PERNAMBUCO;Recife;I Região de Saúde - PE;03 Procedimentos clínicos;229;0
+202610;Rede própria;6471188;SECRETARIA DE SAUDE DO ESTADO DE PERNAMBUCO;Recife;I Região de Saúde - PE;06 Medicamentos;4524991;6913484,81
+202610;Rede própria;6471188;SECRETARIA DE SAUDE DO ESTADO DE PERNAMBUCO;Recife;I Região de Saúde - PE;08 Ações complementares da atenção à saúde;2014;157377
